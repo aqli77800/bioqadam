@@ -66,7 +66,7 @@ function chat(){
 }
 document.addEventListener('click',e=>{if(e.target.closest('button')&&window.Telegram?.WebApp.isVersionAtLeast('6.1'))window.Telegram.WebApp.HapticFeedback.selectionChanged()})
 if(localStorage.seen)intro.className='short';localStorage.seen=1
-home()
+if(new URLSearchParams(location.search).get('view')==='stats')stats();else home()
 document.addEventListener('click',e=>{
  const a=e.target.closest('a')
  if(!a||!a.href.includes('#page=')||a.closest('dialog'))return
