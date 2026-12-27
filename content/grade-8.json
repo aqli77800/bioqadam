@@ -1,1 +1,128 @@
-{"rows":{"1":{"row":["Органы человека|Inson a’zolari","Сердце|Yurak","Перекачивает кровь|Qonni haydaydi","Лёгкие|O‘pka","Обеспечивают газообмен с воздухом|Havo bilan gaz almashadi","Почки|Buyraklar","Образуют мочу|Siydik hosil qiladi","Печень|Jigar","Вырабатывает желчь|O‘t suyuqligini ishlab chiqaradi"]},"12":{"row":["Путь воздуха и газообмен|Havo yo‘li va gazlar almashinuvi","Трахея|Traxeya","Общая дыхательная трубка, которая делится на два главных бронха|Ikkita asosiy bronxga bo‘linadigan umumiy nafas nayi","Главный бронх|Asosiy bronx","Одна из двух крупных ветвей трахеи, ведущая в одно лёгкое|Traxeyaning bitta o‘pkaga havo olib boruvchi ikki yirik tarmog‘idan biri","Бронхиола|Bronxiola","Мелкая ветвь бронхиального дерева, проводящая воздух к альвеолам|Bronxlarning havoni alveolalarga yetkazuvchi mayda tarmog‘i","Альвеола|Alveola","Тонкостенный воздушный пузырёк, окружённый капиллярами|Kapillyarlar bilan o‘ralgan yupqa devorli havo pufakchasi"],"intro":"Проследите путь воздуха от трахеи до альвеол. По мере ветвления трубки становятся тоньше. В конце пути кислород проходит через тонкие стенки в кровь, а углекислый газ движется обратно. Как множество мелких пузырьков увеличивает площадь обмена?|Havoning traxeyadan alveolalargacha bo‘lgan yo‘lini kuzating. Naylar tarmoqlangan sari ingichkalashadi. Yo‘l oxirida kislorod yupqa devorlar orqali qonga o‘tadi, karbonat angidrid esa teskari yo‘nalishda harakatlanadi. Ko‘p sonli mayda pufakchalar almashinuv yuzasini qanday oshiradi?","grade":8,"source":29,"pages":"14-17","section":"I/1.2"}}}
+{
+  "rows": {
+    "1": {
+      "row": [
+        "Органы человека|Inson a’zolari",
+        "Сердце|Yurak",
+        "Перекачивает кровь|Qonni haydaydi",
+        "Лёгкие|O‘pka",
+        "Обеспечивают газообмен с воздухом|Havo bilan gaz almashadi",
+        "Почки|Buyraklar",
+        "Образуют мочу|Siydik hosil qiladi",
+        "Печень|Jigar",
+        "Вырабатывает желчь|O‘t suyuqligini ishlab chiqaradi"
+      ],
+      "intro": "Кровь связывает органы, выполняющие разные задачи. В лёгких она получает кислород, а сердце создаёт давление, необходимое для её движения. В почках из крови удаляются продукты обмена и регулируется количество воды.|Qon turli vazifalarni bajaruvchi organlarni bog‘laydi. O‘pkada qon kislorod oladi, yurak esa qon oqishi uchun zarur bosimni hosil qiladi. Buyraklarda almashinuv mahsulotlari qondan chiqariladi va suv miqdori boshqariladi.",
+      "body": [
+        "Печень получает кровь от кишечника и участвует в обмене веществ. Желчь образуется в печени, накапливается в желчном пузыре и поступает в тонкую кишку. Различайте образование вещества, его хранение и перенос.|Jigarga ichakdan qon keladi va u moddalar almashinuvida qatnashadi. O‘t suyuqligi jigarda hosil bo‘ladi, o‘t pufagida to‘planadi va ingichka ichakka tushadi. Moddaning hosil bo‘lishi, saqlanishi va tashilishini farqlang."
+      ],
+      "source": 8,
+      "pages": "56,75,86,117",
+      "questions": [
+        {
+          "text": "Какой орган имеет два предсердия и два желудочка?|Qaysi organda ikkita bo‘lmacha va ikkita qorincha bor?",
+          "correct": 1
+        },
+        {
+          "text": "Где заканчиваются разветвления бронхиального дерева?|Bronxlar daraxtining tarmoqlari qayerda tugaydi?",
+          "correct": 3
+        },
+        {
+          "text": "В каких органах работают нефроны?|Nefronlar qaysi organlarda ishlaydi?",
+          "correct": 5
+        },
+        {
+          "text": "Куда поступает богатая питательными веществами кровь по воротной вене от кишечника?|Ichakdan oziq moddalarga boy qon darvoza venasi orqali qayerga boradi?",
+          "correct": 7
+        },
+        {
+          "text": "Какой орган выталкивает кровь в аорту?|Qaysi organ qonni aortaga haydaydi?",
+          "correct": 1
+        },
+        {
+          "text": "От каких органов отходят мочеточники?|Siydik yo‘llari qaysi organlardan boshlanadi?",
+          "correct": 5
+        }
+      ],
+      "videos": {
+        "ru": {
+          "id": "PDhtk2lbP8E",
+          "title": "Биология 8 класс: Системы органов в организме",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 243,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=PDhtk2lbP8E",
+          "checked": "2026-12-27"
+        }
+      }
+    },
+    "12": {
+      "row": [
+        "Путь воздуха и газообмен|Havo yo‘li va gazlar almashinuvi",
+        "Трахея|Traxeya",
+        "Общая дыхательная трубка, которая делится на два главных бронха|Ikkita asosiy bronxga bo‘linadigan umumiy nafas nayi",
+        "Главный бронх|Asosiy bronx",
+        "Одна из двух крупных ветвей трахеи, ведущая в одно лёгкое|Traxeyaning bitta o‘pkaga havo olib boruvchi ikki yirik tarmog‘idan biri",
+        "Бронхиола|Bronxiola",
+        "Мелкая ветвь бронхиального дерева, проводящая воздух к альвеолам|Bronxlarning havoni alveolalarga yetkazuvchi mayda tarmog‘i",
+        "Альвеола|Alveola",
+        "Тонкостенный воздушный пузырёк, окружённый капиллярами|Kapillyarlar bilan o‘ralgan yupqa devorli havo pufakchasi"
+      ],
+      "intro": "Проследите путь воздуха от трахеи до альвеол. По мере ветвления трубки становятся тоньше. В конце пути кислород проходит через тонкие стенки в кровь, а углекислый газ движется обратно. Как множество мелких пузырьков увеличивает площадь обмена?|Havoning traxeyadan alveolalargacha bo‘lgan yo‘lini kuzating. Naylar tarmoqlangan sari ingichkalashadi. Yo‘l oxirida kislorod yupqa devorlar orqali qonga o‘tadi, karbonat angidrid esa teskari yo‘nalishda harakatlanadi. Ko‘p sonli mayda pufakchalar almashinuv yuzasini qanday oshiradi?",
+      "grade": 8,
+      "source": 29,
+      "pages": "14-17",
+      "section": "I/1.2",
+      "videos": {
+        "ru": {
+          "id": "7r7TN4vactA",
+          "title": "Значение дыхания. Органы дыхательной системы. Урок 18. Биология 8 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 466,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=7r7TN4vactA",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "7rSPbQUIe5M",
+          "title": "Nafas olish mexanizmi | Tashqi va ichki nafas, plevra | 04-dars 2-qism | Milliy Sertifikat biologiya",
+          "channel": "Maqsudxon Mo'minxonov | Biologiya",
+          "seconds": 684,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=7rSPbQUIe5M",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой отдел общий для воздуха, идущего в оба лёгких после гортани?|Hiqildoqdan keyin ikkala o‘pkaga ketadigan havo uchun qaysi qism umumiy?"
+        },
+        {
+          "correct": 3,
+          "text": "Куда попадает воздух сразу после разделения трахеи?|Traxeya bo‘lingach havo bevosita qayerga o‘tadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая мелкая проводящая ветвь не содержит хрящевых колец?|Qaysi mayda havo o‘tkazuvchi tarmoqda tog‘ay halqalari yo‘q?"
+        },
+        {
+          "correct": 7,
+          "text": "Где кислород переходит из воздуха в капиллярную кровь?|Kislorod havodan kapillyar qoniga qayerda o‘tadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что из перечисленного создаёт большую площадь газообмена благодаря множеству пузырьков?|Ko‘plab pufakchalar hisobiga nima katta gaz almashinuv yuzasini hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая структура входит в лёгкое непосредственно от трахеи?|Qaysi tuzilma traxeyadan bevosita o‘pkaga kiradi?"
+        }
+      ],
+      "body": [
+        "Слизь задерживает частицы пыли, а реснички направляют её к глотке. В хрящевых участках стенок крупных воздухоносных путей сохраняется просвет. Мелкие ветви распределяют воздух по разным участкам лёгких.|Shilimshiq chang zarralarini tutib qoladi, kiprikchalar esa uni halqumga yo‘naltiradi. Yirik havo yo‘llari devoridagi tog‘aylar nay bo‘shlig‘ini ochiq saqlaydi. Mayda tarmoqlar havoni o‘pkaning turli qismlariga tarqatadi.",
+        "В альвеолах кислород диффундирует туда, где его парциальное давление ниже, то есть в поступающую кровь. Углекислый газ движется из крови в альвеолы. Тонкая перегородка сокращает путь газов, а густая сеть капилляров постоянно подводит новую кровь.|Alveolalarda kislorod parsial bosimi pastroq bo‘lgan tomonga, ya’ni kelayotgan qonga diffuziyalanadi. Karbonat angidrid qondan alveolalarga o‘tadi. Yupqa to‘siq gazlar yo‘lini qisqartiradi, zich kapillyarlar tarmog‘i esa doim yangi qon olib keladi."
+      ]
+    }
+  }
+}

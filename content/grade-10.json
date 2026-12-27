@@ -1,1 +1,119 @@
-{"rows":{"3":{"row":["Генетика|Genetika","Аллель|Allel","Вариант гена|Gen varianti","Генотип|Genotip","Генетическая конституция организма|Organizmning genetik tarkibi","Фенотип|Fenotip","Совокупность проявившихся признаков|Namoyon bo‘lgan belgilar majmui","Мутация|Mutatsiya","Устойчивое изменение генетического материала|Genetik materialning barqaror o‘zgarishi"]},"14":{"row":["Уровни организации тела|Organizmning tuzilish darajalari","Клетка|Hujayra","Элементарная структурная единица живого, например один нейрон|Tiriklikning elementar tuzilish birligi, masalan, bitta neyron","Ткань|To‘qima","Совокупность клеток и межклеточного вещества с общей функцией, например хрящ|Umumiy vazifani bajaradigan hujayralar va hujayralararo moddalar majmuasi, masalan, tog‘ay","Орган|Organ","Часть тела из нескольких тканей с определённой функцией, например сердце|Bir necha to‘qimadan tuzilgan, muayyan vazifali tana qismi, masalan, yurak","Система органов|Organlar sistemasi","Группа органов, совместно выполняющих общую задачу, например сердце и сосуды|Umumiy vazifani birgalikda bajaruvchi organlar guruhi, masalan, yurak va tomirlar"],"intro":"В стенке сердца мышечные клетки объединены в ткань. Вместе с другими тканями она образует сердце, которое работает совместно с сосудами. Составьте похожую цепочку для лёгкого. На каком уровне появляется функция целого органа?|Yurak devorida muskul hujayralari to‘qimaga birlashgan. U boshqa to‘qimalar bilan birga yurakni hosil qiladi. Yurak tomirlar bilan hamkorlikda ishlaydi. O‘pka uchun ham shunday ketma-ketlik tuzing. Butun organga xos vazifa qaysi darajada yuzaga keladi?","grade":10,"source":1,"pages":"12-13","section":"I/1.2"}}}
+{
+  "rows": {
+    "3": {
+      "row": [
+        "Генетика|Genetika",
+        "Аллель|Allel",
+        "Вариант гена|Gen varianti",
+        "Генотип|Genotip",
+        "Генетическая конституция организма|Organizmning genetik tarkibi",
+        "Фенотип|Fenotip",
+        "Совокупность проявившихся признаков|Namoyon bo‘lgan belgilar majmui",
+        "Мутация|Mutatsiya",
+        "Устойчивое изменение генетического материала|Genetik materialning barqaror o‘zgarishi"
+      ],
+      "intro": "Представьте признак с полным доминированием. Обозначим аллели буквами A и a. У особей AA и Aa разные сочетания аллелей, но одинаковое проявление изучаемого признака. По внешнему виду в этом случае нельзя однозначно определить генотип.|To‘liq dominantlik kuzatiladigan belgini tasavvur qiling. Allellarni A va a bilan belgilaymiz. AA va Aa individlarda allellar birikmasi har xil, ammo o‘rganilayotgan belgi bir xil namoyon bo‘ladi. Bu holda tashqi ko‘rinishdan genotipni aniq bilib bo‘lmaydi.",
+      "body": [
+        "На проявление многих признаков влияет и среда. Разная высота двух растений при разном освещении сама по себе не доказывает изменения ДНК. Для вывода о мутации нужны данные об изменении наследственного материала.|Ko‘p belgilar namoyon bo‘lishiga muhit ham ta’sir qiladi. Turli yorug‘likda o‘sgan ikki o‘simlik bo‘yining farqi DNK o‘zgarganini o‘zi isbotlamaydi. Mutatsiya haqida xulosa qilish uchun irsiy material o‘zgarishi to‘g‘risida dalil zarur."
+      ],
+      "source": 1,
+      "pages": "110,112,114,132",
+      "questions": [
+        {
+          "text": "Что обозначает одна буква a в записи Aa?|Aa yozuvida bitta a harfi nimani bildiradi?",
+          "correct": 1
+        },
+        {
+          "text": "Что описывает запись Aa применительно к одному гену?|Bitta genga nisbatan Aa yozuvi nimani ifodalaydi?",
+          "correct": 3
+        },
+        {
+          "text": "Что сравнивают, измеряя высоту и окраску цветков?|Gul rangi va o‘simlik bo‘yini o‘lchab nima taqqoslanadi?",
+          "correct": 5
+        },
+        {
+          "text": "Как называют возникшую устойчивую замену нуклеотида ДНК?|DNK nukleotidining yuz bergan barqaror almashinuvi nima deyiladi?",
+          "correct": 7
+        },
+        {
+          "text": "Что обязательно различается у AA и Aa при полном доминировании?|To‘liq dominantlikda AA va Aa orasida nima albatta farq qiladi?",
+          "correct": 3
+        },
+        {
+          "text": "Что может измениться при смене питания без изменения ДНК?|DNK o‘zgarmasdan oziqlanish o‘zgarsa nima o‘zgarishi mumkin?",
+          "correct": 5
+        }
+      ],
+      "videos": {
+        "ru": {
+          "id": "YFqXEWZpwlQ",
+          "title": "3.2 Первый и второй законы Менделя. Естествознание - 10 - 11 класс",
+          "channel": "Дети и Наука",
+          "seconds": 437,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=YFqXEWZpwlQ",
+          "checked": "2026-12-27"
+        }
+      }
+    },
+    "14": {
+      "row": [
+        "Уровни организации тела|Organizmning tuzilish darajalari",
+        "Клетка|Hujayra",
+        "Элементарная структурная единица живого, например один нейрон|Tiriklikning elementar tuzilish birligi, masalan, bitta neyron",
+        "Ткань|To‘qima",
+        "Совокупность клеток и межклеточного вещества с общей функцией, например хрящ|Umumiy vazifani bajaradigan hujayralar va hujayralararo moddalar majmuasi, masalan, tog‘ay",
+        "Орган|Organ",
+        "Часть тела из нескольких тканей с определённой функцией, например сердце|Bir necha to‘qimadan tuzilgan, muayyan vazifali tana qismi, masalan, yurak",
+        "Система органов|Organlar sistemasi",
+        "Группа органов, совместно выполняющих общую задачу, например сердце и сосуды|Umumiy vazifani birgalikda bajaruvchi organlar guruhi, masalan, yurak va tomirlar"
+      ],
+      "intro": "В стенке сердца мышечные клетки объединены в ткань. Вместе с другими тканями она образует сердце, которое работает совместно с сосудами. Составьте похожую цепочку для лёгкого. На каком уровне появляется функция целого органа?|Yurak devorida muskul hujayralari to‘qimaga birlashgan. U boshqa to‘qimalar bilan birga yurakni hosil qiladi. Yurak tomirlar bilan hamkorlikda ishlaydi. O‘pka uchun ham shunday ketma-ketlik tuzing. Butun organga xos vazifa qaysi darajada yuzaga keladi?",
+      "grade": 10,
+      "source": 1,
+      "pages": "12-13",
+      "section": "I/1.2",
+      "videos": {
+        "ru": {
+          "id": "ueBDxqlp8DI",
+          "title": "Биология 10 класс. Уровни организации живой материи",
+          "channel": "InternetUrok.ru",
+          "seconds": 288,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=ueBDxqlp8DI",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какому уровню относится один эритроцит?|Bitta eritrotsit qaysi darajaga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой уровень представляет кровь с её клетками и плазмой?|Hujayralari va plazmasi bilan qon qaysi darajani ifodalaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как классифицировать лист растения целиком?|O‘simlikning yaxlit bargi qanday tasniflanadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой уровень представлен пищеводом, желудком и кишечником, работающими вместе?|Birga ishlovchi qizilo‘ngach, oshqozon va ichak qaysi darajani ifodalaydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Чем является мышечный слой, если рассматривают только мышечные волокна и межклеточное вещество?|Faqat muskul tolalari va hujayralararo modda ko‘rilsa, muskul qatlami nimaga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой уровень представляет почка человека в отдельности?|Odamning bitta buyragi qaysi darajaga kiradi?"
+        }
+      ],
+      "body": [
+        "Клетка может выполнять отдельную операцию. Например, мышечная клетка сокращается. Согласованные сокращения множества клеток мышечной ткани создают усилие. Чтобы направить поток крови, нужны также полости сердца, клапаны и другие ткани.|Hujayra alohida ishni bajara oladi. Masalan, muskul hujayrasi qisqaradi. Muskul to‘qimasidagi ko‘plab hujayralarning uyg‘un qisqarishi kuch hosil qiladi. Qonni yo‘naltirish uchun yurak bo‘shliqlari, klapanlar va boshqa to‘qimalar ham kerak.",
+        "В растении действуют те же принципы. Замыкающие клетки входят в состав кожицы листа. Лист объединяет покровные, проводящие и основные ткани. При определении уровня учитывайте состав объекта и то, какую работу он выполняет как целое.|O‘simlikda ham shu tamoyillar amal qiladi. Og‘izchaning yopuvchi hujayralari barg po‘sti tarkibiga kiradi. Barg qoplovchi, o‘tkazuvchi va asosiy to‘qimalarni birlashtiradi. Darajani aniqlashda obyekt tarkibi va uning yaxlit vazifasini hisobga oling."
+      ]
+    }
+  }
+}

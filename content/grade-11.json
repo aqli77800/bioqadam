@@ -1,1 +1,128 @@
-{"rows":{"4":{"row":["Экология|Ekologiya","Продуцент|Produtsent","Создаёт органические вещества из неорганических|Anorganik moddalardan organik moddalar hosil qiladi","Популяция|Populyatsiya","Группа особей одного вида на общей территории|Bir hududdagi bir turga mansub individlar guruhi","Паразитизм|Parazitizm","Один живёт за счёт другого, причиняя вред|Biri boshqasi hisobiga yashab unga zarar yetkazadi","Мутуализм|Mutualizm","Взаимовыгодная связь видов|Turlar orasidagi o‘zaro foydali aloqa"]},"15":{"row":["Разделы экологии|Ekologiya bo‘limlari","Аутэкология|Autekologiya","Изучает отношения отдельного организма со средой, включая его реакции на её изменения|Alohida organizmning muhit bilan aloqasi va uning o‘zgarishlariga javobini o‘rganadi","Демэкология|Demekologiya","Исследует структуру популяции и изменение числа особей в ней|Populatsiya tuzilishi va undagi individlar soni o‘zgarishini o‘rganadi","Синэкология|Sinekologiya","Изучает сообщества разных видов и связи между их участниками|Turli turlardan tashkil topgan jamoalar va ularning a’zolari orasidagi aloqalarni o‘rganadi","Глобальная экология|Global ekologiya","Рассматривает биосферу как единую систему планетарного масштаба|Biosferani sayyora miqyosidagi yaxlit sistema sifatida o‘rganadi"],"intro":"Один лес можно изучать в разных масштабах. Реакция отдельного дерева на засуху и изменение численности деревьев одного вида требуют разных данных. К какому разделу относится исследование конкуренции нескольких видов за свет?|Bitta o‘rmonni turli ko‘lamda o‘rganish mumkin. Alohida daraxtning qurg‘oqchilikka javobi va bir turga mansub daraxtlar sonining o‘zgarishi uchun turli ma’lumotlar kerak. Bir necha turning yorug‘lik uchun raqobatini o‘rganish qaysi bo‘limga kiradi?","grade":11,"source":2,"pages":"10-12","section":"I/2"}}}
+{
+  "rows": {
+    "4": {
+      "row": [
+        "Экология|Ekologiya",
+        "Продуцент|Produtsent",
+        "Создаёт органические вещества из неорганических|Anorganik moddalardan organik moddalar hosil qiladi",
+        "Популяция|Populyatsiya",
+        "Группа особей одного вида на общей территории|Bir hududdagi bir turga mansub individlar guruhi",
+        "Паразитизм|Parazitizm",
+        "Один живёт за счёт другого, причиняя вред|Biri boshqasi hisobiga yashab unga zarar yetkazadi",
+        "Мутуализм|Mutualizm",
+        "Взаимовыгодная связь видов|Turlar orasidagi o‘zaro foydali aloqa"
+      ],
+      "intro": "Начните с одного луга. Все особи одного вида клевера, связанные размножением на этой территории, составляют популяцию. В пищевой цепи зелёное растение выступает продуцентом. Эти понятия отвечают на разные вопросы о составе группы и способе питания.|Bitta o‘tloqni tasavvur qiling. Shu hududda ko‘payish orqali bog‘langan bir tur sebarga individlari populatsiyani tashkil etadi. Oziq zanjirida yashil o‘simlik produtsent bo‘ladi. Bu tushunchalar guruh tarkibi va oziqlanish usuli haqidagi turli savollarga javob beradi.",
+      "body": [
+        "Для оценки связи видов рассмотрите последствия для каждого участника. Пчела получает нектар, а растение опыляется. Если клещ питается кровью животного, выгоду получает только клещ, а хозяин несёт ущерб.|Turlar aloqasini baholash uchun har bir ishtirokchiga ta’sirini ko‘ring. Asalari nektar oladi, o‘simlik esa changlanadi. Kana hayvon qonini so‘rsa, faqat kana foyda ko‘radi, xo‘jayin esa zarar ko‘radi."
+      ],
+      "source": 2,
+      "pages": "75-76,83,96",
+      "questions": [
+        {
+          "text": "Какую роль в цепи питания играет трава, которой питается заяц?|Quyon yeydigan o‘t oziq zanjirida qanday vazifa bajaradi?",
+          "correct": 1
+        },
+        {
+          "text": "Что образуют свободно скрещивающиеся особи одного вида рыб в изолированном озере?|Alohida ko‘lda erkin chatishadigan bir tur baliqlar nimani hosil qiladi?",
+          "correct": 3
+        },
+        {
+          "text": "Как называется связь кровососущего клеща и хозяина?|Qon so‘ruvchi kana bilan xo‘jayin orasidagi aloqa nima deyiladi?",
+          "correct": 5
+        },
+        {
+          "text": "Как классифицируют опыление цветка пчелой, получающей нектар, если оба вида выигрывают?|Nektar olgan asalari gulni changlatib, ikkala tur foyda ko‘rsa, bu qanday aloqa?",
+          "correct": 7
+        },
+        {
+          "text": "Для чего определяют возрастную структуру и плотность особей одного вида в лесу? Выберите объект.|O‘rmonda bitta tur individlarining yosh tarkibi va zichligi qaysi obyekt uchun aniqlanadi?",
+          "correct": 3
+        },
+        {
+          "text": "К какому типу отношений относится питание повилики соками растения-хозяина?|Zarpechakning xo‘jayin o‘simlik shirasidan oziqlanishi qaysi aloqa turiga kiradi?",
+          "correct": 5
+        }
+      ],
+      "videos": {
+        "ru": {
+          "id": "d9fYakj2JS8",
+          "title": "Основные типы экологических взаимодействий. Видеоурок 20. Биология 11 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 921,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=d9fYakj2JS8",
+          "checked": "2026-12-27"
+        }
+      }
+    },
+    "15": {
+      "row": [
+        "Разделы экологии|Ekologiya bo‘limlari",
+        "Аутэкология|Autekologiya",
+        "Изучает отношения отдельного организма со средой, включая его реакции на её изменения|Alohida organizmning muhit bilan aloqasi va uning o‘zgarishlariga javobini o‘rganadi",
+        "Демэкология|Demekologiya",
+        "Исследует структуру популяции и изменение числа особей в ней|Populatsiya tuzilishi va undagi individlar soni o‘zgarishini o‘rganadi",
+        "Синэкология|Sinekologiya",
+        "Изучает сообщества разных видов и связи между их участниками|Turli turlardan tashkil topgan jamoalar va ularning a’zolari orasidagi aloqalarni o‘rganadi",
+        "Глобальная экология|Global ekologiya",
+        "Рассматривает биосферу как единую систему планетарного масштаба|Biosferani sayyora miqyosidagi yaxlit sistema sifatida o‘rganadi"
+      ],
+      "intro": "Один лес можно изучать в разных масштабах. Реакция отдельного дерева на засуху и изменение численности деревьев одного вида требуют разных данных. К какому разделу относится исследование конкуренции нескольких видов за свет?|Bitta o‘rmonni turli ko‘lamda o‘rganish mumkin. Alohida daraxtning qurg‘oqchilikka javobi va bir turga mansub daraxtlar sonining o‘zgarishi uchun turli ma’lumotlar kerak. Bir necha turning yorug‘lik uchun raqobatini o‘rganish qaysi bo‘limga kiradi?",
+      "grade": 11,
+      "source": 2,
+      "pages": "10-12",
+      "section": "I/2",
+      "videos": {
+        "uz": {
+          "id": "voq1DZBKg84",
+          "title": "2-mavzu: Ekologiyaning rivojlanishi, bo'limlari va metodlari",
+          "channel": "BIOLOGIYA MARKAZI",
+          "seconds": 489,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=voq1DZBKg84",
+          "checked": "2026-12-27"
+        },
+        "ru": {
+          "id": "BQ2nD_vYN1U",
+          "title": "Что изучает экология. Видеоурок 17. Биология 11 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 227,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=BQ2nD_vYN1U",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Изучают поведение одной ящерицы при смене температуры. Какой это раздел?|Harorat o‘zgarganda bitta kaltakesakning xatti-harakati o‘rganilmoqda. Bu qaysi bo‘lim?"
+        },
+        {
+          "correct": 3,
+          "text": "Сравнивают возрастные группы одной популяции оленей. Выберите раздел.|Bitta bug‘u populatsiyasidagi yosh guruhlari taqqoslanmoqda. Bo‘limni tanlang."
+        },
+        {
+          "correct": 5,
+          "text": "Исследуют пищевые связи разных видов озера. Какой это раздел?|Ko‘ldagi turli turlar orasidagi oziq aloqalari o‘rganilmoqda. Bu qaysi bo‘lim?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой раздел изучает обмен углерода в масштабе всей биосферы?|Butun biosfera miqyosidagi uglerod almashinuvini qaysi bo‘lim o‘rganadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой раздел объясняет изменение плотности одного вида на острове?|Oroldagi bitta tur zichligining o‘zgarishini qaysi bo‘lim tushuntiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой раздел изучает конкуренцию разных видов трав в сообществе?|Jamoada har xil o‘t turlari raqobatini qaysi bo‘lim o‘rganadi?"
+        }
+      ],
+      "body": [
+        "Чтобы изучить реакцию дерева на нехватку влаги, прослеживают состояние отдельной особи. Для оценки популяции подсчитывают число деревьев одного вида на определённой территории, учитывают молодые и взрослые особи и повторяют учёт через промежутки времени.|Namlik tanqisligiga daraxt javobini o‘rganish uchun alohida individ holati kuzatiladi. Populatsiyani baholashda muayyan hududdagi bir tur daraxtlari sanaladi, yosh va voyaga yetgan individlar hisobga olinadi va ma’lum vaqtdan keyin hisob takrorlanadi.",
+        "Чтобы объяснить изменение состава всего леса, надо учитывать взаимодействие видов. Например, затенение кронами влияет на травы. При переходе к биосфере рассматривают уже планетарные процессы. Выбор раздела определяется масштабом вопроса.|Butun o‘rmon tarkibidagi o‘zgarishni tushuntirish uchun turlar o‘zaro ta’sirini hisobga olish kerak. Masalan, daraxtlar soyasi o‘tlarga ta’sir qiladi. Biosferaga o‘tilganda sayyora miqyosidagi jarayonlar ko‘rib chiqiladi. Bo‘lim tanlovi savol ko‘lamiga bog‘liq."
+      ]
+    }
+  }
+}

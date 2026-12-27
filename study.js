@@ -5,27 +5,48 @@ const catalog=[
  {
   "grade": 7,
   "group": "grade-7",
-  "title": "Растение|O‘simlik"
+  "title": "Растение|O‘simlik",
+  "extra": 6,
+  "video": [
+   "ru"
+  ]
  },
  {
   "grade": 8,
   "group": "grade-8",
-  "title": "Органы человека|Inson a’zolari"
+  "title": "Органы человека|Inson a’zolari",
+  "extra": 6,
+  "video": [
+   "ru"
+  ]
  },
  {
   "grade": 9,
   "group": "grade-9",
-  "title": "Клетка|Hujayra"
+  "title": "Клетка|Hujayra",
+  "extra": 6,
+  "video": [
+   "ru",
+   "uz"
+  ]
  },
  {
   "grade": 10,
   "group": "grade-10",
-  "title": "Генетика|Genetika"
+  "title": "Генетика|Genetika",
+  "extra": 6,
+  "video": [
+   "ru"
+  ]
  },
  {
   "grade": 11,
   "group": "grade-11",
-  "title": "Экология|Ekologiya"
+  "title": "Экология|Ekologiya",
+  "extra": 6,
+  "video": [
+   "ru"
+  ]
  },
  {
   "grade": 7,
@@ -50,37 +71,630 @@ const catalog=[
  {
   "grade": 6,
   "group": "grade-6",
-  "title": "Жизненные формы растений|O‘simliklarning hayotiy shakllari"
+  "title": "Жизненные формы растений|O‘simliklarning hayotiy shakllari",
+  "chapter": "I",
+  "number": "3",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
  },
  {
   "grade": 7,
   "group": "grade-7",
-  "title": "Зоология · Ткани животных|Zoologiya · Hayvon to‘qimalari"
+  "title": "Зоология · Ткани животных|Zoologiya · Hayvon to‘qimalari",
+  "chapter": "I",
+  "number": "2",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
  },
  {
   "grade": 7,
   "group": "grade-7",
-  "title": "Признаки живого|Tiriklikka xos xususiyatlar"
+  "title": "Признаки живого|Tiriklikka xos xususiyatlar",
+  "chapter": "I",
+  "number": "1.1",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
  },
  {
   "grade": 8,
   "group": "grade-8",
-  "title": "Путь воздуха и газообмен|Havo yo‘li va gazlar almashinuvi"
+  "title": "Путь воздуха и газообмен|Havo yo‘li va gazlar almashinuvi",
+  "chapter": "I",
+  "number": "1.2",
+  "source": 29,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
  },
  {
   "grade": 9,
   "group": "grade-9",
-  "title": "Методы биологии|Biologiyaning o‘rganish usullari"
+  "title": "Методы биологии|Biologiyaning o‘rganish usullari",
+  "chapter": "Kirish",
+  "number": "0",
+  "source": 10,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
  },
  {
   "grade": 10,
   "group": "grade-10",
-  "title": "Уровни организации тела|Organizmning tuzilish darajalari"
+  "title": "Уровни организации тела|Organizmning tuzilish darajalari",
+  "chapter": "I",
+  "number": "1.2",
+  "source": 1,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
  },
  {
   "grade": 11,
   "group": "grade-11",
-  "title": "Разделы экологии|Ekologiya bo‘limlari"
+  "title": "Разделы экологии|Ekologiya bo‘limlari",
+  "chapter": "I",
+  "number": "2",
+  "source": 2,
+  "video": [
+   "uz",
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Ботаника как наука|Botanika fan sifatida",
+  "chapter": "I",
+  "number": "1",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Органы цветковых растений|Gulli o‘simliklarning organlari",
+  "chapter": "I",
+  "number": "2",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Строение растительной клетки|O‘simlik hujayrasining tuzilishi",
+  "chapter": "II",
+  "number": "4",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Виды корней и корневые системы|Ildiz turlari va tizimlari",
+  "chapter": "III",
+  "number": "7",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Образование органических веществ в листе|Barglarda organik moddalarning hosil bo‘lishi",
+  "chapter": "IV",
+  "number": "27",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Развитие растительного мира на Земле|Yerda o‘simliklar dunyosining rivojlanishi",
+  "chapter": "V",
+  "number": "59",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Жизнедеятельность растительных клеток|O‘simlik hujayralarining hayotiy faoliyati",
+  "chapter": "II",
+  "number": "5",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Растительные ткани|O‘simlik to‘qimalari",
+  "chapter": "II",
+  "number": "6",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Внутреннее строение корня|Ildizning ichki tuzilishi",
+  "chapter": "III",
+  "number": "8",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Видоизменённые корни|Shakli o‘zgargan ildizlar",
+  "chapter": "III",
+  "number": "9",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Побег|Novda",
+  "chapter": "III",
+  "number": "10",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Разнообразие стеблей|Poyalarning xilma-xilligi",
+  "chapter": "III",
+  "number": "11",
+  "source": 11,
+  "video": [
+   "uz",
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Почка|Kurtak",
+  "chapter": "III",
+  "number": "12",
+  "source": 11,
+  "video": [
+   "uz",
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Внутреннее строение стебля|Poyaning ichki tuzilishi",
+  "chapter": "III",
+  "number": "13",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Формирование системы побегов|Novda tizimining shakllanishi",
+  "chapter": "III",
+  "number": "14",
+  "source": 11,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Внешнее строение листа|Bargning tashqi tuzilishi",
+  "chapter": "III",
+  "number": "15",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Простые и сложные листья|Oddiy va murakkab barglar",
+  "chapter": "III",
+  "number": "16",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Листорасположение|Novdada barglarning joylashishi",
+  "chapter": "III",
+  "number": "17",
+  "source": 11,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Внутреннее строение листа|Bargning ichki tuzilishi",
+  "chapter": "III",
+  "number": "18",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Видоизменения побегов|Shakli o‘zgargan novdalar",
+  "chapter": "III",
+  "number": "19",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Цветок как орган размножения|Gul — ko‘payish organi",
+  "chapter": "III",
+  "number": "20",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Разнообразие цветков|Gullarning xilma-xilligi",
+  "chapter": "III",
+  "number": "21",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Соцветия|To‘pgullar",
+  "chapter": "III",
+  "number": "22",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Плоды|Mevalar",
+  "chapter": "III",
+  "number": "23",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Строение семени|Urug‘ning tuzilishi",
+  "chapter": "III",
+  "number": "24",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Минеральное питание и корневое давление|Mineral oziqlanish va ildiz bosimi",
+  "chapter": "IV",
+  "number": "25",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Транспорт веществ по стеблю|Poyada moddalarning harakatlanishi",
+  "chapter": "IV",
+  "number": "26",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Дыхание и обмен веществ|Nafas olish va moddalar almashinuvi",
+  "chapter": "IV",
+  "number": "28",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Испарение воды листьями|Barglarning suv bug‘latishi",
+  "chapter": "IV",
+  "number": "29",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Осенние изменения у растений|O‘simliklar hayotidagi kuzgi o‘zgarishlar",
+  "chapter": "IV",
+  "number": "30",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Размножение растений|O‘simliklarning ko‘payishi",
+  "chapter": "IV",
+  "number": "31",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Опыление цветков|Gullarning changlanishi",
+  "chapter": "IV",
+  "number": "32",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Двойное оплодотворение|Qo‘sh urug‘lanish",
+  "chapter": "IV",
+  "number": "33",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Распространение плодов и семян|Meva va urug‘larning tarqalishi",
+  "chapter": "IV",
+  "number": "34",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Прорастание семян|Urug‘larning unishi",
+  "chapter": "IV",
+  "number": "35",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Растение как единый организм|O‘simlik — yaxlit organizm",
+  "chapter": "IV",
+  "number": "36",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Влияние экологических факторов|Ekologik omillarning ta’siri",
+  "chapter": "IV",
+  "number": "37",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Систематика растений|O‘simliklar sistematikasi",
+  "chapter": "V",
+  "number": "38",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Одноклеточные зелёные водоросли|Bir hujayrali yashil suvo‘tlar",
+  "chapter": "V",
+  "number": "39",
+  "source": 11,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Многоклеточные зелёные водоросли|Ko‘p hujayrali yashil suvo‘tlar",
+  "chapter": "V",
+  "number": "40",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Бурые и красные водоросли|Qo‘ng‘ir va qizil suvo‘tlar",
+  "chapter": "V",
+  "number": "41",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Мхи|Yo‘sinlar",
+  "chapter": "V",
+  "number": "42",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Хвощи|Qirqbo‘g‘imlar",
+  "chapter": "V",
+  "number": "43",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
  }
 ]
 const data=catalog.map(item=>[item.title])
@@ -106,7 +720,7 @@ function loadGroup(group){
      toc=pack.toc
    }
    for(const i of ids){
-     data[i]=pack.rows[i].row
+     catalog[i].entry=pack.rows[i];data[i]=pack.rows[i].row
      if(unitFor(i))unitFor(i).intro=pack.rows[i].intro
    }
  }).catch(error=>{downloads.delete(group);throw error})
@@ -134,7 +748,7 @@ const all=data.slice(0,start7).flatMap((d,i)=>[1,3,5,7].map(k=>({i,k})))
 function nameOf(i){if(unitFor(i))return unitFor(i).grade+t(' класс · |-sinf · ')+t(data[i][0]);if(i>=start7)return "7 · § "+data[i][0];return (7+i)+t(' класс · |-sinf · ')+t(data[i][0])}
 
 function unitFor(i){return units[i-extraStart]}
-function unitTest(i){quiz([1,3,5,7].map(k=>({i,k})))}
+function unitTest(i){quiz(bankFor([i]))}
 let pdf
 function read7(pg,parent=page){
  if(pdf){let a=el('a',t('Читать · стр. |O‘qish · bet ')+pg,parent);a.href=pdf+'#page='+pg;a.target='_blank'}
@@ -164,23 +778,96 @@ function tests7(){
  topics.forEach(([num],j)=>btn(num+' · '+toc.find(r=>r[0]===num.split('–')[0])[1],()=>quiz(bank.filter(q=>q.i===start7+j))))
  btn(labels[1],book7)
 }
-function menu(n){screen(labels[n]);if(n!=2)btn('7 · Biologiya 2022 →',n==1?book7:tests7);if(n==3)btn('Все классы · 20 вопросов|Barcha sinflar · 20 savol',()=>quiz(all))
- if(n===0||n===1)units.forEach((unit,j)=>{
-   const i=extraStart+j
-   btn(nameOf(i),()=>n===1?lesson(i,n):unitTest(i))
- })
- data.slice(n==2?0:1,start7).forEach((d,index)=>{let i=index+(n==2?0:1);btn(nameOf(i),()=>n==1||n==2?lesson(i,n):quiz(all.filter(q=>q.i==i)))})}
+const books={
+  11:'Ботаника · 2017|Botanika · 2017',
+  7:'Зоология · 2017|Zoologiya · 2017',
+  26:'Биология · 7|Biologiya · 7',
+  29:'Биология · 2025|Biologiya · 2025',
+  10:'Основы биологии|Biologiya asoslari',
+  1:'Биология · 2022|Biologiya · 2022',
+  2:'Биология · 11|Biologiya · 11'
+}
+const botany=['Мир растений|O‘simliklar dunyosi','Клетка — основа жизни|Hujayra — hayotning asosi','Органы цветковых растений|Gulli o‘simliklarning organlari','Жизнедеятельность растений|O‘simliklarning hayotiy faoliyati','Систематика растений|O‘simliklar sistematikasi']
+const chapters={
+  7:'Общая характеристика животных|Hayvonlarning umumiy tavsifi',
+  26:'Свойства живого и классификация|Tiriklik xususiyatlari va klassifikatsiya',
+  29:'Дыхание и газообмен|Nafas olish va gazlar almashinuvi',
+  10:'Введение|Kirish',1:'Молекулярная биология|Molekulyar biologiya',2:'Экология и жизнь|Ekologiya va hayot'
+}
+const grades=[6,7,8,9,10,11]
+const gradeName=g=>g+t(' класс|-sinf')
+const byGrade=g=>catalog.flatMap((c,i)=>c.grade===g&&!(i>=start7&&i<extraStart)?[i]:[])
+const questionKeys=i=>[1,3,5,7,...Array.from({length:catalog[i].extra||0},(_,j)=>9+j)]
+const bankFor=ids=>ids.flatMap(i=>questionKeys(i).map(k=>({i,k})))
+const answerKey=(i,k)=>k<9?k:catalog[i].entry.questions[k-9].correct
+const promptFor=(i,k)=>t(k<9?data[i][k+1]:catalog[i].entry.questions[k-9].text)
+function exam(grade){
+ const selected=grade?[grade]:shuffle([...grades])
+ const pools=selected.map(g=>shuffle(bankFor(byGrade(g))))
+ const list=[]
+ while(list.length<20&&pools.some(pool=>pool.length)){
+   for(const pool of pools)if(pool.length&&list.length<20)list.push(pool.pop())
+ }
+ quiz(list)
+}
+function menu(n){
+ screen(labels[n])
+ if(n===3)btn('Все классы · 20 вопросов|Barcha sinflar · 20 savol',()=>exam())
+ for(const g of grades){
+   const ids=byGrade(g).filter(i=>n!==2||catalog[i].video?.includes(uz?'uz':'ru'))
+   if(ids.length)btn(gradeName(g),()=>n===3?exam(g):gradeMenu(n,g,ids))
+ }
+}
+function gradeMenu(n,g,ids){
+ screen(gradeName(g))
+ if(n===0)btn('Итоговый тест · 20|Yakuniy test · 20',()=>exam(g))
+ const sources=[...new Set(ids.map(i=>catalog[i].source))]
+ const open=source=>chapterMenu(n,g,source,ids.filter(i=>catalog[i].source===source))
+ if(g===7&&n!==2)btn('Биология · 2022 · PDF|Biologiya · 2022 · PDF',n===1?book7:tests7)
+ if(sources.length===1&&g!==7&&n!==0)return open(sources[0])
+ for(const source of sources)btn(books[source]||'Повторение|Takrorlash',()=>open(source))
+}
+function chapterMenu(n,g,source,ids){
+ screen(books[source]||gradeName(g))
+ if(source===undefined)return paragraphMenu(n,gradeName(g),ids)
+ for(const ch of ['Kirish','I','II','III','IV','V']){
+   const group=ids.filter(i=>catalog[i].chapter===ch).sort((a,b)=>parseFloat(catalog[a].number)-parseFloat(catalog[b].number))
+   if(!group.length)continue
+   const title=(ch==='Kirish'?'':ch+' · ')+t(source===11?botany[['I','II','III','IV','V'].indexOf(ch)]:chapters[source])
+   btn(title,()=>paragraphMenu(n,title,group))
+ }
+}
+function paragraphMenu(n,title,ids){
+ screen(title)
+ if(n===0&&ids.length>1)btn('Тест по главе|Bob bo‘yicha test',()=>quiz(shuffle(bankFor(ids)).slice(0,20)))
+ for(const i of ids){
+   const num=catalog[i].number
+   btn((num&&num!=='0'?'§ '+num+' · ':'')+t(data[i][0]),()=>n===0?unitTest(i):lesson(i,n))
+ }
+}
 function lesson(i,n){
  if(needsContent([i],()=>lesson(i,n)))return
- screen(nameOf(i));if(unitFor(i))el("p",unitFor(i).intro);else if(n==2){let a=el('a','Найти урок на YouTube ↗|YouTube orqali izlash ↗');a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(t('биология урок |biologiya dars ')+nameOf(i));a.target='_blank'}
- else el('p','Краткий конспект • PDF пока нет|Qisqa konspekt • PDF hali yo‘q')
- let d=data[i];for(let k=1;k<9;k+=2)el('p',t(d[k])+' — '+t(d[k+1]));btn(labels[0],()=>unitFor(i)?unitTest(i):quiz(all.filter(q=>q.i==i)))}
+ const entry=catalog[i].entry
+ screen(nameOf(i))
+ const video=entry.videos?.[uz?'uz':'ru']
+ if(n===2&&video){
+   const a=el('a')
+   a.textContent=video.title+' · '+video.channel+' ↗'
+   a.href=video.url
+   a.target='_blank'
+   a.rel='noopener noreferrer'
+ }
+ if(entry.intro)el('p',entry.intro)
+ for(let k=1;k<9;k+=2)el('p',t(data[i][k])+' — '+t(data[i][k+1]))
+ for(const line of entry.body||[])el('p',line)
+ btn(labels[0],()=>unitTest(i))
+}
 function shuffle(a){for(let i=a.length-1;i;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function quiz(list){
  if(needsContent(list.map(q=>q.i),()=>quiz(list)))return
  let started=Date.now(),items=shuffle([...list]),bad=[],idx=0
- function next(){if(idx==items.length){localStorage.errors=JSON.stringify(bad);let score=(idx-bad.length)+' / '+idx;hist.unshift(new Date().toLocaleDateString()+' · '+(idx==20?'7–11':unitFor(items[0].i)?unitFor(items[0].i).grade:items[0].i>=start7?"7 · PDF":items[0].i+7)+' · '+score);localStorage.results=JSON.stringify(hist)
+ function next(){if(idx==items.length){localStorage.errors=JSON.stringify(bad);let score=(idx-bad.length)+' / '+idx;hist.unshift(new Date().toLocaleDateString()+' · '+(idx==20?(new Set(items.map(q=>catalog[q.i].grade)).size===1?catalog[items[0].i].grade:'6–11'):unitFor(items[0].i)?unitFor(items[0].i).grade:items[0].i>=start7?"7 · PDF":items[0].i+7)+' · '+score);localStorage.results=JSON.stringify(hist)
  screen(t('Верно |To‘g‘ri ')+score);let pct=Math.round(100*(idx-bad.length)/idx);page.className='result';if(pct>=75)celebrate();let ring=el('strong',pct+'%');ring.style.setProperty('--score',pct+'%');el('p','+'+(idx-bad.length)*10+' XP  ·  '+Math.round((Date.now()-started)/1000)+t(' сек.| soniya'));if(bad.length)btn('Повторить ошибки|Xatolarni takrorlash',()=>quiz(bad));if(bad.length)el('h3','Разбор ошибок|Xatolar tahlili')
- for(let {i,k,j} of bad){let d=data[i];el('p',t(d[k+1])+'\n✗ '+t(d[j])+'\n✓ '+t(d[k]));if(i>=start7&&i<extraStart)read7([[7,7,8,7],[37,37,37,37],[48,51,56,59],[169,169,169,169]][i-start7][(k-1)/2]);else btn(nameOf(i)+' →',()=>lesson(i,2))}btn('Повторить|Takrorlash',()=>quiz(list));return}
- let {i,k}=items[idx],d=data[i];screen(nameOf(i));el('p',(idx+1)+' / '+items.length);page.className="quiz";let bar=el('progress');bar.max=items.length;bar.value=idx+1;el('h3',d[k+1]);shuffle([1,3,5,7]).forEach(j=>btn(d[j],async e=>{let b=e.currentTarget,buttons=[...page.querySelectorAll("button")];buttons.forEach(x=>x.disabled=true);try{let ok=j===k;record(i,k,ok);if(!ok)bad.push({i,k,j});b.className=ok?"yes":"no";idx++;setTimeout(()=>{if(b.isConnected)next()},400)}catch{buttons.forEach(x=>x.disabled=false);el("p","Повторите попытку|Qayta urining")}}))}
+ for(let {i,k,j} of bad){let d=data[i];el('p',promptFor(i,k)+'\n✗ '+t(d[j])+'\n✓ '+t(d[answerKey(i,k)]));if(i>=start7&&i<extraStart)read7([[7,7,8,7],[37,37,37,37],[48,51,56,59],[169,169,169,169]][i-start7][(k-1)/2]);else btn(nameOf(i)+' →',()=>lesson(i,1))}btn('Повторить|Takrorlash',()=>quiz(list));return}
+ let {i,k}=items[idx],d=data[i];screen(nameOf(i));el('p',(idx+1)+' / '+items.length);page.className="quiz";let bar=el('progress');bar.max=items.length;bar.value=idx+1;el('h3',promptFor(i,k));shuffle([1,3,5,7]).forEach(j=>btn(d[j],async e=>{let b=e.currentTarget,buttons=[...page.querySelectorAll("button")];buttons.forEach(x=>x.disabled=true);try{let ok=j===answerKey(i,k);record(i,k,ok);if(!ok)bad.push({i,k,j});b.className=ok?"yes":"no";idx++;setTimeout(()=>{if(b.isConnected)next()},400)}catch{buttons.forEach(x=>x.disabled=false);el("p","Повторите попытку|Qayta urining")}}))}
  next()}

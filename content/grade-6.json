@@ -1,1 +1,2842 @@
-{"rows":{"9":{"row":["Жизненные формы растений|O‘simliklarning hayotiy shakllari","Дерево|Daraxt","Многолетнее растение с одним главным одревесневшим стволом, как у яблони|Olma kabi bitta asosiy yog‘ochlashgan tanaga ega ko‘p yillik o‘simlik","Кустарник|Buta","У основания образуется несколько древесных стволиков, как у шиповника|Na’matak kabi tup tagidan bir nechta yog‘ochlashgan poya chiqaradigan o‘simlik","Полукустарник|Yarimbuta","Нижняя часть побегов древеснеет и зимует, верхняя ежегодно отмирает|Poyasining pastki qismi yog‘ochlashib qishlaydi, yuqori qismi har yili quriydi","Двулетняя трава|Ikki yillik o‘t","В первый год запасает питательные вещества, на второй цветёт, даёт семена и отмирает|Birinchi yili oziq modda to‘playdi, ikkinchi yili gullab, urug‘ beradi va quriydi"],"intro":"У яблони и шиповника побеги древеснеют. Чтобы различить их жизненные формы, посмотрите, сколько стволов отходит от основания. У трав важен срок жизни. Почему по высоте трудно отличить дерево от куста?|Olma va na’matakning novdalari yog‘ochlashadi. Hayotiy shaklini farqlash uchun tup tagidan nechta tana chiqishini kuzating. O‘tlarda yashash muddati muhim. Nega daraxtni butadan faqat bo‘yiga qarab ajratish qiyin?","grade":6,"source":11,"pages":"8-11","section":"I/3"}}}
+{
+  "rows": {
+    "9": {
+      "row": [
+        "Жизненные формы растений|O‘simliklarning hayotiy shakllari",
+        "Дерево|Daraxt",
+        "Многолетнее растение с одним главным одревесневшим стволом, как у яблони|Olma kabi bitta asosiy yog‘ochlashgan tanaga ega ko‘p yillik o‘simlik",
+        "Кустарник|Buta",
+        "У основания образуется несколько древесных стволиков, как у шиповника|Na’matak kabi tup tagidan bir nechta yog‘ochlashgan poya chiqaradigan o‘simlik",
+        "Полукустарник|Yarimbuta",
+        "Нижняя часть побегов древеснеет и зимует, верхняя ежегодно отмирает|Poyasining pastki qismi yog‘ochlashib qishlaydi, yuqori qismi har yili quriydi",
+        "Двулетняя трава|Ikki yillik o‘t",
+        "В первый год запасает питательные вещества, на второй цветёт, даёт семена и отмирает|Birinchi yili oziq modda to‘playdi, ikkinchi yili gullab, urug‘ beradi va quriydi"
+      ],
+      "intro": "У яблони и шиповника побеги древеснеют. Чтобы различить их жизненные формы, посмотрите, сколько стволов отходит от основания. У трав важен срок жизни. Почему по высоте трудно отличить дерево от куста?|Olma va na’matakning novdalari yog‘ochlashadi. Hayotiy shaklini farqlash uchun tup tagidan nechta tana chiqishini kuzating. O‘tlarda yashash muddati muhim. Nega daraxtni butadan faqat bo‘yiga qarab ajratish qiyin?",
+      "grade": 6,
+      "source": 11,
+      "pages": "8-11",
+      "section": "I/3",
+      "videos": {
+        "ru": {
+          "id": "rIuMCpQi7EY",
+          "title": "Жизненные формы растений. Биология. 6 класс",
+          "channel": "Домашняя школа Фоксфорд",
+          "seconds": 423,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=rIuMCpQi7EY",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "OS-RlP5y808",
+          "title": "6-sinf Biologiya(botanika) 3-mavzu O'simliklarning hayotiy shakllari",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 816,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=OS-RlP5y808",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "У абрикоса один многолетний ствол и крона. Какая это форма?|O‘rikning bitta ko‘p yillik tanasi va shox-shabbasi bor. Bu qaysi shakl?"
+        },
+        {
+          "correct": 3,
+          "text": "Как классифицировать шиповник с несколькими зимующими древесными стволиками?|Bir nechta yog‘ochlashgan tanasi qishlaydigan na’matak qaysi shaklga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Весной зелёные побеги отрастают на сохранившихся древесных основаниях. Верхушки вымерзали ежегодно. Что это?|Har bahor yog‘ochlashgan asosdan yashil novdalar o‘sadi. Uchki qismlar har yili quriydi. Bu nima?"
+        },
+        {
+          "correct": 7,
+          "text": "Морковь дала корнеплод в первый сезон и семена перед гибелью во второй. К какой группе она относится?|Sabzi birinchi mavsum ildizmeva, keyingi mavsum urug‘ berib quridi. U qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "У низкой формы растения сохранился один главный древесный ствол с кроной. Какая форма наиболее вероятна?|Past bo‘yli o‘simlikda bitta asosiy yog‘ochlashgan tana va shox-shabba bor. Eng ehtimoliy shakl qaysi?"
+        },
+        {
+          "correct": 3,
+          "text": "Старые одревесневшие стволики у основания сменяются новыми без единого главного ствола. Определите форму.|Asosdagi eski yog‘ochlashgan tanalar yangilanadi, yagona asosiy tana yo‘q. Shaklni aniqlang."
+        }
+      ],
+      "body": [
+        "Высота зависит от условий. В горах сильный ветер и холод ограничивают рост можжевельника. Даже низкое растение может сохранять древесный ствол много лет. Для определения жизненной формы сначала найдите основание побегов.|Balandlik sharoitga bog‘liq. Tog‘da kuchli shamol va sovuq archa o‘sishini cheklaydi. Past bo‘yli o‘simlik ham yog‘ochlashgan tanasini ko‘p yil saqlashi mumkin. Hayotiy shaklni aniqlash uchun avval novdalar asosini toping.",
+        "У кустарника старые стволики постепенно сменяются новыми. У полукустарника зимой сохраняются только нижние одревесневшие части побегов. Весной из их почек вырастают новые травянистые верхушки.|Butada eski tanalar asta-sekin yangilari bilan almashinadi. Yarimbutada qishda novdalarning faqat yog‘ochlashgan pastki qismi saqlanadi. Bahorda uning kurtaklaridan yangi o‘tsimon novdalar o‘sadi.",
+        "Однолетняя трава проходит путь от семени до семян за один сезон. Морковь обычно зацветает на второй год, а многолетние травы могут возобновлять рост много лет. Поэтому для определения срока жизни травы одного летнего наблюдения бывает мало.|Bir yillik o‘t bir mavsumda urug‘dan o‘sib yana urug‘ beradi. Sabzi odatda ikkinchi yili gullaydi, ko‘p yillik o‘tlar esa ko‘p yil qayta o‘sadi. Shu sababli o‘tning umrini aniqlash uchun bir yozgi kuzatuv yetarli bo‘lmasligi mumkin."
+      ]
+    },
+    "16": {
+      "grade": 6,
+      "source": 11,
+      "pages": "4-6",
+      "section": "I/1",
+      "intro": "Почему у одного растения листья широкие, а у другого узкие? Ботаника изучает растения и позволяет рассмотреть этот вопрос с разных сторон. Сначала опишем лист, затем разберёмся, как он устроен и работает.|Nega bir o‘simlikning bargi keng, boshqasiniki esa ensiz? Botanika o‘simliklarni o‘rganadi va bu savolga turli tomondan yondashadi. Avval bargni tasvirlaymiz, keyin uning tuzilishi va faoliyatini tushuntiramiz.",
+      "row": [
+        "Ботаника как наука|Botanika fan sifatida",
+        "Морфология|Morfologiya",
+        "Изучает форму и внешнее строение органов|Organlarning shakli va tashqi tuzilishini o‘rganadi",
+        "Анатомия|Anatomiya",
+        "Исследует внутреннее строение органов|Organlarning ichki tuzilishini o‘rganadi",
+        "Физиология|Fiziologiya",
+        "Объясняет процессы жизнедеятельности растений|O‘simliklarning hayotiy jarayonlarini tushuntiradi",
+        "Экология растений|O‘simliklar ekologiyasi",
+        "Изучает связи растений со средой обитания|O‘simliklarning yashash muhiti bilan aloqalarini o‘rganadi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "_asvCJQChzo",
+          "title": "Ботаника — наука о растениях | Биология 6 класс | Домашняя школа Фоксфорда",
+          "channel": "Домашняя школа Фоксфорда",
+          "seconds": 1000,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=_asvCJQChzo",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "XxxLO_9NjtE",
+          "title": "6-sinf Botanika 1-mavzu \"Botanika - o'simliklar haqidagi fan\"",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 545,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=XxxLO_9NjtE",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какому разделу относится описание зубчатого края листа?|Bargning tishli chetini tasvirlash qaysi bo‘limga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой раздел изучает расположение тканей на срезе корня?|Ildiz kesmasida to‘qimalar joylashishini qaysi bo‘lim o‘rganadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Куда отнести вопрос о том, как образуются сахара на свету?|Yorug‘likda shakar qanday hosil bo‘lishini qaysi bo‘lim tushuntiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой раздел изучает влияние засухи на распространение вида?|Qurg‘oqchilikning tur tarqalishiga ta’sirini qaysi bo‘lim o‘rganadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Кто из специалистов исследует число слоёв клеток в коре стебля? Выберите раздел.|Poya po‘stlog‘idagi hujayra qatlamlari sonini qaysi soha mutaxassisi tekshiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "В какой раздел поместить рисунки расположения листьев на ветке?|Novdada barglarning joylashuvini aks ettirgan rasmlar qaysi bo‘limga kiradi?"
+        }
+      ],
+      "body": [
+        "Контур листовой пластинки виден без увеличения. На поперечном срезе можно различить слои клеток. Среди них есть клетки с зелёными пластидами, в которых на свету образуются органические вещества. Так наблюдения на разных уровнях помогают связать устройство листа с его работой.|Barg yaprog‘ining chetini oddiy ko‘z bilan ko‘rish mumkin. Ko‘ndalang kesmada hujayra qatlamlari ajralib turadi. Ular orasida yashil plastidali hujayralar bor. Yorug‘likda shu plastidalarda organik moddalar hosil bo‘ladi. Turli darajadagi kuzatishlar barg tuzilishini uning vazifasi bilan bog‘lashga yordam beradi.",
+        "Сравните листья на солнечной и затенённой сторонах кроны. Сначала запишите различия в размере, затем предложите объяснение. Размер можно измерить прямо сейчас. Чтобы проверить роль света, придётся учесть и другие условия, например доступность воды.|Daraxtning quyosh tushadigan va soyali tomonlaridagi barglarni taqqoslang. Avval o‘lchamdagi farqni yozing, so‘ng sababini taxmin qiling. O‘lchamni hozir o‘lchash mumkin. Yorug‘lik ta’sirini tekshirish uchun boshqa sharoitlarni, masalan, suv bilan ta’minlanishni ham hisobga olish kerak.",
+        "Если исследователь выясняет родство видов, он обращается к систематике. Если изучает отпечатки древних растений, ему нужна палеоботаника. Раздел ботаники определяет вопрос, который мы задаём об объекте.|Turlar qarindoshligini aniqlashda sistematikaga, qadimgi o‘simliklar izlarini o‘rganishda paleobotanikaga murojaat qilinadi. Botanika bo‘limi obyekt haqida qanday savol berishimizga bog‘liq."
+      ]
+    },
+    "17": {
+      "grade": 6,
+      "source": 11,
+      "pages": "7-8",
+      "section": "I/2",
+      "intro": "У яблони весной появляются цветки, летом на их месте растут плоды. При этом листья и корни продолжают снабжать растение необходимыми веществами. Какие органы обеспечивают рост, а какие участвуют в образовании нового поколения?|Olma daraxti bahorda gullaydi, yozda gullar o‘rnida mevalar o‘sadi. Barg va ildizlar esa o‘simlikni kerakli moddalar bilan ta’minlashda davom etadi. Qaysi organlar o‘sishni, qaysilari yangi avlod hosil bo‘lishini ta’minlaydi?",
+      "row": [
+        "Органы цветковых растений|Gulli o‘simliklarning organlari",
+        "Корень|Ildiz",
+        "Закрепляет растение в почве и поглощает воду с минеральными солями|O‘simlikni tuproqda tutib turadi, suv va mineral tuzlarni shimadi",
+        "Стебель|Poya",
+        "Ось побега, на которой располагаются листья и почки|Barg va kurtaklar joylashgan novda o‘qi",
+        "Цветок|Gul",
+        "Орган полового размножения, в котором формируются пыльца и семязачатки у обоеполых растений|Ikki jinsli bo‘lganda chang va urug‘kurtaklar hosil qiluvchi jinsiy ko‘payish organi",
+        "Плод|Meva",
+        "Развивается из завязи, иногда с участием других частей цветка, и защищает семена|Tugunchadan, ba’zan gulning boshqa qismlari ishtirokida rivojlanadi va urug‘larni himoya qiladi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "6cykrte5T4k",
+          "title": "6 класс - РУ - Биология - №5 - Особенности цветковых растений",
+          "channel": "MANAS TV",
+          "seconds": 1275,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=6cykrte5T4k",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "16xHqLtOWIc",
+          "title": "6-sinf Biologiya(botanika) 2-mavzu Gulli o'simliklar bilan umumiy tanishish",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 627,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=16xHqLtOWIc",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой орган всхода обычно первым закрепляется в земле?|Niholning qaysi organi odatda tuproqqa birinchi bo‘lib mahkamlanadi?"
+        },
+        {
+          "correct": 3,
+          "text": "На какой части побега можно найти узлы и междоузлия?|Novdaning qaysi qismida bo‘g‘im va bo‘g‘im oralig‘i bor?"
+        },
+        {
+          "correct": 5,
+          "text": "Где у яблони находятся тычинки и пестик?|Olmaning changchilari va urug‘chisi qayerda joylashgan?"
+        },
+        {
+          "correct": 7,
+          "text": "Чем является боб фасоли вместе со створками?|Loviya dukkagi pallalari bilan birga qanday organ hisoblanadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой орган растения посещают пчёлы за пыльцой?|Asalarilar chang yig‘ish uchun qaysi organga qo‘nadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что окружает косточку спелой вишни как целый орган?|Pishgan olcha danagini qaysi yaxlit organ o‘rab turadi?"
+        }
+      ],
+      "body": [
+        "Корень, стебель и лист называют вегетативными органами. Вода проходит от корня по стеблю к листьям. В зелёном листе на свету образуются органические вещества. Часть этих веществ поступает к растущим корням и созревающим плодам.|Ildiz, poya va barg vegetativ organlar deyiladi. Suv ildizdan poya orqali barglarga o‘tadi. Yashil bargda yorug‘lik ta’sirida organik moddalar hosil bo‘ladi. Ularning bir qismi o‘sayotgan ildiz va pishayotgan mevalarga yetib boradi.",
+        "Цветок, плод и семя относят к генеративным органам. После оплодотворения семязачаток превращается в семя. Внутри семени находится зародыш. Поэтому у разрезанного яблока семена можно отделить от окружающих тканей плода.|Gul, meva va urug‘ generativ organlardir. Urug‘lanishdan keyin urug‘kurtak urug‘ga aylanadi. Urug‘ ichida murtak bo‘ladi. Shuning uchun kesilgan olmada urug‘larni meva to‘qimalaridan ajratish mumkin.",
+        "Сравните яблоню и фасоль. У них разные размеры и плоды, но одинаковые основные группы органов. По отсутствию цветков зимой нельзя заключить, что яблоня не относится к цветковым. Учитывайте весь жизненный цикл.|Olma daraxti bilan loviyani taqqoslang. O‘lchami va mevasi farq qilsa ham, asosiy organ guruhlari bir xil. Qishda guli yo‘qligiga qarab olmani gulli o‘simliklar qatoridan chiqarib bo‘lmaydi. Butun hayot siklini hisobga oling."
+      ]
+    },
+    "18": {
+      "grade": 6,
+      "source": 11,
+      "pages": "12-15",
+      "section": "II/4",
+      "intro": "Мякоть арбуза и кожица лука выглядят по-разному, но обе состоят из клеток. Цитология изучает их строение и работу. На рисунке клетки сначала найдите наружную границу, затем рассмотрите содержимое.|Tarvuz eti va piyoz po‘sti turlicha ko‘rinsa ham, ikkalasi hujayralardan tuzilgan. Sitologiya hujayralarning tuzilishi va faoliyatini o‘rganadi. Rasmda avval hujayraning tashqi chegarasini toping, keyin ichki qismlarini ko‘ring.",
+      "row": [
+        "Строение растительной клетки|O‘simlik hujayrasining tuzilishi",
+        "Клеточная стенка|Hujayra devori",
+        "Прочная наружная структура, поддерживающая форму растительной клетки|O‘simlik hujayrasi shaklini saqlovchi mustahkam tashqi tuzilma",
+        "Ядро|Yadro",
+        "Содержит основную часть наследственной информации клетки растения|O‘simlik hujayrasi irsiy axborotining asosiy qismini saqlaydi",
+        "Вакуоль|Vakuola",
+        "Полость с клеточным соком, ограниченная мембраной|Membrana bilan chegaralangan, hujayra shirasi bilan to‘lgan bo‘shliq",
+        "Хлоропласт|Xloroplast",
+        "Зелёная пластида, в которой протекает фотосинтез|Fotosintez boradigan yashil plastida"
+      ],
+      "videos": {
+        "ru": {
+          "id": "4pxKvxAeHDw",
+          "title": "Биология 6 класс. Строение растительной клетки",
+          "channel": "Образование. Обучение - Znaika TV. Знайка.ру",
+          "seconds": 481,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=4pxKvxAeHDw",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "xjVONm9Cl9s",
+          "title": "O'simlik hujayrasining tuzilishi 6-Biologiya 4-Mavzu / Усимлик хужайрасининг тузилиши",
+          "channel": "Biologiya GRAND",
+          "seconds": 743,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=xjVONm9Cl9s",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какая структура расположена снаружи от плазматической мембраны клетки лука?|Piyoz hujayrasining plazmatik membranasi tashqarisida nima joylashgan?"
+        },
+        {
+          "correct": 3,
+          "text": "Где в клетке растения находится большинство хромосом?|O‘simlik hujayrasida xromosomalarning aksariyati qayerda joylashgan?"
+        },
+        {
+          "correct": 5,
+          "text": "Что обычно занимает центральную часть зрелой клетки и оттесняет ядро к краю?|Yetilgan hujayraning markazini odatda nima egallab, yadroni chetga suradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая из структур содержит хлорофилл?|Qaysi tuzilma xlorofill saqlaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "В какой полости растворены вещества клеточного сока?|Hujayra shirasidagi moddalar qaysi bo‘shliqda erigan?"
+        },
+        {
+          "correct": 1,
+          "text": "Что образует жёсткий каркас растительной клетки?|O‘simlik hujayrasining qattiq tayanchini nima hosil qiladi?"
+        }
+      ],
+      "body": [
+        "Под стенкой находится мембрана, регулирующая обмен веществ с окружающей средой. В цитоплазме расположены органоиды. В зрелой клетке крупная вакуоль часто занимает почти весь объём, а цитоплазма и ядро располагаются ближе к краю.|Devor ostida tashqi muhit bilan moddalar almashinuvini boshqaruvchi membrana joylashgan. Sitoplazmada organoidlar bo‘ladi. Yetilgan hujayrada yirik vakuola ko‘pincha deyarli butun hajmni egallaydi, sitoplazma va yadro esa chetroqda joylashadi.",
+        "Пластиды бывают разными. Зелёные хлоропласты содержат хлорофилл. Хромопласты придают частям растения жёлтые и оранжевые оттенки. Бесцветные лейкопласты могут запасать вещества. Поэтому отсутствие зелёной окраски у кожицы лука не означает отсутствия пластид.|Plastidalar turlicha bo‘ladi. Yashil xloroplastlar xlorofill saqlaydi. Xromoplastlar o‘simlik qismlariga sariq va to‘q sariq rang beradi. Rangsiz leykoplastlar moddalarni zaxiralashi mumkin. Piyoz po‘sti yashil bo‘lmagani unda plastidalar yo‘qligini anglatmaydi.",
+        "Сопоставьте рисунки клеток листа и луковицы. Плотные контуры помогают различить отдельные клетки, а зелёные пластиды указывают, где возможен фотосинтез. Строение клетки связано с работой органа.|Barg va piyozbosh hujayralari rasmlarini taqqoslang. Aniq chegaralar alohida hujayralarni ajratishga, yashil plastidalar esa fotosintez qayerda kechishini bilishga yordam beradi. Hujayra tuzilishi organ vazifasi bilan bog‘liq."
+      ]
+    },
+    "19": {
+      "grade": 6,
+      "source": 11,
+      "pages": "21-23",
+      "section": "III/7",
+      "intro": "У фасоли заметен один мощный корень, у пшеницы виден пучок тонких корней. Чтобы объяснить разницу, выясним происхождение каждого корня. Все корни одного растения вместе образуют корневую систему.|Loviyada bitta kuchli ildiz, bug‘doyda esa ingichka ildizlar tutami ko‘rinadi. Farqini tushunish uchun har bir ildiz qayerdan hosil bo‘lishini bilib olamiz. Bitta o‘simlikning barcha ildizlari birgalikda ildiz tizimini hosil qiladi.",
+      "row": [
+        "Виды корней и корневые системы|Ildiz turlari va tizimlari",
+        "Главный корень|Asosiy ildiz",
+        "Развивается из зародышевого корешка семени|Urug‘ murtagining ildizchasidan rivojlanadi",
+        "Боковой корень|Yon ildiz",
+        "Возникает как ответвление уже имеющегося корня|Mavjud ildizning shoxlanishidan hosil bo‘ladi",
+        "Придаточный корень|Qo‘shimcha ildiz",
+        "Возникает на стебле или листе|Poya yoki bargdan hosil bo‘ladi",
+        "Мочковатая система|Popuk ildiz tizimi",
+        "Совокупность корней без выраженного главного корня|Asosiy ildizi yaqqol ajralmaydigan ildizlar majmuasi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "fZQtdN7WEh4",
+          "title": "Б6кс 08 Виды корней и типы корневых систем",
+          "channel": "Дедушка ГуРу",
+          "seconds": 416,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=fZQtdN7WEh4",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "4XW5tcvnsPM",
+          "title": "6-sinf botanika 7-dars: ildiz turlari va tizimlari 6-синф биология илдиз турлари ва тизимлари",
+          "channel": "Boburjon",
+          "seconds": 244,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=4XW5tcvnsPM",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что образует центральную ось стержневой системы фасоли?|Loviyaning o‘q ildiz tizimi markaziy o‘qini nima hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "На корне, выросшем из стебля, появилось ответвление. Как называется именно ответвление?|Poyadan o‘sgan ildiz shoxlandi. Shu shoxning o‘zi qanday ataladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой корень вырос прямо на листе бегонии?|Begoniya bargining o‘zidan qaysi ildiz o‘sib chiqdi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что обозначает весь пучок сходных корней пшеницы?|Bug‘doyning o‘xshash ildizlari butun tutami qanday ataladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как назвать отдельный корень, отходящий от узла стебля кукурузы?|Makkajo‘xori poyasi bo‘g‘imidan chiqqan bitta ildiz nima deyiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "К какому виду относится корень второго порядка, выросший на главном?|Asosiy ildizdan chiqqan ikkinchi tartibli ildiz qaysi turga kiradi?"
+        }
+      ],
+      "body": [
+        "Когда главный корень быстро растёт и остаётся заметно толще остальных, образуется стержневая система. От него отходят боковые корни, которые тоже ветвятся. Чем сильнее разветвление, тем с большим объёмом почвы соприкасается растение.|Asosiy ildiz tez o‘sib, qolganlaridan ancha yo‘g‘on bo‘lsa, o‘q ildiz tizimi shakllanadi. Undan yon ildizlar chiqadi, ular ham shoxlanadi. Shoxlanish kuchaygan sari o‘simlik tuproqning kattaroq hajmi bilan tutashadi.",
+        "У злаков из основания стебля вырастает много придаточных корней. На каждом из них могут появиться боковые. Слово «придаточный» указывает на место возникновения корня, а слово «мочковатая» описывает всю систему.|Boshoqdoshlar poyasining asosidan ko‘plab qo‘shimcha ildiz chiqadi. Ularning har birida yon ildizlar rivojlanishi mumkin. «Qo‘shimcha» so‘zi ildizning kelib chiqishini, «popuk» esa butun tizimning ko‘rinishini ifodalaydi.",
+        "На рисунке бегонии проследите корень до места его соединения с листом. Найдите его ответвления. Даже если два тонких корня одинаковы по длине, их происхождение может различаться.|Begoniya rasmida ildizni barg bilan tutashgan joyigacha kuzating. Uning shoxlarini toping. Ikki ingichka ildiz uzunligi bir xil bo‘lsa ham, kelib chiqishi farq qilishi mumkin."
+      ]
+    },
+    "20": {
+      "grade": 6,
+      "source": 11,
+      "pages": "65-68",
+      "section": "IV/27",
+      "intro": "Откуда берётся углерод в сладких плодах? Корень поглощает воду и минеральные вещества. Основным источником углерода для растения служит газ из воздуха. В зелёных частях растения энергия света помогает создавать органические вещества.|Shirin mevadagi uglerod qayerdan keladi? Ildiz suv va mineral moddalarni shimadi. O‘simlik uchun asosiy uglerod manbai havodagi gazdir. O‘simlikning yashil qismlarida yorug‘lik energiyasi yordamida organik moddalar hosil bo‘ladi.",
+      "row": [
+        "Образование органических веществ в листе|Barglarda organik moddalarning hosil bo‘lishi",
+        "Углекислый газ|Karbonat angidrid",
+        "Исходное вещество фотосинтеза, поставляющее углерод|Fotosintez uchun uglerod yetkazib beruvchi boshlang‘ich modda",
+        "Хлорофилл|Xlorofill",
+        "Зелёный пигмент, поглощающий энергию света|Yorug‘lik energiyasini yutuvchi yashil pigment",
+        "Крахмал|Kraxmal",
+        "Запасное вещество, образующееся из множества остатков глюкозы|Ko‘plab glukoza qoldiqlaridan hosil bo‘ladigan zaxira modda",
+        "Кислород|Kislorod",
+        "Газ, выделяющийся при фотосинтезе зелёных растений|Yashil o‘simliklar fotosintezida ajralib chiqadigan gaz"
+      ],
+      "videos": {
+        "ru": {
+          "id": "Gi8swK3AHMU",
+          "title": "Биология 6 класс. Фотосинтез",
+          "channel": "InternetUrok.ru",
+          "seconds": 587,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=Gi8swK3AHMU",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 5,
+          "text": "Какое вещество обнаруживают по синему окрашиванию йодом?|Yod bilan ko‘k rang berishiga qarab qaysi modda aniqlanadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой газ поступает из воздуха в лист для образования сахаров?|Shakar hosil bo‘lishi uchun havodan bargga qaysi gaz kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой газ выделяет лист при фотосинтезе и расходует при дыхании?|Barg fotosintezda qaysi gazni chiqaradi va nafas olishda sarflaydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Чего не хватает белым участкам пёстрого листа для поглощения света при фотосинтезе?|Ola bargning oq qismlarida fotosintez uchun yorug‘likni yutuvchi qaysi modda yetishmaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какое из этих веществ откладывается в клубнях картофеля в виде зёрен?|Bu moddalardan qaysi biri kartoshka tugunagida donachalar shaklida to‘planadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Вход какого вещества для фотосинтеза затрудняется при закрытии устьиц?|Og‘izchalar yopilsa, fotosintez uchun qaysi moddaning kirishi qiyinlashadi?"
+        }
+      ],
+      "body": [
+        "Через устьица углекислый газ проникает внутрь листа, а вода поступает по сосудам. В хлоропластах с участием хлорофилла энергия света преобразуется в химическую энергию. Она используется для образования углеводов.|Barg og‘izchalari orqali karbonat angidrid kiradi, suv esa o‘tkazuvchi naylar orqali keladi. Xloroplastlarda xlorofill ishtirokida yorug‘lik energiyasi kimyoviy energiyaga aylanadi. Bu energiya uglevodlar hosil bo‘lishiga sarflanadi.",
+        "Часть сахаров превращается в крахмал. Другая часть в растворимой форме переносится по ситовидным трубкам к корням, плодам и молодым побегам. Удаление большого числа здоровых листьев уменьшает поступление сахаров к плодам.|Shakarlarning bir qismi kraxmalga aylanadi. Boshqa qismi erigan holda elaksimon naylar orqali ildiz, meva va yosh novdalarga boradi. Ko‘p sog‘lom barglar olib tashlansa, mevaga kamroq shakar yetib boradi.",
+        "На рисунке 60 сравните освещённую и закрытую части листа. Тёмная окраска после обработки йодом указывает на крахмал. Если начальные условия одинаковы, различие показывает роль света в накоплении крахмала.|60-rasmda bargning yoritilgan va yopilgan qismlarini taqqoslang. Yod ta’sirida to‘q rang paydo bo‘lishi kraxmal borligini bildiradi. Boshlang‘ich sharoitlar bir xil bo‘lsa, farq kraxmal to‘planishida yorug‘likning rolini ko‘rsatadi."
+      ]
+    },
+    "21": {
+      "grade": 6,
+      "source": 11,
+      "pages": "139-141",
+      "section": "V/59",
+      "intro": "Отпечаток древнего растения позволяет судить о форме его побегов. Сравнивая находки в слоях горных пород разного возраста, учёные восстанавливают историю растительного мира. Какие признаки помогли растениям освоить сушу?|Qadimgi o‘simlik izi novdalar shakli haqida ma’lumot beradi. Olimlar turli yoshdagi tog‘ jinslari qatlamlaridagi topilmalarni taqqoslab, o‘simliklar tarixini tiklaydilar. Qaysi belgilar quruqlikni egallashga yordam bergan?",
+      "row": [
+        "Развитие растительного мира на Земле|Yerda o‘simliklar dunyosining rivojlanishi",
+        "Водоросли|Suvo‘tlar",
+        "Преимущественно водные организмы без настоящих корней, стеблей и листьев|Haqiqiy ildiz, poya va barglari bo‘lmagan, asosan suvda yashovchi organizmlar",
+        "Папоротники|Qirqquloqlar",
+        "Сосудистые споровые растения с крупными листьями, у многих спорангии собраны снизу листа|Yirik bargli sporali tomirli o‘simliklar, ko‘pchiligida sporangiylar barg ostida to‘planadi",
+        "Голосеменные|Ochiq urug‘lilar",
+        "Семенные растения, у которых семязачатки не заключены в завязь|Urug‘kurtaklari tuguncha ichida joylashmagan urug‘li o‘simliklar",
+        "Покрытосеменные|Yopiq urug‘lilar",
+        "Цветковые растения с семенами внутри плода|Urug‘lari meva ichida bo‘ladigan gulli o‘simliklar"
+      ],
+      "videos": {
+        "ru": {
+          "id": "wORA9vdsvqo",
+          "title": "БИОЛОГИЯ 6 класс: Происхождение растений. Основные этапы развития растительного мира",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 265,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=wORA9vdsvqo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 5,
+          "text": "К какой группе относится можжевельник?|Archa qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "У ископаемого растения обнаружен плод с семенами. К какой группе оно относится?|Qazilma o‘simlikda urug‘li meva topildi. U qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "У растения есть корни и листья со спорангиями, но нет семян. Какая из групп подходит?|O‘simlikning ildizi va sporangiyli bargi bor, ammo urug‘i yo‘q. Qaysi guruh mos keladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Где среди этих групп встречаются одноклеточные зелёные организмы?|Ushbu guruhlardan qaysisida bir hujayrali yashil organizmlar uchraydi?"
+        },
+        {
+          "correct": 5,
+          "text": "У растения на чешуях шишек открыто лежат семена. Определите группу.|O‘simlik urug‘lari qubba tangachalarida ochiq joylashgan. Guruhni aniqlang."
+        },
+        {
+          "correct": 7,
+          "text": "У какой группы завязь цветка превращается в плод?|Qaysi guruhda gul tugunchasi mevaga aylanadi?"
+        }
+      ],
+      "body": [
+        "В воде тело поддерживается окружающей жидкостью. На суше растению необходимы опора, защита от высыхания и перенос воды между частями тела. У древних наземных растений, таких как риния, побеги ветвились, но привычных нам листьев ещё не было.|Suvda tana atrofdagi suyuqlikka tayanadi. Quruqlikda o‘simlikka tayanch, qurib qolishdan himoya va tana qismlari orasida suv tashish zarur. Riniya singari qadimgi quruqlik o‘simliklarining novdalari shoxlangan, ammo hozir biz biladigan barglari hali bo‘lmagan.",
+        "Во влажных лесах прошлого росли древовидные споровые растения. Для оплодотворения у папоротников нужна капля воды. У семенных растений перенос пыльцы и защита зародыша внутри семени уменьшили зависимость размножения от воды на поверхности почвы.|O‘tmishdagi nam o‘rmonlarda daraxtsimon sporali o‘simliklar o‘sgan. Qirqquloqlarda urug‘lanish uchun suv tomchisi kerak. Urug‘li o‘simliklarda changning ko‘chishi va murtakning urug‘ ichida himoyalanishi ko‘payishning tuproq yuzasidagi suvga bog‘liqligini kamaytirdi.",
+        "Сравните можжевельник и шиповник. У обоих образуются семена, но только у шиповника есть цветки и плоды. Появление новых групп не означало исчезновения всех прежних групп. Их представители существуют одновременно и сегодня.|Archa va na’matakni taqqoslang. Ikkalasida ham urug‘ hosil bo‘ladi, lekin faqat na’matakda gul va meva bor. Yangi guruhlar paydo bo‘lishi oldingi barcha guruhlar yo‘qolganini anglatmaydi. Ularning vakillari bugun ham birga yashaydi."
+      ]
+    },
+    "22": {
+      "grade": 6,
+      "source": 11,
+      "pages": "15-18",
+      "section": "II/5",
+      "intro": "Как из маленького проростка вырастает дерево? Его клетки получают вещества, дышат, увеличиваются и делятся. Эти процессы связаны, но у каждого есть свой результат. Рост отдельной клетки и увеличение числа клеток можно различить на рисунке.|Kichik nihol qanday qilib daraxtga aylanadi? Uning hujayralari moddalarni qabul qiladi, nafas oladi, o‘sadi va bo‘linadi. Bu jarayonlar bog‘liq, lekin har birining o‘z natijasi bor. Rasmda alohida hujayraning o‘sishi va hujayralar soni ortishini farqlash mumkin.",
+      "row": [
+        "Жизнедеятельность растительных клеток|O‘simlik hujayralarining hayotiy faoliyati",
+        "Движение цитоплазмы|Sitoplazma harakati",
+        "Перемещение внутреннего содержимого клетки, заметное по движению пластид|Plastidalar siljishidan bilish mumkin bo‘lgan hujayra ichki qismining harakati",
+        "Клеточное дыхание|Hujayraviy nafas olish",
+        "Расщепление органических веществ с высвобождением энергии для работы клетки|Organik moddalar parchalanib, hujayra faoliyati uchun energiya ajralishi",
+        "Рост клетки|Hujayraning o‘sishi",
+        "Необратимое увеличение размеров отдельной клетки|Alohida hujayra o‘lchamining qaytmas tarzda kattalashishi",
+        "Деление клетки|Hujayraning bo‘linishi",
+        "Образование дочерних клеток из материнской|Ona hujayradan qiz hujayralarning hosil bo‘lishi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "qVCitssPyU0",
+          "title": "Б6кс 04 Жизнедеятельность клетки, её деление и рост",
+          "channel": "Дедушка ГуРу",
+          "seconds": 438,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=qVCitssPyU0",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "ivoJP50DT5k",
+          "title": "6-sinf Biologiya(botanika) 5-mavzu O'simlik hujayralarining hayotiy faoliyati.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 555,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=ivoJP50DT5k",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Хлоропласты смещаются вдоль стенки неподвижной клетки. Что наблюдают?|Xloroplastlar harakatsiz hujayra devori bo‘ylab siljiydi. Nima kuzatilmoqda?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой процесс снабжает клетки корня энергией ночью?|Tunda ildiz hujayralarini qaysi jarayon energiya bilan ta’minlaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Одна молодая клетка вытянулась и сохранила одно ядро. Какой процесс наблюдали?|Bitta yosh hujayra uzayib, bitta yadrosini saqladi. Qaysi jarayon kuzatildi?"
+        },
+        {
+          "correct": 7,
+          "text": "На месте четырёх клеток появилось восемь. Что увеличило их число?|To‘rtta hujayra o‘rnida sakkizta paydo bo‘ldi. Nima ularning sonini oshirdi?"
+        },
+        {
+          "correct": 7,
+          "text": "При каком процессе формируется перегородка между двумя дочерними клетками?|Qaysi jarayonda ikkita qiz hujayra orasida to‘siq paydo bo‘ladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой процесс в клетках листа с участием кислорода сопровождается выделением углекислого газа?|Barg hujayralaridagi kislorod ishtirok etadigan qaysi jarayonda karbonat angidrid ajraladi?"
+        }
+      ],
+      "body": [
+        "Соседние живые клетки обмениваются веществами. Внутри клетки движущаяся цитоплазма помогает распределять вещества между её частями. В клетках листа элодеи вместе с потоком перемещаются хлоропласты. Внешняя стенка при этом остаётся на месте.|Qo‘shni tirik hujayralar moddalar almashadi. Hujayra ichida harakatlanuvchi sitoplazma moddalarni uning qismlari orasida taqsimlashga yordam beradi. Elodeya bargi hujayralarida xloroplastlar oqim bilan birga siljiydi. Tashqi devor esa joyida qoladi.",
+        "В молодой клетке мелкие вакуоли могут объединяться. По мере поступления воды вакуоль увеличивается, растяжимая стенка растёт. Для образования новых клеток наследственный материал предварительно удваивается. После разделения ядра между дочерними клетками формируется перегородка.|Yosh hujayrada mayda vakuolalar qo‘shilishi mumkin. Suv kirgan sari vakuola kattalashadi, cho‘ziluvchan devor o‘sadi. Yangi hujayralar hosil bo‘lishidan avval irsiy material ikki hissa ortadi. Yadro bo‘lingach, qiz hujayralar orasida to‘siq hosil bo‘ladi.",
+        "Если четыре клетки стали крупнее, их число осталось прежним. Если каждая из четырёх разделилась один раз, получилось восемь клеток. Удлинение корня зависит от обоих процессов. Найдите на схеме участок с мелкими клетками и участок с вытянутыми.|To‘rtta hujayra yiriklashsa, soni o‘zgarmaydi. Har biri bir martadan bo‘linsa, sakkizta hujayra hosil bo‘ladi. Ildizning uzayishi har ikkala jarayonga bog‘liq. Chizmada mayda hujayrali va cho‘zilgan hujayrali qismlarni toping."
+      ]
+    },
+    "23": {
+      "grade": 6,
+      "source": 11,
+      "pages": "18-21",
+      "section": "II/6",
+      "intro": "Чем кожица листа отличается от его жилки? У них разные задачи и разное строение клеток. Группа клеток, связанных происхождением и выполняющих общую работу, образует ткань. Несколько тканей вместе образуют орган.|Barg po‘sti uning tomiridan nimasi bilan farq qiladi? Ularning vazifalari va hujayralari tuzilishi turlicha. Kelib chiqishi bir-biriga bog‘liq va umumiy vazifani bajaradigan hujayralar guruhi to‘qima hosil qiladi. Bir nechta to‘qima birgalikda organni tashkil etadi.",
+      "row": [
+        "Растительные ткани|O‘simlik to‘qimalari",
+        "Образовательная ткань|Hosil qiluvchi to‘qima",
+        "Даёт начало новым клеткам благодаря частому делению|Tez-tez bo‘linish orqali yangi hujayralar hosil qiladi",
+        "Покровная ткань|Qoplovchi to‘qima",
+        "Защищает поверхность органа от повреждений и чрезмерной потери воды|Organ yuzasini shikastlanish va ortiqcha suv yo‘qotishdan himoya qiladi",
+        "Проводящая ткань|O‘tkazuvchi to‘qima",
+        "Обеспечивает перенос веществ на большие расстояния внутри растения|O‘simlik ichida moddalarni uzoq masofaga tashiydi",
+        "Механическая ткань|Mexanik to‘qima",
+        "Придаёт органам прочность за счёт утолщённых клеточных стенок|Qalinlashgan hujayra devorlari hisobiga organlarga mustahkamlik beradi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "exYu_H0nhBs",
+          "title": "БИОЛОГИЯ 6 класс: Ткани растений - Покровные",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 448,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=exYu_H0nhBs",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "YEOLpVzQkRQ",
+          "title": "6-sinf Biologiya(botanika) 6-mavzu O'simlik to'qimalari",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 721,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=YEOLpVzQkRQ",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какой ткани относят камбий?|Kambiy qaysi to‘qimaga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какую ткань представляет эпидерма молодого листа?|Yosh barg epidermasi qaysi to‘qimaga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "К какому типу тканей относятся ситовидные трубки флоэмы?|Floemaning elaksimon naylari qaysi to‘qima turiga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какую функцию выполняют прочные волокна, удерживающие стебель при ветре? Выберите ткань.|Shamolda poyani tutib turuvchi mustahkam tolalar qaysi to‘qimaga kiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какая ткань на верхушке корня образует новые клетки?|Ildiz uchida yangi hujayralarni qaysi to‘qima hosil qiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой тип ткани повреждён, если прерван путь воды по сосудам древесины?|Yog‘ochlik naylarida suv yo‘li uzilsa, qaysi turdagi to‘qima shikastlangan?"
+        }
+      ],
+      "body": [
+        "На верхушках побега и корня деление клеток обеспечивает рост в длину. Камбий между древесиной и лубом даёт новые клетки, благодаря которым стебель утолщается. Часть молодых клеток приобретает особое строение и выполняет определённую работу.|Novda va ildiz uchlarida hujayralar bo‘linishi bo‘yiga o‘sishni ta’minlaydi. Yog‘ochlik va lub orasidagi kambiy yangi hujayralar hosil qiladi va poya yo‘g‘onlashadi. Yosh hujayralarning bir qismi maxsus tuzilishga ega bo‘lib, muayyan vazifa bajaradi.",
+        "По сосудам ксилемы от корней к листьям поступают вода и минеральные соли. По ситовидным трубкам флоэмы сахара перемещаются от места образования к растущим или запасающим органам. Поэтому повреждение луба может нарушить питание корней.|Ksilema naylari orqali ildizdan barglarga suv va mineral tuzlar boradi. Floema elaksimon naylari bo‘ylab shakar hosil bo‘lgan joyidan o‘sayotgan yoki zaxira to‘playotgan organlarga o‘tadi. Shuning uchun lub shikastlansa, ildizlar oziqlanishi buzilishi mumkin.",
+        "В мякоти листа основная ткань с хлоропластами образует органические вещества. В клубне основная ткань запасает их. Сравните срез листа с рисунком 14. Прозрачная кожица пропускает свет к зелёным клеткам, а жилки обеспечивают транспорт и опору.|Barg etidagi xloroplastli asosiy to‘qima organik moddalar hosil qiladi. Tugunakda asosiy to‘qima ularni zaxiralaydi. Barg kesmasini 14-rasm bilan taqqoslang. Shaffof po‘st yorug‘likni yashil hujayralarga o‘tkazadi, tomirlar esa tashish va tayanch vazifasini bajaradi."
+      ]
+    },
+    "24": {
+      "grade": 6,
+      "source": 11,
+      "pages": "23-26",
+      "section": "III/8",
+      "intro": "Корень продвигается между частицами почвы. Самый кончик испытывает трение, а чуть выше видна светлая бахрома. Эти участки выполняют разную работу.|Ildiz tuproq zarralari orasidan o‘tadi. Eng uchi ishqalanadi, undan yuqorida oqish tuklar ko‘rinadi. Bu qismlarning vazifasi turlicha.",
+      "row": [
+        "Внутреннее строение корня|Ildizning ichki tuzilishi",
+        "Чехлик|Ildiz qinchasi",
+        "Защищает нежную верхушку|Nozik uchni himoyalaydi",
+        "Зона деления|Bo‘linish zonasi",
+        "Образует новые клетки у верхушки|Uchida yangi hujayralar hosil qiladi",
+        "Зона растяжения|Cho‘zilish zonasi",
+        "Здесь молодые клетки удлиняются|Bu yerda yosh hujayralar uzayadi",
+        "Зона всасывания|Shimish zonasi",
+        "Участок с корневыми волосками|Ildiz tukchalari joylashgan qism"
+      ],
+      "body": [
+        "Волосок представляет собой вырост одной клетки. Через него вода с растворёнными веществами поступает в корень. Пройдя через кору, вода попадает в сосуды центральной части и движется к стеблю.|Tukcha bitta hujayraning o‘simtasidir. U orqali suv va erigan moddalar ildizga kiradi. Suv po‘stloqdan o‘tib markazdagi naylarga yetadi va poyaga ko‘tariladi.",
+        "При пересадке сохраняют ком земли, чтобы уберечь волоски. Старые волоски отмирают, новые возникают ближе к растущему кончику. Поэтому область поглощения смещается вслед за верхушкой.|Ko‘chatni ko‘chirishda tukchalarni asrash uchun ildiz atrofidagi tuproq saqlanadi. Eski tukchalar nobud bo‘lib, o‘sayotgan uchga yaqin joyda yangilari paydo bo‘ladi. Shimish qismi ham uch ortidan siljiydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "aRcQOEMt9wE",
+          "title": "6-класс |  Биология | Зоны корня. Внутреннее строение корня",
+          "channel": "Санарип Сабак - образовательные ресурсы Кыргызстана",
+          "seconds": 1345,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=aRcQOEMt9wE",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "BbA8HDOppSo",
+          "title": "6-sinf Biologiya(botanika) 8-9-mavzular ILDIZNING ICHKI TUZILISHI, SHAKLI 0 ‘ZGARGAN ILDIZLAR.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 386,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=BbA8HDOppSo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Наружные клетки стираются о почву|Tashqi hujayralari tuproqqa ishqalanib yemiriladi"
+        },
+        {
+          "correct": 3,
+          "text": "Много мелких клеток с крупными ядрами|Yirik yadroli mayda hujayralar ko‘p"
+        },
+        {
+          "correct": 5,
+          "text": "Расстояния между метками быстро увеличились|Belgilar orasidagi masofa tez ortdi"
+        },
+        {
+          "correct": 7,
+          "text": "Площадь контакта с почвой увеличена выростами кожицы|Po‘st o‘simtalari tuproq bilan tutashish yuzasini kengaytiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Какой участок особенно страдает при стряхивании земли?|Tuproq qoqilganda qaysi qism ayniqsa zararlanadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что снабжает зону растяжения молодыми клетками?|Cho‘zilish zonasiga yosh hujayralarni qaysi qism yetkazadi?"
+        }
+      ]
+    },
+    "25": {
+      "grade": 6,
+      "source": 11,
+      "pages": "26-27",
+      "section": "III/9",
+      "intro": "Морковь и георгин накапливают запас под землёй. Чтобы определить тип утолщения, проследите, где оно начинается и сколько таких образований у растения.|Sabzi va kartoshkagul yer ostida zaxira to‘playdi. Yo‘g‘onlashgan qism turini bilish uchun uning qayerdan boshlanishini va sonini aniqlang.",
+      "row": [
+        "Видоизменённые корни|Shakli o‘zgargan ildizlar",
+        "Корнеплод|Ildizmeva",
+        "Запасает вещества при участии главного корня|Asosiy ildiz ishtirokida zaxira to‘playdi",
+        "Корневой клубень|Ildiz tuganagi",
+        "Утолщение бокового или придаточного корня|Yon yoki qo‘shimcha ildizning yo‘g‘onlashgan qismi",
+        "Корневой волосок|Ildiz tukchasi",
+        "Вырост одной покровной клетки корня|Ildizning bitta qoplovchi hujayrasi o‘simtasi",
+        "Боковой корень|Yon ildiz",
+        "Ответвление другого корня без обязательного утолщения|Boshqa ildizdan shoxlanadi, yo‘g‘onlashishi shart emas"
+      ],
+      "body": [
+        "Сахара, образованные листьями, поступают к запасающим тканям. У двулетней моркови в первый год растут листья и корнеплод. Весной следующего года запасы расходуются на развитие цветоносного побега.|Barglarda hosil bo‘lgan shakar zaxiralovchi to‘qimalarga keladi. Ikki yillik sabzida birinchi yili barg va ildizmeva o‘sadi. Keyingi bahorda zaxira gulli novda rivojlanishiga sarflanadi.",
+        "У свёклы и репы в образовании корнеплода участвует также основание побега. У батата утолщаются придаточные корни. Внешнее сходство объясняется общей функцией хранения.|Lavlagi va sholg‘om ildizmevasi hosil bo‘lishida novdaning asosi ham qatnashadi. Batatda qo‘shimcha ildizlar yo‘g‘onlashadi. Tashqi o‘xshashlik zaxiralash vazifasi bilan bog‘liq."
+      ],
+      "videos": {
+        "ru": {
+          "id": "tnHdl5UsVKM",
+          "title": "Биология 6 класс. Видоизменения корня",
+          "channel": "InternetUrok.ru",
+          "seconds": 464,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=tnHdl5UsVKM",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "i5Y-u7MU_6A",
+          "title": "6-sinf Botanika 9-dars: Shakli o‘zgargan ildizlar биология аудио",
+          "channel": "Boburjon",
+          "seconds": 268,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=i5Y-u7MU_6A",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Съедобное утолщение моркови|Sabzining iste’mol qilinadigan yo‘g‘on qismi"
+        },
+        {
+          "correct": 3,
+          "text": "Несколько мясистых утолщений у георгина|Kartoshkaguldagi bir nechta etli yo‘g‘onlashma"
+        },
+        {
+          "correct": 5,
+          "text": "Недолговечное образование для всасывания|Suv shimuvchi qisqa umrli tuzilma"
+        },
+        {
+          "correct": 7,
+          "text": "Тонкая ветвь на главном корне свёклы|Lavlagining asosiy ildizidagi ingichka shox"
+        },
+        {
+          "correct": 1,
+          "text": "Что собирают у репы ради запасов первого года?|Sholg‘omning birinchi yilgi zaxirasi uchun nima yig‘iladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Как назвать запасающий орган батата?|Batatning zaxira organi nima deyiladi?"
+        }
+      ]
+    },
+    "26": {
+      "grade": 6,
+      "source": 11,
+      "pages": "27-28",
+      "section": "III/10",
+      "intro": "На ветке можно восстановить расположение опавших листьев. Ищите небольшие рубцы и почки над ними. Эти ориентиры помогают различить части побега даже зимой.|Shoxda to‘kilgan barglar o‘rnini bilish mumkin. Kichik izlar va ularning yuqorisidagi kurtaklarni toping. Ular qishda ham novda qismlarini ajratishga yordam beradi.",
+      "row": [
+        "Побег|Novda",
+        "Побег|Novda",
+        "Стебель вместе с листьями и почками|Barg va kurtaklari bilan birga olingan poya",
+        "Узел|Bo‘g‘im",
+        "Участок прикрепления листа|Barg birikkan joy",
+        "Междоузлие|Bo‘g‘im oralig‘i",
+        "Отрезок между соседними узлами|Qo‘shni bo‘g‘imlar orasidagi qism",
+        "Пазуха листа|Barg qo‘ltig‘i",
+        "Угол между листом и стеблем над основанием листа|Barg asosi ustidagi barg va poya orasidagi burchak"
+      ],
+      "body": [
+        "Удлинение междоузлий раздвигает листья. При коротких междоузлиях листья сближены. Поэтому у двух побегов одинаковой длины может быть разное число узлов.|Bo‘g‘im oralig‘i uzayganda barglar bir-biridan uzoqlashadi. Oraliq kalta bo‘lsa, barglar yaqin turadi. Shu sababli uzunligi teng novdalarda bo‘g‘imlar soni turlicha bo‘lishi mumkin.",
+        "Сравните рисунок 22 с веточкой дерева. Отметьте пять последовательных узлов. Между ними окажется четыре полных междоузлия. Из боковых почек могут вырасти новые побеги.|22-rasmni daraxt shoxchasi bilan taqqoslang. Ketma-ket besh bo‘g‘imni belgilang. Ular orasida to‘rtta to‘liq oraliq bo‘ladi. Yon kurtaklardan yangi novdalar o‘sishi mumkin."
+      ],
+      "videos": {
+        "ru": {
+          "id": "h-hUXPwWFPo",
+          "title": "Биология 6 класс. Побеги и почки",
+          "channel": "InternetUrok.ru",
+          "seconds": 569,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=h-hUXPwWFPo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Вся молодая облиственная веточка|Bargli yosh shoxcha yaxlit holda"
+        },
+        {
+          "correct": 3,
+          "text": "На оси заметен листовой рубец|O‘qda barg izi ko‘rinadi"
+        },
+        {
+          "correct": 5,
+          "text": "Измеряют от одного уровня прикрепления листьев до следующего|Bir barg birikkan sathdan keyingisigacha o‘lchanadi"
+        },
+        {
+          "correct": 7,
+          "text": "Место закладки пазушной почки|Yon kurtak hosil bo‘ladigan burchak"
+        },
+        {
+          "correct": 5,
+          "text": "Что особенно укорочено у розеточных растений?|Barglari to‘pbarg hosil qilgan o‘simlikda ayniqsa nima kalta?"
+        },
+        {
+          "correct": 3,
+          "text": "Как называется общий участок прикрепления пары супротивных листьев?|Qarama-qarshi ikkita barg birikkan umumiy qism nima?"
+        }
+      ]
+    },
+    "27": {
+      "grade": 6,
+      "source": 11,
+      "pages": "28-30",
+      "section": "III/11",
+      "intro": "Высокий побег может удерживаться собственными тканями или использовать опору. Различить эти способы можно по тому, какая часть растения обхватывает опору.|Baland novdani o‘z to‘qimalari tutib turishi yoki u tayanchdan foydalanishi mumkin. Farqni tayanchni o‘simlikning qaysi qismi o‘rashidan bilamiz.",
+      "row": [
+        "Разнообразие стеблей|Poyalarning xilma-xilligi",
+        "Прямостоячий|Tik o‘suvchi",
+        "Держится вертикально без опоры|Tayanchsiz tik turadi",
+        "Вьющийся|O‘raluvchi",
+        "Сам стебель обвивает опору|Poyaning o‘zi tayanchga o‘raladi",
+        "Цепляющийся|Ilashuvchi",
+        "Удерживается на опоре усиками|Gajaklari bilan tayanchga yopishadi",
+        "Стелющийся|Yoyilib o‘suvchi",
+        "Основная ось лежит на поверхности земли|Asosiy o‘qi yer yuzasida yotadi"
+      ],
+      "body": [
+        "У дерева древесина придаёт стволу прочность. Гибкий стебель лианы достигает света, опираясь на другие предметы. У гороха усики закрепляют побег, а стебель между точками прикрепления остаётся свободным.|Daraxtda yog‘ochlik tanaga mustahkamlik beradi. Liananing egiluvchan poyasi boshqa narsalarga tayanib yorug‘likka yetadi. No‘xat gajaklari novdani tutadi, poya esa birikish nuqtalari orasida erkin qoladi.",
+        "В огороде огурец без опоры может лежать на земле, а с опорой подниматься вверх. При описании укажите и направление роста, и приспособление, которое вы наблюдали.|Bodring tayanchsiz yerga yoyilishi, tayanch bo‘lsa yuqoriga ko‘tarilishi mumkin. Tavsifda o‘sish yo‘nalishini ham, kuzatilgan moslamani ham ko‘rsating."
+      ],
+      "videos": {
+        "uz": {
+          "id": "4wuWOWyyXZI",
+          "title": "6-Biologiya(botanika) 10-11-mavzular O'simlik novdasining tuzulishi, xilma-xilligi Eng oson formatda",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 393,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=4wuWOWyyXZI",
+          "checked": "2026-12-27"
+        },
+        "ru": {
+          "id": "xAotjz9oP3c",
+          "title": "Многообразие стеблей",
+          "channel": "Учитель биологии",
+          "seconds": 152,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=xAotjz9oP3c",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Ствол карагача|Qayrag‘och tanasi"
+        },
+        {
+          "correct": 3,
+          "text": "Спираль стебля вьюнка на пруте|Tayoqqa spiral bo‘lib o‘ralgan pechak poyasi"
+        },
+        {
+          "correct": 5,
+          "text": "Виноград поднимается по проволоке при помощи усиков|Tok gajaklari yordamida simga ko‘tariladi"
+        },
+        {
+          "correct": 7,
+          "text": "Плеть дыни на земле|Yerga yoyilgan qovun palagi"
+        },
+        {
+          "correct": 5,
+          "text": "Как описать горох, закрепившийся усиками на сетке?|To‘rga gajagi bilan yopishgan no‘xat qanday o‘sadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как растёт плеть арбуза вдоль грядки без опоры?|Tayanchsiz egat bo‘ylab yotgan tarvuz palagi qanday o‘sadi?"
+        }
+      ]
+    },
+    "28": {
+      "grade": 6,
+      "source": 11,
+      "pages": "30-31",
+      "section": "III/12",
+      "intro": "Почки позволяют пережить холодный сезон. Под защитными чешуями уже есть зачаточный побег. Весной при поступлении воды его части увеличиваются и чешуи расходятся.|Kurtaklar sovuq mavsumdan o‘tishga yordam beradi. Himoya tangachalari ostida boshlang‘ich novda bor. Bahorda suv kelgach uning qismlari kattalashib, tangachalar ochiladi.",
+      "row": [
+        "Почка|Kurtak",
+        "Вегетативная|Vegetativ",
+        "Содержит зачатки листьев без цветков|Gul boshlang‘ichisiz barg boshlang‘ichlarini saqlaydi",
+        "Генеративная|Generativ",
+        "Внутри формируется цветок или соцветие|Ichida gul yoki to‘pgul shakllanadi",
+        "Верхушечная|Uchki",
+        "По положению завершает ось побега|Joylashishiga ko‘ra novda o‘qini yakunlaydi",
+        "Пазушная|Qo‘ltiq kurtagi",
+        "По положению находится над основанием листа|Joylashishiga ko‘ra barg asosi ustida bo‘ladi"
+      ],
+      "body": [
+        "Почки различают по содержимому и по положению. Эти признаки независимы. Например, на боковой стороне ветки могут находиться как цветочные, так и листовые почки.|Kurtaklar ichki tarkibi va joylashishiga ko‘ra farqlanadi. Bu belgilar mustaqil. Masalan, shoxning yon tomonida gul kurtagi ham, barg kurtagi ham bo‘lishi mumkin.",
+        "У персика и миндаля цветки нередко раскрываются раньше листьев. Сравните почки на одной ветке до и после раскрытия. Содержимое точнее указывает на назначение почки, чем её размер.|Shaftoli va bodomda ko‘pincha gullar barglardan oldin ochiladi. Bitta shox kurtaklarini ochilishidan oldin va keyin taqqoslang. Kurtak vazifasini o‘lchamidan ko‘ra ichki tarkibi aniqroq ko‘rsatadi."
+      ],
+      "videos": {
+        "uz": {
+          "id": "17GHqhbRaGQ",
+          "title": "Kurtak / Куртак 6 Biologiya 12-Mavzu",
+          "channel": "Biologiya GRAND",
+          "seconds": 729,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=17GHqhbRaGQ",
+          "checked": "2026-12-27"
+        },
+        "ru": {
+          "id": "fKqxYQqzpVU",
+          "title": "Б6 10 Побег  Развитие побега из почки  Sorts",
+          "channel": "Дедушка ГуРу",
+          "seconds": 57,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=fKqxYQqzpVU",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Из неё развернулась только облиственная веточка|Undan faqat bargli novda yozildi"
+        },
+        {
+          "correct": 3,
+          "text": "Распустилась цветком миндаля|Bodom guli bo‘lib ochildi"
+        },
+        {
+          "correct": 5,
+          "text": "Расположена выше всех узлов на конце оси|O‘q oxirida barcha bo‘g‘imlardan yuqorida turadi"
+        },
+        {
+          "correct": 7,
+          "text": "Зимой видна над листовым рубцом сбоку|Qishda yon tomonda barg izi tepasida ko‘rinadi"
+        },
+        {
+          "correct": 3,
+          "text": "Какова по содержимому почка с зачатками тычинок?|Changchi boshlang‘ichlari bor kurtak tarkibiga ko‘ra qanday?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую почку по положению удаляют при прищипке конца растущего побега?|O‘sayotgan novda uchini chilpishda joylashishiga ko‘ra qaysi kurtak olinadi?"
+        }
+      ]
+    },
+    "29": {
+      "grade": 6,
+      "source": 11,
+      "pages": "31-34",
+      "section": "III/13",
+      "intro": "На срезе ветки шелковицы различимы кольцевые слои. Чтобы понять их назначение, проследим пути воды и сахаров.|Tut novdasi kesimida halqasimon qatlamlar ko‘rinadi. Vazifalarini bilish uchun suv va shakar yo‘lini kuzatamiz.",
+      "row": [
+        "Внутреннее строение стебля|Poyaning ichki tuzilishi",
+        "Луб|Lub",
+        "Проводит растворы органических веществ|Organik moddalar eritmasini tashiydi",
+        "Камбий|Kambiy",
+        "Образует новые слои луба и древесины|Yangi lub va yog‘ochlik qatlamlarini hosil qiladi",
+        "Древесина|Yog‘ochlik",
+        "По её сосудам поднимается вода|Naylari orqali suv ko‘tariladi",
+        "Сердцевина|O‘zak",
+        "Центральная часть из запасающих клеток|Markazdagi zaxiralovchi hujayralar qismi"
+      ],
+      "body": [
+        "Под наружным покровом лежит кора. Её внутренняя часть содержит луб. Камбий откладывает луб наружу, а древесину внутрь. Так с каждым сезоном стебель утолщается.|Tashqi qoplama ostida po‘stloq bor. Ichki qismida lub joylashadi. Kambiy tashqariga lub, ichkariga yog‘ochlik hosil qiladi. Poya har mavsum yo‘g‘onlashadi.",
+        "Если кора повреждена по окружности, вода некоторое время ещё поднимается к листьям, но корни получают меньше сахара. Это объясняет, почему важно беречь кору деревьев.|Po‘stloq aylana bo‘ylab shikastlansa, suv bir muddat barglarga yetadi, ammo ildiz kamroq shakar oladi. Shuning uchun daraxt po‘stlog‘ini asrash muhim."
+      ],
+      "videos": {
+        "ru": {
+          "id": "_sUIs7AGIik",
+          "title": "Биология 6 класс. Внутреннее строение стебля",
+          "channel": "InternetUrok.ru",
+          "seconds": 499,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=_sUIs7AGIik",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "N6OYoJmfdYk",
+          "title": "6-Biologiya(Botanika) 13-Mavzu Poyaning ichki tuzilishi. 6 daqiqada o'rganamiz.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 373,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=N6OYoJmfdYk",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Здесь работают ситовидные трубки|Bu yerda elaksimon naylar ishlaydi"
+        },
+        {
+          "correct": 3,
+          "text": "Тонкий делящийся слой под лубом|Lub ostidagi yupqa bo‘linuvchi qatlam"
+        },
+        {
+          "correct": 5,
+          "text": "Образует твёрдую массу ствола с кольцами|Tananing halqali qattiq qismini tashkil etadi"
+        },
+        {
+          "correct": 7,
+          "text": "Мягкая середина молодого побега|Yosh novdaning yumshoq o‘rtasi"
+        },
+        {
+          "correct": 1,
+          "text": "Что повреждено при нарушении оттока сахаров из листа?|Bargdan shakar chiqishi buzilsa, nima shikastlangan?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой слой даёт начало очередному годичному кольцу?|Navbatdagi yillik halqani qaysi qatlam hosil qiladi?"
+        }
+      ]
+    },
+    "30": {
+      "grade": 6,
+      "source": 11,
+      "pages": "34-36",
+      "section": "III/14",
+      "intro": "Один саженец вытягивается вверх, другой образует густую крону. Разница связана с тем, какие почки трогаются в рост.|Bir ko‘chat bo‘yiga o‘sadi, boshqasi qalin shoxlaydi. Farq qaysi kurtaklar o‘sishga kirishishiga bog‘liq.",
+      "row": [
+        "Формирование системы побегов|Novda tizimining shakllanishi",
+        "Конус нарастания|O‘sish konusi",
+        "Область деления на кончике побега|Novda uchidagi bo‘linish sohasi",
+        "Боковая почка|Yon kurtak",
+        "Зачаток ответвления в пазухе листа|Barg qo‘ltig‘idagi shox boshlang‘ichi",
+        "Камбий|Kambiy",
+        "Боковая образовательная ткань|Yon hosil qiluvchi to‘qima",
+        "Годичное кольцо|Yillik halqa",
+        "Прирост древесины за сезон|Bir mavsumda hosil bo‘lgan yog‘ochlik"
+      ],
+      "body": [
+        "Деление клеток верхушки и их последующее растяжение удлиняют побег. Прищипка ослабляет влияние верхушки на боковые почки. Из нескольких почек вырастают ветви, каждая со своей верхушкой.|Uchki hujayralar bo‘linib, so‘ng cho‘ziladi va novda uzayadi. Chilpish uchning yon kurtaklarga ta’sirini kamaytiradi. Bir nechta kurtakdan o‘z uchiga ega shoxlar o‘sadi.",
+        "Сравните кроны на рисунке 26. Для оценки роста в толщину используют другой признак. В сезонном климате различия между ранней и поздней древесиной позволяют подсчитать годы роста на высоте среза.|26-rasmdagi shox-shabbalarni taqqoslang. Eniga o‘sish boshqa belgi bilan baholanadi. Mavsumiy iqlimda erta va kechki yog‘ochlik farqi kesim balandligidagi o‘sish yillarini sanashga imkon beradi."
+      ],
+      "videos": {
+        "uz": {
+          "id": "lsL2yMY9pps",
+          "title": "6-Biologiya(botanika) 14-mavzu Poyaning o'sishi. 10 daqiqada ko'rib chiqamiz.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 638,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=lsL2yMY9pps",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Скрыт под зачаточными листьями верхушки|Uchki boshlang‘ich barglar ostida yashiringan"
+        },
+        {
+          "correct": 3,
+          "text": "Может пробудиться после удаления верхушки|Uch olib tashlangach uyg‘onishi mumkin"
+        },
+        {
+          "correct": 5,
+          "text": "Его работа увеличивает обхват ствола|Faoliyati tana aylanasini kattalashtiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Видимый на спиле след чередования сезонов|Kesimda ko‘rinadigan mavsumlar almashinuvi izi"
+        },
+        {
+          "correct": 7,
+          "text": "Что считают на поперечном спиле для оценки возраста?|Yoshni baholash uchun ko‘ndalang kesimda nima sanaladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какая часть самой верхушки образует зачатки новых листьев?|Novdaning eng uchida yangi barg boshlang‘ichlarini nima hosil qiladi?"
+        }
+      ]
+    },
+    "31": {
+      "grade": 6,
+      "source": 11,
+      "pages": "36-38",
+      "section": "III/15",
+      "intro": "Положите рядом листья яблони и пшеницы. Сравните их основания, ширину и ход жилок. Эти признаки помогают описать даже незнакомое растение.|Olma va bug‘doy barglarini yonma-yon qo‘ying. Asosi, kengligi va tomirlar yo‘lini taqqoslang. Shu belgilar noma’lum o‘simlikni ham tavsiflashga yordam beradi.",
+      "row": [
+        "Внешнее строение листа|Bargning tashqi tuzilishi",
+        "Пластинка|Barg yaprog‘i",
+        "Расширенная часть листа|Bargning kengaygan qismi",
+        "Черешок|Barg bandi",
+        "Соединяет пластинку со стеблем у черешкового листа|Bandli barg yaprog‘ini poyaga ulaydi",
+        "Сетчатое жилкование|To‘rsimon tomirlanish",
+        "Ветви жилок соединяются в сеть|Tomir shoxlari to‘r hosil qiladi",
+        "Параллельное жилкование|Parallel tomirlanish",
+        "Главные жилки идут рядом вдоль пластинки|Asosiy tomirlar yaproq bo‘ylab yonma-yon ketadi"
+      ],
+      "body": [
+        "В жилках проходят проводящие ткани. По одним поступает вода, по другим уходят сахара. Волокна жилок поддерживают пластинку, как каркас поддерживает натянутую ткань.|Tomirlarda o‘tkazuvchi to‘qimalar bor. Biridan suv keladi, boshqasidan shakar chiqadi. Tomir tolalari tarang matoni ushlab turgan karkas kabi yaproqqa tayanch bo‘ladi.",
+        "У пшеницы нет отдельного черешка, основание листа охватывает стебель. У подорожника крупные жилки изгибаются дугами к верхушке. Такую картину называют дуговым жилкованием.|Bug‘doyda alohida band yo‘q, barg asosi poyani o‘raydi. Zubturumning yirik tomirlari uchiga qarab yoy shaklida egiladi. Bu yoysimon tomirlanish deyiladi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "hFZbCT6SyPc",
+          "title": "Биология 6 класс. Внешнее строение листа",
+          "channel": "InternetUrok.ru",
+          "seconds": 507,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=hFZbCT6SyPc",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Основная светоулавливающая поверхность|Yorug‘lik tutadigan asosiy yuza"
+        },
+        {
+          "correct": 3,
+          "text": "У яблони его изгиб меняет наклон листа|Olmada uning egilishi barg qiyaligini o‘zgartiradi"
+        },
+        {
+          "correct": 5,
+          "text": "Мелкие замкнутые ячейки между жилками хлопчатника|G‘o‘za tomirlari orasidagi mayda yopiq kataklar"
+        },
+        {
+          "correct": 7,
+          "text": "Рисунок продольных полос у кукурузы|Makkajo‘xoridagi bo‘ylama chiziqlar"
+        },
+        {
+          "correct": 3,
+          "text": "Какая часть отсутствует у сидячего листа?|Bandsiz bargda qaysi qism bo‘lmaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какое жилкование видно у яблони при рассматривании листа на просвет?|Olma bargini yorug‘likka tutganda qanday tomirlanish ko‘rinadi?"
+        }
+      ]
+    },
+    "32": {
+      "grade": 6,
+      "source": 11,
+      "pages": "38-40",
+      "section": "III/16",
+      "intro": "Несколько листочков на общем черешке легко принять за веточку. Найдите пазушную почку. Она находится у основания всего листа, а не у отдельных листочков.|Umumiy banddagi bir necha bargchani shoxcha bilan adashtirish mumkin. Qo‘ltiq kurtagini toping. U alohida bargchalar tagida emas, butun barg asosida joylashgan.",
+      "row": [
+        "Простые и сложные листья|Oddiy va murakkab barglar",
+        "Простой|Oddiy",
+        "Имеет одну пластинку, иногда лопастную|Bitta, ba’zan bo‘lakli yaprog‘i bor",
+        "Тройчатый|Uch bargchali",
+        "На общем черешке три листочка|Umumiy bandda uch bargcha",
+        "Парноперистый|Juft patsimon",
+        "Листочки попарно, верхушечного нет|Bargchalar juft, uchki bargcha yo‘q",
+        "Непарноперистый|Toq patsimon",
+        "Ряд пар завершается одиночным листочком|Juftlar qatori yakka bargcha bilan tugaydi"
+      ],
+      "body": [
+        "Глубокие вырезы на листе не всегда разделяют его на листочки. У клёна лопасти соединены тканью пластинки. У сложного листа у каждого листочка своё основание.|Chuqur kesiklar har doim ham bargni bargchalarga ajratmaydi. Zarangda bo‘laklar yaproq to‘qimasi bilan tutashgan. Murakkab bargda har bir bargcha o‘z asosiga ega.",
+        "Сначала установите границы целого листа. Затем считайте листочки и определите, как они крепятся. Пять листочков могут отходить из одной точки или тянуться вдоль оси, поэтому одного подсчёта мало.|Avval butun barg chegarasini aniqlang. So‘ng bargchalarni sanab, birikishini tekshiring. Beshta bargcha bir nuqtadan yoki o‘q bo‘ylab chiqishi mumkin, shuning uchun sanashning o‘zi yetarli emas."
+      ],
+      "videos": {
+        "ru": {
+          "id": "Tz9Ogd3sex8",
+          "title": "Внешнее строение листа. Урок 6.Биология 6 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 123,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=Tz9Ogd3sex8",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "AMzE7jExIiA",
+          "title": "6-Biologiya(botanika) 16-mavzu Oddiy va murakkab barglar. 5 daqiqada ko'rib chiqamiz.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 279,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=AMzE7jExIiA",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Лист вишни с цельной пластинкой|Olchaning bitta yaxlit yaproqli bargi"
+        },
+        {
+          "correct": 3,
+          "text": "Характерный лист клевера|Sebargaga xos barg"
+        },
+        {
+          "correct": 5,
+          "text": "Лист арахиса с двумя парами листочков|Yeryong‘oqning ikki juft bargchali bargi"
+        },
+        {
+          "correct": 7,
+          "text": "Лист шиповника с тремя парами и верхушкой|Na’matakning uch juft va bitta uchki bargchali bargi"
+        },
+        {
+          "correct": 1,
+          "text": "Какой тип у кленового листа с соединёнными лопастями?|Bo‘laklari tutash zarang bargi qaysi tur?"
+        },
+        {
+          "correct": 7,
+          "text": "По оси идут четыре пары и ещё один листочек на конце. Какой это лист?|O‘q bo‘ylab to‘rt juft, uchida yana bitta bargcha bor. Barg qanday?"
+        }
+      ]
+    },
+    "33": {
+      "grade": 6,
+      "source": 11,
+      "pages": "40-41",
+      "section": "III/17",
+      "intro": "Расположение листьев описывают по узлам. Если смотреть только сверху, листья разных узлов могут казаться расположенными на одном уровне.|Barg joylashuvi bo‘g‘imlarga qarab tavsiflanadi. Faqat yuqoridan qaralsa, turli bo‘g‘im barglari bir sathda turgandek tuyulishi mumkin.",
+      "row": [
+        "Листорасположение|Novdada barglarning joylashishi",
+        "Очередное|Ketma-ket",
+        "На узле один лист|Bo‘g‘imda bittadan barg",
+        "Супротивное|Qarama-qarshi",
+        "Два листа напротив друг друга в узле|Bo‘g‘imda ro‘para ikki barg",
+        "Мутовчатое|Halqasimon",
+        "Три и более листьев на одном узле|Bir bo‘g‘imda uch yoki ko‘proq barg",
+        "Листовая мозаика|Barg mozaikasi",
+        "Пластинки занимают промежутки между соседними листьями|Yaproqlar qo‘shni barglar orasidagi bo‘shliqni egallaydi"
+      ],
+      "body": [
+        "Даже при одинаковом числе листьев в узле освещение может различаться. Длина черешков и наклон пластинок меняют положение листьев относительно света.|Bo‘g‘imdagi barglar soni teng bo‘lsa ham yoritilish farqlanadi. Band uzunligi va yaproq qiyaligi bargning nurga nisbatan holatini o‘zgartiradi.",
+        "Зарисуйте три соседних узла сбоку и отметьте основания листьев. Сравните с видом сверху. Первый рисунок показывает тип прикрепления, второй помогает оценить взаимное затенение.|Uch qo‘shni bo‘g‘imni yondan chizib, barg asoslarini belgilang. Tepadagi ko‘rinish bilan solishtiring. Birinchi rasm birikishni, ikkinchisi o‘zaro soyalanishni ko‘rsatadi."
+      ],
+      "videos": {
+        "uz": {
+          "id": "oWBBRDqNFf4",
+          "title": "6-sinf botanika 17-dars: Novdada barglarning joylashishi // ботаника 6-синф новда ва барг",
+          "channel": "Boburjon",
+          "seconds": 151,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=oWBBRDqNFf4",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Пять узлов несут по одной пластинке на черешке|Besh bo‘g‘imning har birida bittadan bandli barg"
+        },
+        {
+          "correct": 3,
+          "text": "У мяты листья прикреплены парами|Yalpiz barglari juft birikadi"
+        },
+        {
+          "correct": 5,
+          "text": "У олеандра видны группы по три на одном уровне|Sambitgulda bir sathda uchtadan barg ko‘rinadi"
+        },
+        {
+          "correct": 7,
+          "text": "В кроне крупные и мелкие листья мало затеняют друг друга|Shox-shabbada katta va kichik barglar bir-biriga kam soya soladi"
+        },
+        {
+          "correct": 3,
+          "text": "На четырёх узлах восемь листьев, поровну на каждом, попарно напротив. Каков тип?|To‘rt bo‘g‘imda sakkiz barg teng, juft va ro‘para joylashgan. Turi qanday?"
+        },
+        {
+          "correct": 5,
+          "text": "Из одного узла выходят четыре самостоятельных листа. Как они расположены?|Bitta bo‘g‘imdan to‘rtta mustaqil barg chiqadi. Joylashuvi qanday?"
+        }
+      ]
+    },
+    "34": {
+      "grade": 6,
+      "source": 11,
+      "pages": "41-43",
+      "section": "III/18",
+      "intro": "Лист одновременно пропускает свет, обменивается газами и экономит воду. На поперечном срезе видно, как эту работу делят разные ткани.|Barg yorug‘likni o‘tkazadi, gaz almashadi va suvni tejaydi. Ko‘ndalang kesimda bu vazifalar to‘qimalar orasida qanday bo‘lingani ko‘rinadi.",
+      "row": [
+        "Внутреннее строение листа|Bargning ichki tuzilishi",
+        "Кожица|Epiderma",
+        "Прозрачный наружный покров|Shaffof tashqi qoplama",
+        "Столбчатая ткань|Ustunsimon to‘qima",
+        "Плотные вытянутые клетки с множеством хлоропластов|Ko‘p xloroplastli zich cho‘ziq hujayralar",
+        "Губчатая ткань|Bulutsimon to‘qima",
+        "Рыхлая мякоть с крупными межклетниками|Yirik hujayra oraliqlari bor siyrak et",
+        "Устьице|Og‘izcha",
+        "Щель с двумя замыкающими клетками|Ikki yopuvchi hujayrali tirqish"
+      ],
+      "body": [
+        "Углекислый газ проходит через устьичную щель и распространяется по межклетникам. Вода приходит по сосудам жилки. В освещённых клетках мякоти из исходных веществ образуются сахара.|Karbonat angidrid og‘izcha tirqishidan kirib hujayra oraliqlarida tarqaladi. Suv tomir naylaridan keladi. Yoritilgan barg eti hujayralarida boshlang‘ich moddalardan shakar hosil bo‘ladi.",
+        "При закрытии устьиц уменьшается потеря воды, но замедляется поступление углекислого газа. Поэтому в жаркий сухой день даже при ярком свете фотосинтез может ослабнуть.|Og‘izchalar yopilsa suv yo‘qotilishi kamayadi, ammo karbonat angidrid kirishi sekinlashadi. Shu sababli issiq quruq kunda kuchli yorug‘likda ham fotosintez susayishi mumkin."
+      ],
+      "videos": {
+        "ru": {
+          "id": "j2YxoNVkTbQ",
+          "title": "Клеточное строение листа. Урок 7. Биология 6 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 120,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=j2YxoNVkTbQ",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "dcgC2oK6Xjg",
+          "title": "Bargning ichki tuzilishi, Novdada barglarning joylashishi 6-biologiya 17-18-Mavzular",
+          "channel": "Biologiya GRAND",
+          "seconds": 1063,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=dcgC2oK6Xjg",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Несёт защитную кутикулу|Himoya kutikulasi uning ustida"
+        },
+        {
+          "correct": 3,
+          "text": "На рисунке под верхней кожицей виден ряд столбиков|Rasmda ustki po‘st ostida ustunchalar qatori"
+        },
+        {
+          "correct": 5,
+          "text": "Воздушные полости между клетками облегчают диффузию|Hujayralar orasidagi havo bo‘shliqlari diffuziyani osonlashtiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Изменяет ширину отверстия в покрове|Qoplamadagi teshik kengligini o‘zgartiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Какое образование непосредственно регулирует выход пара через кожицу?|Po‘stdan bug‘ chiqishini bevosita nima boshqaradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой слой мякоти типичного наземного листа первым получает свет сверху?|Odatdagi quruqlik bargi etining qaysi qatlamiga tepadan nur avval tushadi?"
+        }
+      ]
+    },
+    "35": {
+      "grade": 6,
+      "source": 11,
+      "pages": "43-46",
+      "section": "III/19",
+      "intro": "Клубень картофеля растёт под землёй, но у него есть почки. Именно детали строения позволяют отличить побег от корня.|Kartoshka tugunagi yer ostida o‘sadi, ammo kurtaklari bor. Tuzilish belgilari novdani ildizdan farqlashga yordam beradi.",
+      "row": [
+        "Видоизменения побегов|Shakli o‘zgargan novdalar",
+        "Луковица|Piyozbosh",
+        "Короткое донце с мясистыми листьями|Etli barglar o‘rnashgan kalta tub",
+        "Стеблевой клубень|Poya tugunagi",
+        "Утолщённый конец подземного побега|Yerosti novdasining yo‘g‘onlashgan uchi",
+        "Корневище|Ildizpoya",
+        "Многолетний подземный стебель с узлами|Bo‘g‘imli ko‘p yillik yerosti poyasi",
+        "Ус|Gajak novda",
+        "Длинный наземный побег для расселения|Tarqalishga xizmat qiluvchi uzun yerusti novdasi"
+      ],
+      "body": [
+        "В листьях образуются сахара. В клубнях картофеля часть сахаров превращается в крахмал. Когда из глазка развивается побег, он использует этот запас до появления зелёных листьев.|Barglarda shakar hosil bo‘ladi. Kartoshka tugunagida shakarning bir qismi kraxmalga aylanadi. Ko‘zchadan rivojlangan novda yashil barg chiqarguncha shu zaxiradan foydalanadi.",
+        "На рисунках 38 и 39 сравните органы сходного вида. Усик гороха происходит из части листа, а ус земляники несёт узлы и почки. Функция и происхождение органа требуют отдельного описания.|38 va 39-rasmlarda o‘xshash organlarni taqqoslang. No‘xat gajagi barg qismidan kelib chiqadi, qulupnay novdasida esa bo‘g‘im va kurtaklar bor. Organ vazifasi va kelib chiqishini alohida tavsiflang."
+      ],
+      "videos": {
+        "ru": {
+          "id": "KvLoY3T_YM4",
+          "title": "Биология 6 класс. Видоизменения побега",
+          "channel": "InternetUrok.ru",
+          "seconds": 455,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=KvLoY3T_YM4",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "Tg1Nh2BFu60",
+          "title": "Shakli o'zgargan novdalar 6 Biologiya 19-Mavzu / Шакли узгарган новдалар",
+          "channel": "Biologiya GRAND",
+          "seconds": 832,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=Tg1Nh2BFu60",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Запас заключён в сочных чешуях лука|Zaxira piyozning sersuv tangachalarida"
+        },
+        {
+          "correct": 3,
+          "text": "На поверхности картофелины есть глазки|Kartoshka yuzasida ko‘zchalar bor"
+        },
+        {
+          "correct": 5,
+          "text": "У пырея ползёт под землёй и даёт надземные побеги|Bug‘doyiqda yer ostida yoyilib, yerusti novdalarini chiqaradi"
+        },
+        {
+          "correct": 7,
+          "text": "Соединяет розетки земляники|Qulupnayning barg to‘plarini ulaydi"
+        },
+        {
+          "correct": 1,
+          "text": "У какого побега придаточные корни отходят от донца?|Qaysi novdaning tubidan qo‘shimcha ildizlar chiqadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что позволяет пырею возобновляться из подземных отрезков с узлами?|Bug‘doyiqning yer ostidagi bo‘g‘imli bo‘laklardan tiklanishini nima ta’minlaydi?"
+        }
+      ]
+    },
+    "36": {
+      "grade": 6,
+      "source": 11,
+      "pages": "46-50",
+      "section": "III/20",
+      "intro": "Цветок представляет собой укороченный видоизменённый побег. На расширенном цветоложе его части располагаются кругами. Рассмотрим обоеполый цветок с двойным околоцветником.|Gul shakli o‘zgargan kalta novdadir. Kengaygan gul o‘rnida qismlar halqa bo‘lib joylashadi. Murakkab gulqo‘rg‘onli ikki jinsli gulni ko‘rib chiqamiz.",
+      "row": [
+        "Цветок как орган размножения|Gul — ko‘payish organi",
+        "Чашечка|Gulkosa",
+        "Совокупность чашелистиков|Gulkosachabarglar yig‘indisi",
+        "Венчик|Gultoj",
+        "Все лепестки цветка|Gultojbarglar yig‘indisi",
+        "Тычинка|Changchi",
+        "Состоит из нити и пыльника|Ip va changdondan iborat",
+        "Пестик|Urug‘chi",
+        "Включает завязь и рыльце|Tuguncha va tumshuqchani o‘z ichiga oladi"
+      ],
+      "body": [
+        "Пыльца задерживается на рыльце. Ниже расположен столбик, соединяющий рыльце с завязью. После оплодотворения семязачатки развиваются в семена. Завязь участвует в образовании плода.|Chang tumshuqchada ushlanadi. Pastroqda tumshuqchani tugunchaga ulovchi ustuncha bor. Urug‘lanishdan keyin urug‘kurtaklar urug‘ga aylanadi. Tuguncha meva hosil bo‘lishida qatnashadi.",
+        "В формуле цветка числа показывают количество частей, а скобки обозначают срастание. Сначала найдите на рисунке 40 наружные круги, затем сосчитайте органы в центре. У простого околоцветника нет разделения на чашечку и венчик.|Gul formulasida raqamlar qismlar sonini, qavslar qo‘shilib o‘sishni bildiradi. 40-rasmda tashqi halqalarni topib, markazdagi organlarni sanang. Oddiy gulqo‘rg‘on gulkosa va gultojga ajralmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "_Bd3pUFDDz0",
+          "title": "Биология 6 класс. Цветок",
+          "channel": "InternetUrok.ru",
+          "seconds": 557,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=_Bd3pUFDDz0",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Наружный зелёный круг защищает бутон|Tashqi yashil halqa g‘unchani himoya qiladi"
+        },
+        {
+          "correct": 3,
+          "text": "У яблони пять светлых лепестков вместе|Olmaning beshta och rangli gultojbargi birgalikda"
+        },
+        {
+          "correct": 5,
+          "text": "Орган образования пыльцы|Chang hosil qiluvchi organ"
+        },
+        {
+          "correct": 7,
+          "text": "У основания внутри находятся семязачатки|Asosining ichida urug‘kurtaklar bor"
+        },
+        {
+          "correct": 7,
+          "text": "Какому органу принадлежит рыльце?|Tumshuqcha qaysi organga tegishli?"
+        },
+        {
+          "correct": 5,
+          "text": "У какого органа повреждение пыльника нарушит образование пыльцы?|Qaysi organda changdon zararlansa chang hosil bo‘lishi buziladi?"
+        }
+      ]
+    },
+    "37": {
+      "grade": 6,
+      "source": 11,
+      "pages": "50-52",
+      "section": "III/21",
+      "intro": "У яблони пыльца и семязачатки образуются в одном цветке. У кукурузы они находятся в разных цветках. Чтобы описать растение, выясните также, на одной ли особи растут эти цветки.|Olmada chang va urug‘kurtak bir gulda, makkajo‘xorida esa turli gullarda hosil bo‘ladi. O‘simlikni tavsiflash uchun bu gullar bitta tupda joylashganini ham tekshiring.",
+      "row": [
+        "Разнообразие цветков|Gullarning xilma-xilligi",
+        "Обоеполый цветок|Ikki jinsli gul",
+        "Есть функциональные тычинки и пестик|Changchi ham, urug‘chi ham faol",
+        "Однополый цветок|Bir jinsli gul",
+        "Развит только один тип половых органов|Faqat bir xil jinsiy organ rivojlangan",
+        "Однодомное растение|Bir uyli o‘simlik",
+        "Раздельнополые цветки на одной особи|Bir tupda ikki xil bir jinsli gul",
+        "Двудомное растение|Ikki uyli o‘simlik",
+        "Мужские и женские цветки на разных особях|Changchili va urug‘chili gullar boshqa-boshqa tuplarda"
+      ],
+      "body": [
+        "Отдельно оценивают симметрию. Через центр правильного цветка яблони можно провести несколько плоскостей симметрии. У неправильного цветка фиалки только одна плоскость делит его на зеркальные половины.|Simmetriya alohida baholanadi. Olmaning to‘g‘ri guli markazidan bir necha simmetriya tekisligi o‘tadi. Binafshaning qiyshiq gulini faqat bitta tekislik teng aksli qismlarga ajratadi.",
+        "Наличие тычинок без пестика позволяет описать отдельный цветок. Для вывода о распределении цветков между растениями осмотрите другие ветви и соседние экземпляры того же вида.|Urug‘chisiz changchilar alohida gulni tavsiflaydi. Gullar tuplar orasida qanday taqsimlanganini bilish uchun boshqa shoxlarni va shu turga mansub qo‘shni tuplarni ham tekshiring."
+      ],
+      "videos": {
+        "ru": {
+          "id": "r1fvn-n-mX0",
+          "title": "Цветок. Строение и разнообразие цветков (урок биологии 6 класс)",
+          "channel": "Татьяна Карпович",
+          "seconds": 833,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=r1fvn-n-mX0",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "RbCBIiaAemk",
+          "title": "6-Biologiya(botanika) 21-mavzu Gullarning xilma-xilligi. To'g'ri va qiyshiq gullar.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 534,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=RbCBIiaAemk",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Один цветок яблони несёт оба типа органов|Bitta olma gulida har ikki xil organ bor"
+        },
+        {
+          "correct": 3,
+          "text": "В отдельном цветке есть только тычинки|Alohida gulda faqat changchilar bor"
+        },
+        {
+          "correct": 5,
+          "text": "У одного стебля метёлка и початок кукурузы|Makkajo‘xorining bir poyasida ham ro‘vak, ham so‘ta"
+        },
+        {
+          "correct": 7,
+          "text": "У ивы пыльцу и семена дают разные деревья|Tolda chang va urug‘ni boshqa-boshqa daraxtlar beradi"
+        },
+        {
+          "correct": 3,
+          "text": "Как классифицировать один цветок с пестиком без тычинок?|Faqat urug‘chisi bor bitta gul qanday tasniflanadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой тип у вида, где одни особи имеют только мужские, а другие только женские цветки?|Ayrim tuplarida faqat changchili, boshqalarida faqat urug‘chili gullar bo‘lgan tur qanday?"
+        }
+      ]
+    },
+    "38": {
+      "grade": 6,
+      "source": 11,
+      "pages": "52-54",
+      "section": "III/22",
+      "intro": "Группа цветков на общей оси образует соцветие. Мелкие цветки вместе заметнее для опылителей. Для определения типа найдите ось и проверьте, где начинаются цветоножки.|Umumiy o‘qda joylashgan gullar to‘pgul hosil qiladi. Mayda gullar birgalikda changlatuvchilarga yaxshiroq ko‘rinadi. Turini aniqlash uchun o‘qni va gulbandlar boshlanadigan joyni toping.",
+      "row": [
+        "Соцветия|To‘pgullar",
+        "Кисть|Shingil",
+        "Цветоножки на разных высотах длинной оси|Gulbandlar uzun o‘qning turli balandligida",
+        "Зонтик|Soyabon",
+        "Цветоножки расходятся из одной точки|Gulbandlar bir nuqtadan tarqaladi",
+        "Початок|So‘ta",
+        "Сидячие цветки на толстой оси|Yo‘g‘on o‘qdagi bandsiz gullar",
+        "Корзинка|Savatcha",
+        "Много цветков на расширенном общем ложе|Kengaygan umumiy o‘rindagi ko‘p gullar"
+      ],
+      "body": [
+        "У простого колоса цветки сидят прямо на вытянутой оси. У сложного колоса пшеницы к оси прикреплены целые колоски. У моркови лучи заканчиваются маленькими зонтиками, образуя сложный зонтик.|Oddiy boshoqda gullar cho‘ziq o‘qqa bevosita birikadi. Bug‘doy murakkab boshog‘ida o‘qqa butun boshoqchalar birikadi. Sabzida nurlar kichik soyabonchalar bilan tugab, murakkab soyabon hosil qiladi.",
+        "Сравните схемы на страницах 53–54. Чтобы отличить простое соцветие от сложного, выясните, что прикреплено к главной оси — отдельные цветки или группы цветков.|53–54-betlardagi chizmalarni taqqoslang. Oddiy va murakkab to‘pgulni farqlash uchun asosiy o‘qqa yakka gullar yoki gullar guruhlari birikkanini aniqlang."
+      ],
+      "videos": {
+        "ru": {
+          "id": "VXFIdiyVNKU",
+          "title": "Типы Соцветий: Простые и Сложные Соцветия Растений — Биология 6 класс",
+          "channel": "INTENSIVKURS - Учебный Центр для Школьников",
+          "seconds": 430,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=VXFIdiyVNKU",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "YCb5Of-2Ggo",
+          "title": "Gullarning xilma-xilligi va to'pgul. Biologiya 6-dars. Botanika 21-22-mavzu",
+          "channel": "Shahriyor Davronov",
+          "seconds": 777,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=YCb5Of-2Ggo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Так расположены цветки донника|Qashqarbeda gullari shunday joylashadi"
+        },
+        {
+          "correct": 3,
+          "text": "Шаровидное скопление цветков лука на лучах|Piyozning nurlardagi sharsimon gullar guruhi"
+        },
+        {
+          "correct": 5,
+          "text": "Женское соцветие кукурузы|Makkajo‘xorining urug‘chili to‘pguli"
+        },
+        {
+          "correct": 7,
+          "text": "Кажущийся одним цветком диск подсолнечника|Bitta guldek ko‘ringan kungaboqar diski"
+        },
+        {
+          "correct": 3,
+          "text": "Какое простое соцветие повторяется на концах лучей у укропа?|Shivit nurlari uchida qaysi oddiy to‘pgul takrorlanadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что окружено обёрткой из листочков у одуванчика?|Qoqio‘tda o‘rama bargchalar nimani o‘rab turadi?"
+        }
+      ]
+    },
+    "39": {
+      "grade": 6,
+      "source": 11,
+      "pages": "55-58",
+      "section": "III/23",
+      "intro": "У плода есть околоплодник и обычно семена. Околоплодник развивается главным образом из стенки завязи. Сравнение зрелых плодов начинают с его сочности и строения.|Meva meva eti va po‘sti hosil qilgan meva devori hamda odatda urug‘lardan iborat. Meva devori asosan tuguncha devoridan rivojlanadi. Yetilgan mevalarni taqqoslashda uning sersuvligi va tuzilishiga qaraladi.",
+      "row": [
+        "Плоды|Mevalar",
+        "Костянка|Danakli meva",
+        "Сочный плод с твёрдым внутренним слоем|Ichki qavati qattiq ho‘l meva",
+        "Ягода|Rezavor meva",
+        "Сочный плод с семенами в мякоти без косточки|Urug‘lari etida bo‘lgan danaksiz ho‘l meva",
+        "Боб|Dukkak",
+        "Сухой плод из одного плодолистика, обычно раскрывается двумя створками|Bitta urug‘chibargdan hosil bo‘lib odatda ikki pallaga ochiladigan quruq meva",
+        "Зерновка|Don meva",
+        "Сухой плод со сросшимися околоплодником и семенной кожурой|Meva devori urug‘ po‘sti bilan tutashgan quruq meva"
+      ],
+      "body": [
+        "У стручка капусты между створками есть перегородка. У боба фасоли её нет. Коробочка хлопчатника также сухая, но образована несколькими плодолистиками. Сухие плоды могут раскрываться или оставаться закрытыми.|Karam qo‘zog‘i pallalari orasida to‘siq bor. Loviya dukkagida u yo‘q. G‘o‘za ko‘sagi ham quruq, ammo bir necha urug‘chibargdan hosil bo‘ladi. Quruq mevalar ochilishi yoki yopiq qolishi mumkin.",
+        "У подсолнечника снимаемая оболочка принадлежит плоду, а внутри лежит семя. У пшеницы эти оболочки трудно разделить. Это различие помогает отличить семянку от зерновки.|Kungaboqarning ajraladigan po‘chog‘i mevaga tegishli, ichida esa urug‘ yotadi. Bug‘doyda bu qavatlarni ajratish qiyin. Shu farq pista mevani don mevadan ajratishga yordam beradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "0LStHUBwWm8",
+          "title": "Биология 6 класс. Плод",
+          "channel": "InternetUrok.ru",
+          "seconds": 505,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=0LStHUBwWm8",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "У вишни семя скрыто внутри косточки|Olcha urug‘i danak ichida yashirin"
+        },
+        {
+          "correct": 3,
+          "text": "Таков плод томата|Pomidor mevasi shu turda"
+        },
+        {
+          "correct": 5,
+          "text": "У фасоли семена расположены вдоль шва|Loviyada urug‘lar chok bo‘ylab joylashgan"
+        },
+        {
+          "correct": 7,
+          "text": "Единица урожая пшеницы в колосе|Bug‘doy boshog‘idagi bitta don"
+        },
+        {
+          "correct": 1,
+          "text": "Что образуется у абрикоса с твёрдой оболочкой вокруг семени?|Urug‘i atrofida qattiq qavati bor o‘rikda nima hosil bo‘ladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называется целый сухой плод гороха до извлечения горошин?|No‘xat donlari olinmasdan oldin butun quruq meva nima deyiladi?"
+        }
+      ]
+    },
+    "40": {
+      "grade": 6,
+      "source": 11,
+      "pages": "58-60",
+      "section": "III/24",
+      "intro": "В сухом семени фасоли скрыт зародыш будущего растения. До появления зелёных листьев он использует заранее накопленные питательные вещества. Их расположение у разных видов различается.|Loviya quruq urug‘ida bo‘lajak o‘simlik murtagi bor. Yashil barglar paydo bo‘lguncha u oldindan yig‘ilgan oziq moddalardan foydalanadi. Zaxiraning joylashuvi turga qarab farqlanadi.",
+      "row": [
+        "Строение семени|Urug‘ning tuzilishi",
+        "Семенная кожура|Urug‘ po‘sti",
+        "Наружный защитный покров семени|Urug‘ning tashqi himoya qavati",
+        "Зародышевый корешок|Murtak ildizchasi",
+        "Начало главного корня|Asosiy ildiz boshlang‘ichi",
+        "Семядоля|Urug‘palla",
+        "Зародышевый лист|Murtak bargi",
+        "Эндосперм|Endosperm",
+        "Питательная ткань семени вне зародыша|Murtakdan tashqaridagi oziqlantiruvchi to‘qima"
+      ],
+      "body": [
+        "У фасоли питательные вещества сосредоточены в двух семядолях. Между ними виден зародышевый побег с почечкой. У пшеницы единственная семядоля прилегает к эндосперму и помогает передавать питание зародышу.|Loviyada oziq moddalar ikki urug‘pallada to‘plangan. Ular orasida kurtakchali boshlang‘ich novda ko‘rinadi. Bug‘doyning yagona urug‘pallasi endospermga yondashib, oziqni murtakka yetkazadi.",
+        "Сравните рисунок 54 с зерновкой. В семенах присутствуют белки, жиры, углеводы и немного воды. Преобладание разных запасов объясняет, почему из пшеницы получают муку, а из семян хлопчатника масло.|54-rasmni don meva bilan solishtiring. Urug‘larda oqsil, yog‘, uglevod va oz miqdorda suv bor. Turli zaxiralar ustunligi bug‘doydan un, chigitdan esa yog‘ olinishini tushuntiradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "MLBCLY9BLnU",
+          "title": "Биология 6 класс. Строение семени. Плод",
+          "channel": "InternetUrok.ru",
+          "seconds": 674,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=MLBCLY9BLnU",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "YeDr6D3sZ94",
+          "title": "6-sinf Biologiya(botanika) 24-mavzu Urug'.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 542,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=YeDr6D3sZ94",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "На ней у фасоли виден рубчик|Loviyada uning ustida urug‘ choki ko‘rinadi"
+        },
+        {
+          "correct": 3,
+          "text": "Обычно первым прорывает кожуру при прорастании|Unishda odatda po‘stni birinchi yoradi"
+        },
+        {
+          "correct": 5,
+          "text": "У фасоли две мясистые половинки, каждая из них — это…|Loviyada ikkita etli bo‘lakning har biri nima?"
+        },
+        {
+          "correct": 7,
+          "text": "Основная мучнистая часть пшеничного зерна|Bug‘doy donining asosiy unsimon qismi"
+        },
+        {
+          "correct": 5,
+          "text": "Какую часть считают при различении однодольных и двудольных?|Bir va ikki urug‘pallalilarni farqlashda qaysi qism sanaladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая ткань поставляет запас крахмала зародышу пшеницы?|Bug‘doy murtagini kraxmal zaxirasi bilan qaysi to‘qima ta’minlaydi?"
+        }
+      ]
+    },
+    "41": {
+      "grade": 6,
+      "source": 11,
+      "pages": "60-62",
+      "section": "IV/25",
+      "intro": "Вода в почве содержит растворённые соли. На большой поверхности корневых волосков происходит поглощение воды и нужных растению ионов.|Tuproq suvida tuzlar erigan. Ildiz tukchalarining katta yuzasi orqali suv va kerakli ionlar shimiladi.",
+      "row": [
+        "Минеральное питание и корневое давление|Mineral oziqlanish va ildiz bosimi",
+        "Корневой волосок|Ildiz tukchasi",
+        "Вырост клетки в зоне поглощения|Shimish zonasidagi hujayra o‘simtasi",
+        "Корневое давление|Ildiz bosimi",
+        "Напор воды в сосудах, создаваемый корнем|Ildiz naylarda hosil qiladigan suv bosimi",
+        "Органическое удобрение|Organik o‘g‘it",
+        "Источник питания из остатков живых организмов|Organizmlar qoldiqlaridan olinadigan oziq manbai",
+        "Минеральное удобрение|Mineral o‘g‘it",
+        "Содержит питательные элементы в виде неорганических соединений|Oziq elementlarini anorganik birikmalar shaklida saqlaydi"
+      ],
+      "body": [
+        "Ионы поступают в сосуды корня. Из-за разницы концентраций через мембраны поступает вода, создавая давление. У облиственного растения подъёму воды также помогает испарение листьями.|Ionlar ildiz naylariga o‘tadi. Konsentratsiya farqi tufayli suv membranalar orqali kirib bosim hosil qiladi. Bargli o‘simlikda suv ko‘tarilishiga bargdan bug‘lanish ham yordam beradi.",
+        "С урожаем часть минеральных элементов уносится с поля. Удобрения восполняют потери. Они не заменяют свет, необходимый листьям для образования сахаров.|Hosil bilan daladan mineral elementlar chiqib ketadi. O‘g‘it yo‘qotilgan elementlarni to‘ldiradi. Bargda shakar hosil bo‘lishi uchun zarur nurning o‘rnini bosa olmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "E8ryyZ7IFhs",
+          "title": "Биология 6 класс. Минеральное питание",
+          "channel": "InternetUrok.ru",
+          "seconds": 475,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=E8ryyZ7IFhs",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "o_7qYmsHNGo",
+          "title": "6-sinf Biologiya(botanika) 25-mavzu O'simliklarda oziqlanish, o'g'itlar, ildiz bosimi.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 489,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=o_7qYmsHNGo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Увеличивает контакт с частицами почвы|Tuproq zarralari bilan tutashish yuzasini oshiradi"
+        },
+        {
+          "correct": 3,
+          "text": "Объясняет весеннее истечение сока из среза лозы|Tok kesimidan bahorda shira oqishini tushuntiradi"
+        },
+        {
+          "correct": 5,
+          "text": "Перепревший навоз|Chirigan go‘ng"
+        },
+        {
+          "correct": 7,
+          "text": "Примером служит калийная соль|Kaliy tuzi bunga misol"
+        },
+        {
+          "correct": 5,
+          "text": "К какому виду относят компост из листьев?|Barg komposti qaysi turga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая сила действует снизу при слабом испарении ночью?|Tunda bug‘lanish sust bo‘lganda pastdan qaysi kuch ta’sir qiladi?"
+        }
+      ]
+    },
+    "42": {
+      "grade": 6,
+      "source": 11,
+      "pages": "62-65",
+      "section": "IV/26",
+      "intro": "Вода поступает к листу из почвы, а созревшие листья питают корни сахарами. Два потока проходят по разным тканям стебля.|Suv bargga tuproqdan keladi, yetilgan barglar esa ildizni shakar bilan ta’minlaydi. Ikki oqim poyaning turli to‘qimalaridan o‘tadi.",
+      "row": [
+        "Транспорт веществ по стеблю|Poyada moddalarning harakatlanishi",
+        "Ксилема|Ksilema",
+        "Проводит воду и соли по сосудам|Naylar orqali suv va tuzlarni o‘tkazadi",
+        "Флоэма|Floema",
+        "Проводит сахара по ситовидным трубкам|Shakarlarni elaksimon naylarda tashiydi",
+        "Источник сахара|Shakar manbai",
+        "Орган, отдающий образованные вещества|Hosil qilgan moddalarini beruvchi organ",
+        "Потребитель сахара|Shakar qabul qiluvchi organ",
+        "Получает вещества для роста или запаса|O‘sish yoki zaxira uchun moddalarni oladi"
+      ],
+      "body": [
+        "На рисунке с окрашенной водой цвет появляется в сосудах. В другом примере выше кольцевого повреждения коры возникает наплыв. Сахара накапливаются над местом разрыва пути к корням.|Rangli suv tasvirida naylar bo‘yalgan. Boshqa misolda po‘stloqning halqasimon jarohati ustida bo‘rtma hosil bo‘ladi. Shakarlar ildizga ketuvchi yo‘l uzilgan joy tepasida to‘planadi.",
+        "Направление движения сахара зависит от расположения потребителя. От листа сахар может идти вниз к корню и вверх к молодой почке. Поэтому направление само по себе не определяет ткань.|Shakar yo‘nalishi uni qabul qiluvchi organ joyiga bog‘liq. Bargdan shakar pastga ildizga, yuqoriga yosh kurtakka borishi mumkin. Faqat yo‘nalishga qarab to‘qimani aniqlab bo‘lmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "zmwkai2chIY",
+          "title": "Биология 6 класс. Передвижение воды и питательных веществ в растении",
+          "channel": "InternetUrok.ru",
+          "seconds": 535,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=zmwkai2chIY",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "zHbIFTTC0RI",
+          "title": "6-sinf Biologiya(botanika) 26-29-mavzular O'simliklarda transpiratsiya, fotosintez.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 843,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=zHbIFTTC0RI",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Окрашенная вода оставила след в древесине|Rangli suv yog‘ochlikda iz qoldirdi"
+        },
+        {
+          "correct": 3,
+          "text": "Её транспорт прерывается при снятии кольца коры|Po‘stloq halqasi olinganda uning oqimi uziladi"
+        },
+        {
+          "correct": 5,
+          "text": "Освещённый взрослый лист снабжает плоды|Yoritilgan yetuk barg mevalarni oziqlantiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Растущий клубень накапливает крахмал|O‘sayotgan tugunak kraxmal to‘playdi"
+        },
+        {
+          "correct": 1,
+          "text": "Какая ткань доставляет минеральные соли к кроне?|Mineral tuzlarni shox-shabbaga qaysi to‘qima yetkazadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какова роль наливающегося плода в потоке сахара?|Yetilayotgan mevaning shakar oqimidagi roli qanday?"
+        }
+      ]
+    },
+    "43": {
+      "grade": 6,
+      "source": 11,
+      "pages": "68-70",
+      "section": "IV/28",
+      "intro": "Лист на свету одновременно дышит и образует органические вещества. Какой газ накапливается вокруг листа, зависит от соотношения скоростей двух процессов.|Barg yorug‘likda bir vaqtda nafas oladi va organik moddalar hosil qiladi. Barg atrofida qaysi gaz to‘planishi ikki jarayon tezligi nisbatiga bog‘liq.",
+      "row": [
+        "Дыхание и обмен веществ|Nafas olish va moddalar almashinuvi",
+        "Дыхание|Nafas olish",
+        "Высвобождение энергии при распаде питательных веществ|Oziq moddalar parchalanib energiya ajralishi",
+        "Фотосинтез|Fotosintez",
+        "Создание органических веществ с помощью света|Yorug‘lik yordamida organik modda hosil qilish",
+        "Кислород|Kislorod",
+        "Газ, расходуемый при аэробном дыхании|Aerob nafas olishda sarflanadigan gaz",
+        "Углекислый газ|Karbonat angidrid",
+        "Газообразный продукт дыхания, содержащий углерод|Nafas olishning uglerodli gazsimon mahsuloti"
+      ],
+      "body": [
+        "Днём фотосинтез может идти быстрее дыхания. Тогда лист в целом поглощает углекислый газ и выделяет кислород. Ночью заметен обратный газообмен, поскольку дыхание продолжается.|Kunduzi fotosintez nafas olishdan tezroq borishi mumkin. Bunda barg umumiy hisobda karbonat angidridni yutib kislorod chiqaradi. Tunda nafas olish davom etgani uchun gaz almashinuvi teskari ko‘rinadi.",
+        "Корням нужен воздух между частицами почвы. Длительное затопление вытесняет его. При недостатке энергии корни хуже поглощают минеральные вещества даже во влажной земле.|Ildizga tuproq zarralari orasidagi havo kerak. Uzoq suv bosishi havoni siqib chiqaradi. Energiya kamaysa, nam yerda ham ildiz mineral moddalarni yomonroq shimadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "WvK3rYG2Smo",
+          "title": "Биология 6 класс. Дыхание",
+          "channel": "InternetUrok.ru",
+          "seconds": 464,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=WvK3rYG2Smo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Продолжается ночью в клетках корня|Ildiz hujayralarida tunda ham davom etadi"
+        },
+        {
+          "correct": 3,
+          "text": "Прекращается в темноте из-за отсутствия света|Qorong‘ida nur yetishmagani uchun to‘xtaydi"
+        },
+        {
+          "correct": 5,
+          "text": "Его мало в затопленной почве|Suv bosgan tuproqda u kam"
+        },
+        {
+          "correct": 7,
+          "text": "Из-за него мутнеет известковая вода|U tufayli ohakli suv loyqalanadi"
+        },
+        {
+          "correct": 3,
+          "text": "Что пополняет запас сахаров в зелёной ткани на свету?|Yashil to‘qimada yorug‘likda shakar zaxirasini nima to‘ldiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой процесс снабжает энергией прорастающее семя под землёй?|Yer ostida unayotgan urug‘ni qaysi jarayon energiya bilan ta’minlaydi?"
+        }
+      ]
+    },
+    "44": {
+      "grade": 6,
+      "source": 11,
+      "pages": "70-73",
+      "section": "IV/29",
+      "intro": "Даже когда вода не капает с листа, растение теряет влагу. Вода испаряется с влажных стенок клеток мякоти, и пар выходит через устьица.|Bargdan suv tommasa ham o‘simlik namlik yo‘qotadi. Suv barg eti hujayralarining nam devorlaridan bug‘lanib, bug‘ og‘izchalardan chiqadi.",
+      "row": [
+        "Испарение воды листьями|Barglarning suv bug‘latishi",
+        "Транспирация|Transpiratsiya",
+        "Потеря воды растением в виде пара|O‘simlikning suvni bug‘ holida yo‘qotishi",
+        "Устьице|Og‘izcha",
+        "Регулируемая пора в кожице|Barg po‘stidagi boshqariladigan tirqish",
+        "Кутикула|Kutikula",
+        "Защитный слой поверх кожицы|Po‘st ustidagi himoya qatlami",
+        "Увядание|So‘lish",
+        "Потеря упругости при недостатке воды|Suv yetishmaganda taranglik yo‘qolishi"
+      ],
+      "body": [
+        "Испарение поддерживает подъём воды по сосудам. Сухой воздух и ветер обычно усиливают потерю влаги при открытых устьицах. Если потери превышают поступление, давление содержимого клетки на стенку падает.|Bug‘lanish suvning naylarda ko‘tarilishiga yordam beradi. Og‘izchalar ochiq bo‘lganda quruq havo va shamol odatda nam yo‘qotilishini kuchaytiradi. Yo‘qotish kirimdan oshsa, hujayra ichidagi bosim pasayadi.",
+        "На рисунке 64 капли на прозрачном покрытии образовались из пара. Сравнение с покрытием без листьев помогает отличить влагу растения от влаги окружающего воздуха.|64-rasmdagi shaffof qoplama tomchilari bug‘dan hosil bo‘lgan. Bargsiz qoplama bilan taqqoslash o‘simlik namligini havo namligidan farqlashga yordam beradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "ey_yZdfX3wc",
+          "title": "Биология 6 класс. Испарение воды листьями. Листопад",
+          "channel": "InternetUrok.ru",
+          "seconds": 474,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=ey_yZdfX3wc",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "R_Ex5edWjsM",
+          "title": "O'simliklarning suv bug'latishi. Vegetativ ko'payish. Biologiya 8-dars. Botanika 28-31-mavzu.",
+          "channel": "Shahriyor Davronov",
+          "seconds": 794,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=R_Ex5edWjsM",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "При этом лист охлаждается|Bunda barg soviydi"
+        },
+        {
+          "correct": 3,
+          "text": "При недостатке воды щель сужается|Suv yetishmasa tirqish torayadi"
+        },
+        {
+          "correct": 5,
+          "text": "Восковой барьер замедляет потерю влаги|Mumsimon to‘siq nam yo‘qotilishini sekinlashtiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Мягкие листья поникли в полдень|Tushda yumshagan barglar egildi"
+        },
+        {
+          "correct": 1,
+          "text": "Что усиливает тягу воды от корня при открытых устьицах?|Og‘izchalar ochiqligida suvning ildizdan tortilishini nima kuchaytiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что меняет просвет при изменении давления в замыкающих клетках?|Yopuvchi hujayralar bosimi o‘zgarganda nima o‘z tirqishini o‘zgartiradi?"
+        }
+      ]
+    },
+    "45": {
+      "grade": 6,
+      "source": 11,
+      "pages": "73-75",
+      "section": "IV/30",
+      "intro": "Осенью дни становятся короче, температура снижается. У листопадных деревьев рост замедляется, листья меняют окраску и отделяются от ветвей.|Kuzda kun qisqaradi, harorat pasayadi. Barg to‘kuvchi daraxtlarda o‘sish sekinlashadi, barglar rangini o‘zgartirib shoxdan ajraladi.",
+      "row": [
+        "Осенние изменения у растений|O‘simliklar hayotidagi kuzgi o‘zgarishlar",
+        "Хлорофилл|Xlorofill",
+        "Зелёный пигмент листа|Bargning yashil pigmenti",
+        "Отделительный слой|Ajratuvchi qatlam",
+        "Группа клеток у основания черешка, облегчающая отделение|Band asosida ajralishni yengillashtiruvchi hujayralar guruhi",
+        "Листопад|Xazonrezgilik",
+        "Сезонное сбрасывание листьев|Barglarning mavsumiy to‘kilishi",
+        "Покой|Tinim davri",
+        "Период резкого замедления роста|O‘sish keskin sekinlashadigan davr"
+      ],
+      "body": [
+        "Перед опаданием часть ценных веществ из листьев переходит в многолетние органы. Когда клетки у основания черешка разъединяются, даже слабый ветер может унести лист.|Barg to‘kilishidan oldin undagi foydali moddalarning bir qismi ko‘p yillik organlarga o‘tadi. Band asosidagi hujayralar ajralgach, yengil shamol ham bargni uzishi mumkin.",
+        "Холодная почва затрудняет поступление воды. Потеря листьев снижает зимнее иссушение. Вечнозелёные растения тоже обновляют листья, но обычно постепенно, сохраняя часть кроны зелёной.|Sovuq tuproq suv kirishini qiyinlashtiradi. Barg to‘kish qishda qurib qolish xavfini kamaytiradi. Doim yashil o‘simliklar ham barglarini yangilaydi, ammo odatda asta-sekin, shox-shabbaning bir qismini yashil saqlaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "oeWnLeQY3aA",
+          "title": "Осенние явления в жизни растений.",
+          "channel": "Учебник вслух.",
+          "seconds": 270,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=oeWnLeQY3aA",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "При его разрушении становятся заметнее жёлтые пигменты|U parchalanganda sariq pigmentlar yaxshiroq ko‘rinadi"
+        },
+        {
+          "correct": 3,
+          "text": "Здесь ослабевает связь листа с веткой|Shu yerda barg va shox bog‘lanishi zaiflashadi"
+        },
+        {
+          "correct": 5,
+          "text": "Уменьшает общую испаряющую поверхность к зиме|Qishga borib umumiy bug‘latish yuzasini kamaytiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Живые почки зимой не раскрываются|Tirik kurtaklar qishda yozilmaydi"
+        },
+        {
+          "correct": 3,
+          "text": "Где искать причину лёгкого отделения черешка осенью?|Kuzda bandning oson uzilish sababini qayerdan izlash kerak?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют состояние зимующего дерева с замедленным обменом веществ?|Moddalar almashinuvi sekinlashgan qishlovchi daraxt holati qanday ataladi?"
+        }
+      ]
+    },
+    "46": {
+      "grade": 6,
+      "source": 11,
+      "pages": "75-79",
+      "section": "IV/31",
+      "intro": "Из семени вырастает новое растение. Однако земляника образует молодые розетки и без семян. Разберём, какие части растения дают начало новому побегу.|Urug‘dan yangi o‘simlik o‘sadi. Qulupnay esa urug‘siz ham yosh barg to‘plarini hosil qiladi. Yangi novda qaysi qismlardan boshlanishini ko‘ramiz.",
+      "row": [
+        "Размножение растений|O‘simliklarning ko‘payishi",
+        "Семенное размножение|Urug‘dan ko‘payish",
+        "Новое растение развивается из зародыша семени|Yangi o‘simlik urug‘ murtagidan rivojlanadi",
+        "Черенкование|Qalamchalash",
+        "Использование отделённого участка побега с почками|Kurtakli novdaning ajratilgan qismidan foydalanish",
+        "Размножение усами|Gajak novda orqali ko‘payish",
+        "Дочерние розетки возникают на узлах длинного побега|Uzun novda bo‘g‘imlarida yosh barg to‘plari hosil bo‘ladi",
+        "Прививка|Payvandlash",
+        "Сращивание частей двух растений|Ikki o‘simlik qismlarini tutashtirib o‘stirish"
+      ],
+      "body": [
+        "Вегетативное размножение происходит за счёт корней, стеблей или листьев. Лук образует дочерние луковицы, картофель даёт побеги из глазков клубня. Новые растения обычно сохраняют признаки исходного сорта.|Vegetativ ko‘payishda ildiz, poya yoki barg qatnashadi. Piyoz yosh piyozboshlar hosil qiladi, kartoshka tugunak ko‘zchalaridan novda chiqaradi. Yangi o‘simliklar odatda dastlabki nav belgilarini saqlaydi.",
+        "В садоводстве растение с корнями называют подвоем, присоединяемую часть — привоем. Сравните с черенком. Он должен образовать свои корни, а привой получает воду через ткани подвоя.|Bog‘dorchilikda ildizli o‘simlik payvandtag, unga ulanadigan qism payvandust deyiladi. Qalamcha o‘z ildizini chiqarishi kerak, payvandust esa suvni payvandtag to‘qimalaridan oladi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "kSd7gtPNhM0",
+          "title": "Биология 6 класс. Вегетативное размножение",
+          "channel": "InternetUrok.ru",
+          "seconds": 841,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=kSd7gtPNhM0",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Из косточки абрикоса появился сеянец|O‘rik danagidan nihol chiqdi"
+        },
+        {
+          "correct": 3,
+          "text": "Ветка ивы образовала собственные корни после отделения|Kesilgan tol novdasi o‘z ildizlarini chiqardi"
+        },
+        {
+          "correct": 5,
+          "text": "Земляника занимает соседний участок грядки|Qulupnay egatning qo‘shni qismini egallaydi"
+        },
+        {
+          "correct": 7,
+          "text": "Крона одного сорта растёт на корнях другого|Bir nav shoxlari boshqa nav ildizida o‘sadi"
+        },
+        {
+          "correct": 7,
+          "text": "При каком способе различают подвой и привой?|Qaysi usulda payvandtag va payvandust farqlanadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой способ предполагает прорастание после созревания плода?|Qaysi usulda meva yetilgach urug‘ unadi?"
+        }
+      ]
+    },
+    "47": {
+      "grade": 6,
+      "source": 11,
+      "pages": "79-81",
+      "section": "IV/32",
+      "intro": "Пыльца созревает в пыльнике. Чтобы произошло опыление, она должна попасть на рыльце пестика. Источник пыльцы и способ переноса рассматривают отдельно.|Chang changdonda yetiladi. Changlanish uchun u urug‘chi tumshuqchasiga tushishi kerak. Chang manbai va ko‘chish usuli alohida ko‘riladi.",
+      "row": [
+        "Опыление цветков|Gullarning changlanishi",
+        "Самоопыление|O‘zidan changlanish",
+        "Пыльца происходит с той же особи|Chang shu tupning o‘zidan keladi",
+        "Перекрёстное опыление|Chetdan changlanish",
+        "Источник пыльцы — другая особь того же вида|Chang shu turning boshqa tupidan keladi",
+        "Ветроопыление|Shamol yordamida changlanish",
+        "Перенос воздушным потоком|Havo oqimi bilan ko‘chish",
+        "Опыление насекомыми|Hasharotlar yordamida changlanish",
+        "Перенос на теле шестиногого посетителя цветка|Gulga kelgan olti oyoqli jonivor tanasida ko‘chish"
+      ],
+      "body": [
+        "Нектар и запах привлекают насекомых. Собирая нектар, пчела касается пыльников и переносит прилипшую пыльцу. У ветроопыляемых растений выступающие пыльники облегчают рассеивание многочисленных пыльцевых зёрен.|Nektar va hid hasharotlarni jalb qiladi. Nektar yig‘ayotgan asalari changdonga tegib, yopishgan changni tashiydi. Shamol bilan changlanadigan o‘simliklarning tashqariga chiqqan changdonlari ko‘p chang tarqalishini osonlashtiradi.",
+        "Если пчела летит с одного дерева на другое, по переносчику это опыление насекомыми, а по происхождению пыльцы — перекрёстное. При искусственном опылении перенос выполняет человек.|Asalari bir daraxtdan boshqasiga uchsa, tashuvchiga ko‘ra hasharot yordamida, chang manbaiga ko‘ra chetdan changlanish kuzatiladi. Sun’iy changlanishda changni inson ko‘chiradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "f5y7QA4HNIA",
+          "title": "Биология 6 класс. Размножение покрытосеменных",
+          "channel": "InternetUrok.ru",
+          "seconds": 708,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=f5y7QA4HNIA",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Пыльца гороха попала на рыльце своего цветка|No‘xat changi o‘z gulining tumshuqchasiga tushdi"
+        },
+        {
+          "correct": 3,
+          "text": "Две яблони одного вида обменялись пыльцой|Bir turga mansub ikki olma daraxti chang almashdi"
+        },
+        {
+          "correct": 5,
+          "text": "У злака лёгкая сухая пыльца и перистые рыльца|G‘alladoshda yengil quruq chang va patsimon tumshuqcha bor"
+        },
+        {
+          "correct": 7,
+          "text": "Шмель оставил пыльцу на рыльце|Qovoqari tumshuqchada chang qoldirdi"
+        },
+        {
+          "correct": 3,
+          "text": "Назовите тип по источнику, если человек принёс пыльцу с другого куста того же вида.|Odam shu turning boshqa tupidan chang olib keldi. Manbaiga ko‘ra turi qaysi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой переносчик действует у кукурузы, когда поток воздуха качает метёлку?|Havo oqimi makkajo‘xori ro‘vagini silkitganda qaysi usul ishlaydi?"
+        }
+      ]
+    },
+    "48": {
+      "grade": 6,
+      "source": 11,
+      "pages": "81-83",
+      "section": "IV/33",
+      "intro": "Попадание пыльцы на рыльце ещё не означает слияния половых клеток. До семязачатка мужским клеткам предстоит пройти через ткани пестика.|Changning tumshuqchaga tushishi hali jinsiy hujayralar qo‘shilganini bildirmaydi. Erkak jinsiy hujayralar urug‘kurtakkacha urug‘chi to‘qimalaridan o‘tadi.",
+      "row": [
+        "Двойное оплодотворение|Qo‘sh urug‘lanish",
+        "Пыльцевая трубка|Chang naychasi",
+        "Вырост пыльцевого зерна, проводящий спермии|Spermiylarni olib boruvchi chang donasi o‘simtasi",
+        "Яйцеклетка|Tuxum hujayra",
+        "Женская половая клетка|Urg‘ochi jinsiy hujayra",
+        "Зигота|Zigota",
+        "Оплодотворённая яйцеклетка|Urug‘langan tuxum hujayra",
+        "Эндосперм|Endosperm",
+        "Питательная ткань, развивающаяся после второго слияния|Ikkinchi qo‘shilishdan rivojlanadigan oziqlantiruvchi to‘qima"
+      ],
+      "body": [
+        "По трубке перемещаются два спермия. Один сливается с яйцеклеткой, другой — с центральной клеткой зародышевого мешка. Два разных слияния в одном семязачатке объясняют название процесса.|Naycha bo‘ylab ikki spermiy harakatlanadi. Biri tuxum hujayra bilan, ikkinchisi murtak xaltasining markaziy hujayrasi bilan qo‘shiladi. Bitta urug‘kurtakdagi ikki xil qo‘shilish jarayon nomini tushuntiradi.",
+        "На рисунке 74 проследите обе линии развития. Из семязачатка формируется семя, из его покровов — кожура. Завязь растёт и образует плод, в котором может быть несколько семян.|74-rasmda ikkala rivojlanish yo‘lini kuzating. Urug‘kurtakdan urug‘, uning qoplamlaridan po‘st hosil bo‘ladi. Tuguncha o‘sib, bir necha urug‘ saqlashi mumkin bo‘lgan mevaga aylanadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "r8HGFBilvM4",
+          "title": "Двойное оплодотворение цветковых растений.",
+          "channel": "Aleksandra LearnBiology",
+          "seconds": 841,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=r8HGFBilvM4",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Растёт через столбик к семязачатку|Ustuncha orqali urug‘kurtakka o‘sadi"
+        },
+        {
+          "correct": 3,
+          "text": "Сливается с одним спермием, давая начало зиготе|Bir spermiy bilan qo‘shilib zigotani hosil qiladi"
+        },
+        {
+          "correct": 5,
+          "text": "Её последовательные деления дают зародыш|Uning ketma-ket bo‘linishidan murtak hosil bo‘ladi"
+        },
+        {
+          "correct": 7,
+          "text": "Снабжает растущий зародыш питанием|O‘sayotgan murtakka oziq beradi"
+        },
+        {
+          "correct": 1,
+          "text": "Что связывает проросшее пыльцевое зерно с зародышевым мешком?|Ungan chang donasini murtak xaltasiga nima bog‘laydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что является первой клеткой нового зародыша?|Yangi murtakning birinchi hujayrasi nima?"
+        }
+      ]
+    },
+    "49": {
+      "grade": 6,
+      "source": 11,
+      "pages": "83-85",
+      "section": "IV/34",
+      "intro": "Вблизи материнского растения проростки конкурируют за свет и воду. Перенос семян помогает занять новые места. По строению плода можно предложить способ переноса.|Ona o‘simlik yonida nihollar yorug‘lik va suv uchun raqobatlashadi. Urug‘ ko‘chishi yangi joylarni egallashga yordam beradi. Meva tuzilishidan tarqalish usulini taxmin qilish mumkin.",
+      "row": [
+        "Распространение плодов и семян|Meva va urug‘larning tarqalishi",
+        "Ветер|Shamol",
+        "Воздушный поток переносит лёгкие плоды|Havo oqimi yengil mevalarni tashiydi",
+        "Вода|Suv",
+        "Перенос плавучих плодов течением|Suzuvchi mevalarning oqim bilan ko‘chishi",
+        "Животные|Hayvonlar",
+        "Перенос на теле или после поедания плодов|Tanada yoki meva yeyilgach tashish",
+        "Саморазбрасывание|O‘z-o‘zidan sochilish",
+        "Семена выбрасываются движением частей плода|Meva qismlari harakati urug‘ni uloqtiradi"
+      ],
+      "body": [
+        "Крыло увеличивает сопротивление воздуха и замедляет падение. У сочных плодов мякоть привлекает птиц. Твёрдая оболочка некоторых семян помогает им пережить прохождение через пищеварительный тракт.|Qanot havo qarshiligini oshirib tushishni sekinlashtiradi. Sersuv mevalar eti qushlarni jalb qiladi. Ayrim urug‘larning qattiq po‘sti hazm yo‘lidan o‘tishda ularni asraydi.",
+        "Различайте объект переноса и переносчика. У одуванчика летит весь сухой плод с хохолком, а при раскрытии боба разлетаются освобождённые семена.|Ko‘chadigan obyekt bilan tashuvchini ajrating. Qoqio‘tda popukli quruq meva butunlay uchadi, dukkak ochilganda esa ajralgan urug‘lar sochiladi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "E9eXi1X8ZrU",
+          "title": "Биология 6 класс. Распространение плодов и семян",
+          "channel": "InternetUrok.ru",
+          "seconds": 505,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=E9eXi1X8ZrU",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "z65_VUElwQc",
+          "title": "6 sinf Biologiya Mavzu 34 Meva va Urugʻlarni tarqalishi",
+          "channel": "Xusniddin Tojidinov",
+          "seconds": 471,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=z65_VUElwQc",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Крылатка вяза медленно кружится при падении|Qayrag‘och qanotli mevasi tushayotib aylanadi"
+        },
+        {
+          "correct": 3,
+          "text": "Кокос достиг другого берега по морю|Kokos dengiz orqali boshqa sohilga yetdi"
+        },
+        {
+          "correct": 5,
+          "text": "Крючки зацепились за шерсть овцы|Ilgaklar qo‘y juniga ilashdi"
+        },
+        {
+          "correct": 7,
+          "text": "Сухие створки резко скрутились|Quruq pallalar keskin buraldi"
+        },
+        {
+          "correct": 1,
+          "text": "Кто переносит плод с парашютиком одуванчика?|Qoqio‘tning parashyutli mevasini nima tashiydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой переносчик прячет орехи в запас и иногда оставляет их в земле?|Qaysi tashuvchi yong‘oqni g‘amlaydi va ba’zan yerda qoldiradi?"
+        }
+      ]
+    },
+    "50": {
+      "grade": 6,
+      "source": 11,
+      "pages": "85-87",
+      "section": "IV/35",
+      "intro": "Жизнеспособное семя содержит зародыш и запасы пищи. Для начала роста обычно нужны вода, доступ воздуха и подходящая температура. Разным видам подходит разная степень тепла.|Unuvchan urug‘da murtak va oziq zaxirasi bor. O‘sish boshlanishi uchun odatda suv, havo va mos harorat kerak. Turli turlar uchun zarur issiqlik turlicha.",
+      "row": [
+        "Прорастание семян|Urug‘larning unishi",
+        "Вода|Suv",
+        "Вызывает набухание и растворяет вещества|Bo‘kishni ta’minlab moddalarni eritadi",
+        "Кислород|Kislorod",
+        "Нужен для аэробного дыхания зародыша|Murtakning aerob nafas olishi uchun kerak",
+        "Температура|Harorat",
+        "Условие, определяющее скорость биохимических реакций|Biokimyoviy reaksiyalar tezligini belgilovchi issiqlik sharoiti",
+        "Корешок|Ildizcha",
+        "Часть зародыша, закрепляющая проросток|Niholni mahkamlaydigan murtak qismi"
+      ],
+      "body": [
+        "При набухании кожура размягчается. Сложные запасные вещества превращаются в более простые растворимые соединения. Зародыш расходует их на дыхание и построение новых клеток.|Bo‘kishda po‘st yumshaydi. Murakkab zaxira moddalar oddiyroq eruvchan birikmalarga aylanadi. Murtak ularni nafas olish va yangi hujayralar qurishga sarflaydi.",
+        "У фасоли семядоли обычно поднимаются над землёй, у гороха остаются в почве. Для сравнения всхожести подсчитывают долю проросших семян при одинаковых условиях за одно и то же время.|Loviyada urug‘pallalar odatda yer ustiga chiqadi, no‘xatda tuproqda qoladi. Unuvchanlikni taqqoslashda bir xil sharoit va muddatda ungan urug‘lar ulushi hisoblanadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "i0xFeldRWdc",
+          "title": "Биология 6 класс. Прорастание семян",
+          "channel": "InternetUrok.ru",
+          "seconds": 675,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=i0xFeldRWdc",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "o6t5B4Vcfjc",
+          "title": "Urug'larning unib chiqishi. Biologiya 9-dars. Botanika 35-38-mavzu",
+          "channel": "Shahriyor Davronov",
+          "seconds": 900,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=o6t5B4Vcfjc",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Её не хватает в пересохшей почве|Qurigan tuproqda u yetishmaydi"
+        },
+        {
+          "correct": 3,
+          "text": "Его доступ ограничен под слоем стоячей воды|Turg‘un suv qatlami ostida uning kirishi cheklangan"
+        },
+        {
+          "correct": 5,
+          "text": "От неё зависит срок весеннего посева теплолюбивых культур|Issiqsevar ekinlarni bahorda ekish vaqti unga bog‘liq"
+        },
+        {
+          "correct": 7,
+          "text": "Обычно первым выходит наружу из набухшего семени|Bo‘kkan urug‘dan odatda birinchi chiqadi"
+        },
+        {
+          "correct": 5,
+          "text": "Какое условие различается у одинаково влажных семян при 5 и 20 градусах?|Namligi teng urug‘larda 5 va 20 darajada qaysi sharoit farq qiladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Что поступает в сухое семя, увеличивая его массу до начала роста?|O‘sishdan oldin quruq urug‘ga nima kirib massasini oshiradi?"
+        }
+      ]
+    },
+    "51": {
+      "grade": 6,
+      "source": 11,
+      "pages": "87-89",
+      "section": "IV/36",
+      "intro": "Свежие листья могут поникнуть после повреждения корней. Чтобы объяснить это, проследим, как связаны поглощение воды, транспорт и испарение.|Ildiz shikastlanganda yangi barglar so‘lishi mumkin. Buning sababini suv shimilishi, tashilishi va bug‘lanishi orasidagi bog‘lanishdan izlaymiz.",
+      "row": [
+        "Растение как единый организм|O‘simlik — yaxlit organizm",
+        "Корень|Ildiz",
+        "Получает из почвы воду и соли|Tuproqdan suv va tuz oladi",
+        "Стебель|Poya",
+        "Соединяет органы проводящими путями вдоль оси побега|Novda o‘qi bo‘ylab organlarni o‘tkazuvchi yo‘llar bilan bog‘laydi",
+        "Лист|Barg",
+        "Главная поверхность фотосинтеза и испарения|Fotosintez va bug‘lanishning asosiy yuzasi",
+        "Плод|Meva",
+        "Защищает развивающиеся семена|Rivojlanayotgan urug‘larni himoya qiladi"
+      ],
+      "body": [
+        "Если корни поглощают мало воды, устьица прикрываются. В лист поступает меньше углекислого газа. Образование сахаров замедляется, поэтому меньше питания получают и сами корни.|Ildiz kam suv shimsa, og‘izchalar qisman yopiladi. Bargga kamroq karbonat angidrid kiradi. Shakar hosil bo‘lishi sekinlashib, ildizning o‘zi ham kamroq oziq oladi.",
+        "Нарисуйте две стрелки между корнем и листом. Подпишите, что переносится в каждом направлении и через какой орган проходит путь. Так становится понятно, почему повреждение одной части отражается на всём растении.|Ildiz va barg orasiga ikkita yo‘nalish belgisi chizing. Har tomonga nima va qaysi organ orqali tashilishini yozing. Shunda bir qism zarari butun o‘simlikka qanday ta’sir qilishini tushunasiz."
+      ],
+      "videos": {
+        "ru": {
+          "id": "X3s44XgOLYg",
+          "title": "Биология 6 класс. Растительный организм как единое целое",
+          "channel": "InternetUrok.ru",
+          "seconds": 509,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=X3s44XgOLYg",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "8jl_LyPeHKk",
+          "title": "6-sinf Biologiya(botanika) 36-37-mavzular O'simlik yaxlit organizm. Ekologiya.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 546,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=8jl_LyPeHKk",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "При пересадке его волоски легко повреждаются|Ko‘chirishda uning tukchalari oson shikastlanadi"
+        },
+        {
+          "correct": 3,
+          "text": "На нём видны узлы и междоузлия|Unda bo‘g‘im va bo‘g‘im oraliqlari ko‘rinadi"
+        },
+        {
+          "correct": 5,
+          "text": "Через устьица пластинки получает углекислый газ|Yaproq og‘izchalari orqali karbonat angidrid oladi"
+        },
+        {
+          "correct": 7,
+          "text": "При созревании яблока этот орган получает сахара|Olma yetilganda bu organ shakar oladi"
+        },
+        {
+          "correct": 3,
+          "text": "Через какую ось крона дерева связана с подземной частью?|Daraxt shox-shabbasi yerosti qismi bilan qaysi o‘q orqali bog‘langan?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой орган теряет основную фотосинтезирующую поверхность при повреждении пластинки?|Yaprog‘i shikastlanganda qaysi organ asosiy fotosintez yuzasini yo‘qotadi?"
+        }
+      ]
+    },
+    "52": {
+      "grade": 6,
+      "source": 11,
+      "pages": "89-92",
+      "section": "IV/37",
+      "intro": "В пустыне кусты саксаула растут на расстоянии друг от друга. Чтобы понять такое распределение, нужно учесть и недостаток влаги, и взаимодействие корней соседей.|Cho‘lda saksovul tuplari bir-biridan uzoqda o‘sadi. Buni tushunish uchun nam tanqisligini ham, qo‘shni ildizlar ta’sirini ham hisobga olish kerak.",
+      "row": [
+        "Влияние экологических факторов|Ekologik omillarning ta’siri",
+        "Свет|Yorug‘lik",
+        "Источник энергии фотосинтеза|Fotosintez energiyasi manbai",
+        "Влажность|Namlik",
+        "Характеризует содержание воды в среде|Muhitdagi suv miqdorini tavsiflaydi",
+        "Конкуренция|Raqobat",
+        "Организмы используют один ограниченный ресурс|Organizmlar cheklangan bir resursdan foydalanadi",
+        "Антропогенный фактор|Antropogen omil",
+        "Воздействие деятельности человека|Inson faoliyati ta’siri"
+      ],
+      "body": [
+        "К неживым факторам относятся свет, температура и вода. Живые организмы тоже меняют условия. Дерево затеняет травы, насекомые переносят пыльцу, а травоядные поедают побеги.|Yorug‘lik, harorat va suv jonsiz tabiat omillaridir. Tirik organizmlar ham sharoitni o‘zgartiradi. Daraxt o‘tlarga soya soladi, hasharotlar chang tashiydi, o‘txo‘rlar novdalarni yeydi.",
+        "При устройстве сада учитывают расстояние между растениями. Загущение усиливает борьбу за свет и воду. При сравнении участков различайте действие человека и вызванные им изменения среды.|Bog‘ yaratishda o‘simliklar oralig‘i hisobga olinadi. Zich ekish yorug‘lik va suv uchun kurashni kuchaytiradi. Joylarni solishtirganda inson ta’siri bilan uning oqibatlarini ajrating."
+      ],
+      "videos": {
+        "ru": {
+          "id": "3TcxM1WjYy0",
+          "title": "Биология 6 класс. Основные экологические факторы и их влияние на растения",
+          "channel": "InternetUrok.ru",
+          "seconds": 899,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=3TcxM1WjYy0",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Его поток ослаблен под густой кроной|Qalin shox-shabba ostida uning oqimi kamayadi"
+        },
+        {
+          "correct": 3,
+          "text": "Повышается в почве после дождя|Yomg‘irdan keyin tuproqda ortadi"
+        },
+        {
+          "correct": 5,
+          "text": "Корни соседних кустов получают воду из одного малого запаса|Qo‘shni buta ildizlari bir oz suv zaxirasidan foydalanadi"
+        },
+        {
+          "correct": 7,
+          "text": "Вырубка леса на склоне|Yonbag‘irdagi o‘rmonni kesish"
+        },
+        {
+          "correct": 7,
+          "text": "К какому типу относится прокладка оросительного канала?|Sug‘orish kanali qurish qaysi omilga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что возникает между сорняками и пшеницей за минеральные соли?|Begona o‘tlar va bug‘doy orasida mineral tuzlar uchun nima yuzaga keladi?"
+        }
+      ]
+    },
+    "53": {
+      "grade": 6,
+      "source": 11,
+      "pages": "92-94",
+      "section": "V/38",
+      "intro": "Местные названия различаются даже в соседних областях. Систематика помогает распознать растение, установить родство и пользоваться общими научными названиями.|Mahalliy nomlar hatto qo‘shni viloyatlarda farqlanadi. Sistematika o‘simlikni aniqlash, qarindoshligini bilish va umumiy ilmiy nomlardan foydalanishga yordam beradi.",
+      "row": [
+        "Систематика растений|O‘simliklar sistematikasi",
+        "Вид|Tur",
+        "Основная единица систематики|Sistematikaning asosiy birligi",
+        "Род|Turkum",
+        "Объединяет близкие виды|Yaqin turlarni birlashtiradi",
+        "Семейство|Oila",
+        "Объединяет родственные роды|Qarindosh turkumlarni birlashtiradi",
+        "Определитель|Aniqlagich",
+        "Пособие для распознавания по признакам|Belgilar asosida tanish uchun qo‘llanma"
+      ],
+      "body": [
+        "В научном названии первое слово обозначает род, второе уточняет вид в составе рода. Одно второе слово без первого недостаточно. Двойные названия получили распространение благодаря Карлу Линнею.|Ilmiy nomning birinchi so‘zi turkumni, ikkinchisi shu turkumdagi turni aniqlaydi. Ikkinchi so‘zning o‘zi yetarli emas. Qo‘sh nomlar Karl Linney tufayli keng tarqaldi.",
+        "У яблони и шиповника разные плоды, но сходный план цветка. Сравнивают комплекс признаков. В школьной схеме семейства объединяются в более крупные группы, включая классы и отделы.|Olma va na’matakning mevalari farqli, ammo gul tuzilishi o‘xshash. Belgilar majmuasi taqqoslanadi. Maktab tasnifida oilalar yirikroq guruhlarga, jumladan sinf va bo‘limlarga birlashadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "4j_YVkVMhwY",
+          "title": "Биология 6 класс. Основы систематики растений",
+          "channel": "InternetUrok.ru",
+          "seconds": 728,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=4j_YVkVMhwY",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "yrOFbsYKTeE",
+          "title": "6-sinf Biologiya(botanika) 38-mavzu O'simliklar sistematikasi haqida tushuncha.",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 361,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=yrOFbsYKTeE",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Имеет двучленное научное название|Ikki so‘zli ilmiy nomga ega"
+        },
+        {
+          "correct": 3,
+          "text": "Первое слово научного названия указывает на эту группу|Ilmiy nomning birinchi so‘zi shu guruhni bildiradi"
+        },
+        {
+          "correct": 5,
+          "text": "Общая категория яблони и шиповника непосредственно над родами|Olma va na’matak turkumlarini bevosita birlashtiruvchi guruh"
+        },
+        {
+          "correct": 7,
+          "text": "Предлагает последовательно выбрать между описаниями|Tavsiflar orasidan ketma-ket tanlashni taklif qiladi"
+        },
+        {
+          "correct": 3,
+          "text": "Что совпадает у двух видов, если одинаково первое слово их научных названий?|Ikki turning ilmiy nomida birinchi so‘z bir xil bo‘lsa, nimasi bir xil?"
+        },
+        {
+          "correct": 5,
+          "text": "Каков ранг группы Розоцветные?|Ra’nodoshlar qaysi darajadagi guruh?"
+        }
+      ]
+    },
+    "54": {
+      "grade": 6,
+      "source": 11,
+      "pages": "94-97",
+      "section": "V/39",
+      "intro": "Вся хлорелла состоит из одной клетки. Ей не нужны отдельные корни и листья. Растворённые вещества поступают через поверхность, а свет поглощается внутри клетки.|Xlorella bitta hujayradan iborat. Alohida ildiz va barglari yo‘q. Erigan moddalar yuzasi orqali kiradi, yorug‘lik esa hujayra ichida yutiladi.",
+      "row": [
+        "Одноклеточные зелёные водоросли|Bir hujayrali yashil suvo‘tlar",
+        "Хлорелла|Xlorella",
+        "Неподвижная шаровидная зелёная водоросль|Harakatsiz sharsimon yashil suvo‘t",
+        "Хроматофор|Xromatofor",
+        "Хлоропласт водоросли в терминологии учебника|Darslikda suvo‘t xloroplasti nomi",
+        "Ядро|Yadro",
+        "Носитель основной части наследственной информации|Irsiy axborotning asosiy qismini saqlaydi",
+        "Клеточная стенка|Hujayra devori",
+        "Прочная наружная граница клетки|Hujayraning mustahkam tashqi chegarasi"
+      ],
+      "body": [
+        "При фотосинтезе из углекислого газа и воды образуются органические вещества и выделяется кислород. Дыхание обеспечивает клетку энергией и продолжается в темноте.|Fotosintezda karbonat angidrid va suvdan organik moddalar hosil bo‘lib, kislorod ajraladi. Nafas olish hujayrani energiya bilan ta’minlab, qorong‘ida ham davom etadi.",
+        "Сравните рисунок хлореллы с клеткой листа. Обе имеют ядро и зелёную пластиду. Но клетка листа работает в составе ткани, а у хлореллы одна клетка выполняет все функции организма.|Xlorella rasmini barg hujayrasi bilan taqqoslang. Ikkalasida yadro va yashil plastida bor. Barg hujayrasi to‘qima tarkibida ishlaydi, xlorellada bitta hujayra organizmning barcha vazifalarini bajaradi."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Целый организм без жгутиков, состоящий из одной зелёной клетки|Xivchinsiz bitta yashil hujayradan iborat butun organizm"
+        },
+        {
+          "correct": 3,
+          "text": "Содержит зелёный пигмент и улавливает свет|Yashil pigment saqlab nurni tutadi"
+        },
+        {
+          "correct": 5,
+          "text": "Распределение хромосом связано с его делением|Xromosomalar taqsimlanishi uning bo‘linishiga bog‘liq"
+        },
+        {
+          "correct": 7,
+          "text": "Помогает сохранить округлую форму при поступлении воды|Suv kirganda yumaloq shaklni saqlashga yordam beradi"
+        },
+        {
+          "correct": 3,
+          "text": "Какая часть клетки непосредственно осуществляет фотосинтез?|Hujayraning qaysi qismi bevosita fotosintezni amalga oshiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой вариант обозначает самостоятельный организм, а не его часть?|Qaysi javob organizm qismini emas, mustaqil organizmni bildiradi?"
+        }
+      ]
+    },
+    "55": {
+      "grade": 6,
+      "source": 11,
+      "pages": "97-99",
+      "section": "V/40",
+      "intro": "Зелёные нити на подводных камнях можно принять за корешки. На рисунке 82 видно, что нить улотрикса состоит из одного ряда коротких клеток.|Suv ostidagi toshlarda yashil iplarni ildizchaga o‘xshatish mumkin. 82-rasmda ulotriks ipi bir qator kalta hujayralardan iboratligi ko‘rinadi.",
+      "row": [
+        "Многоклеточные зелёные водоросли|Ko‘p hujayrali yashil suvo‘tlar",
+        "Улотрикс|Ulotriks",
+        "Нитчатая водоросль без ветвления|Shoxlanmaydigan ipsimon suvo‘t",
+        "Кладофора|Kladofora",
+        "Зелёная водоросль с ветвящимися нитями|Iplari shoxlanadigan yashil suvo‘t",
+        "Ризоид|Rizoid",
+        "Приспособление для прикрепления к опоре|Tayanchga birikish moslamasi",
+        "Слоевище|Tallom",
+        "Тело без настоящих корней, стебля и листьев|Haqiqiy ildiz, poya va barglarga ajralmagan tana"
+      ],
+      "body": [
+        "Большинство клеток улотрикса содержит хлорофилл и участвует в фотосинтезе. Нижняя клетка отличается формой и функцией. Такое различие показывает разделение работы внутри многоклеточного тела.|Ulotriks hujayralarining ko‘pchiligida xlorofill bor va ular fotosintezda qatnashadi. Pastki hujayraning shakli va vazifasi boshqacha. Bu ko‘p hujayrali tanada vazifalar taqsimlanganini ko‘rsatadi.",
+        "Сравните контуры нитей. Ветвление помогает отличить кладофору от улотрикса. Ризоид закрепляет тело, а воду и растворённые вещества водоросль получает всей поверхностью.|Iplar shaklini solishtiring. Shoxlanish kladoforani ulotriksdan ajratishga yordam beradi. Rizoid tanani tutadi, suvo‘t suv va erigan moddalarni butun yuzasi orqali oladi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "wXoKWkbDOfA",
+          "title": "БИОЛОГИЯ 6 класс: Водоросли",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 439,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=wXoKWkbDOfA",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Цепочка клеток с поясковидными хроматофорами|Belbog‘simon xromatoforli hujayralar zanjiri"
+        },
+        {
+          "correct": 3,
+          "text": "От главной нити отходят боковые нити|Asosiy ipdan yon iplar chiqadi"
+        },
+        {
+          "correct": 5,
+          "text": "Нижняя клетка улотрикса удерживает нить на камне|Ulotriksning pastki hujayrasi ipni toshda tutadi"
+        },
+        {
+          "correct": 7,
+          "text": "Общее название тела и ветвистой, и простой водоросли|Shoxlangan va oddiy suvo‘t tanasining umumiy nomi"
+        },
+        {
+          "correct": 5,
+          "text": "Какую часть ошибочно принимают за корень из-за её положения?|Joylashishi sababli qaysi qismni ildiz deb o‘ylashadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют всю нить улотрикса как тело водоросли?|Ulotriksning butun ipi suvo‘t tanasi sifatida nima deyiladi?"
+        }
+      ]
+    },
+    "56": {
+      "grade": 6,
+      "source": 11,
+      "pages": "99-100",
+      "section": "V/41",
+      "intro": "Под водой меняется не только яркость, но и состав света. Морские водоросли содержат несколько пигментов, помогающих использовать разные участки спектра.|Suv ostida nurning kuchi ham, tarkibi ham o‘zgaradi. Dengiz suvo‘tlaridagi turli pigmentlar spektrning turli qismlaridan foydalanishga yordam beradi.",
+      "row": [
+        "Бурые и красные водоросли|Qo‘ng‘ir va qizil suvo‘tlar",
+        "Ламинария|Laminariya",
+        "Крупная бурая водоросль с пластинчатым слоевищем|Yaproqsimon tallomli yirik qo‘ng‘ir suvo‘t",
+        "Красные водоросли|Qizil suvo‘tlar",
+        "Группа с дополнительными красными пигментами|Qo‘shimcha qizil pigmentli guruh",
+        "Хлорофилл|Xlorofill",
+        "Зелёный фотосинтетический пигмент|Yashil fotosintetik pigment",
+        "Ризоиды|Rizoidlar",
+        "Выросты, удерживающие слоевище на дне|Tallomni tubda tutuvchi o‘simtalar"
+      ],
+      "body": [
+        "Пластина ламинарии похожа на лист, а нижняя часть напоминает корни. Однако эти части принадлежат слоевищу. Растворённые вещества поступают через его поверхность.|Laminariya yaprog‘i bargga, pastki qismi ildizga o‘xshaydi. Lekin bular tallom qismlaridir. Erigan moddalar uning yuzasi orqali kiradi.",
+        "Водоросли дают пищу и укрытие морским животным. Человек использует ламинарию в питании. Цвет сам по себе не показывает, способен ли организм к фотосинтезу.|Suvo‘tlar dengiz hayvonlariga oziq va boshpana beradi. Odam laminariyani oziq sifatida ishlatadi. Rangning o‘zi organizm fotosintez qila olishini ko‘rsatmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "AWoTWK2V_xE",
+          "title": "Бурые, красные, диатомовые водоросли.",
+          "channel": "Aleksandra LearnBiology",
+          "seconds": 377,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=AWoTWK2V_xE",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Известна как морская капуста|Dengiz karami deb ataladi"
+        },
+        {
+          "correct": 3,
+          "text": "Некоторые представители служат источником агара|Ayrim vakillaridan agar olinadi"
+        },
+        {
+          "correct": 5,
+          "text": "Присутствует даже под бурой окраской|Qo‘ng‘ir rang ostida ham mavjud"
+        },
+        {
+          "correct": 7,
+          "text": "Помогают противостоять движению волн|To‘lqin harakatiga qarshi turishga yordam beradi"
+        },
+        {
+          "correct": 1,
+          "text": "Какой пример относится к бурым водорослям?|Qaysi misol qo‘ng‘ir suvo‘tlarga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой общий пигмент есть у зелёных, бурых и красных водорослей?|Yashil, qo‘ng‘ir va qizil suvo‘tlarda qaysi umumiy pigment bor?"
+        }
+      ]
+    },
+    "57": {
+      "grade": 6,
+      "source": 11,
+      "pages": "100-103",
+      "section": "V/42",
+      "intro": "На влажной земле фунария образует зелёные дернинки. Над ними видны коробочки на ножках. Эти части относятся к разным поколениям одного жизненного цикла.|Nam tuproqda funariya yashil chim hosil qiladi. Uning ustida bandli ko‘sakchalar ko‘rinadi. Bu qismlar bir hayot siklining turli avlodlariga mansub.",
+      "row": [
+        "Мхи|Yo‘sinlar",
+        "Гаметофит|Gametofit",
+        "Поколение, образующее половые клетки|Jinsiy hujayralar hosil qiluvchi avlod",
+        "Спорофит|Sporofit",
+        "Поколение, образующее споры|Spora hosil qiluvchi avlod",
+        "Ризоид|Rizoid",
+        "Нитевидное образование для закрепления мха|Yo‘sinni tutib turuvchi ipsimon tuzilma",
+        "Спора|Spora",
+        "Клетка расселения без зародыша|Murtaksiz tarqalish hujayrasi"
+      ],
+      "body": [
+        "Из почек на зелёной нити вырастают листостебельные растения. Вода нужна для передвижения мужских половых клеток к яйцеклетке. Из зиготы развивается спорофит, связанный с зелёным растением.|Yashil ip kurtaklaridan poyabargli o‘simliklar o‘sadi. Erkak jinsiy hujayralar tuxum hujayraga yetishi uchun suv kerak. Zigotadan yashil o‘simlikka birikkan sporofit rivojlanadi.",
+        "Рассмотрите рисунок 85. Коробочка раскрывается и освобождает споры. Плодов у фунарии нет, ведь плод развивается из цветка, а мхи не цветут.|85-rasmni ko‘ring. Ko‘sakcha ochilib sporalarni chiqaradi. Funariyada meva bo‘lmaydi, chunki meva guldan rivojlanadi, yo‘sinlar esa gullamaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "IxQEQEo-MYo",
+          "title": "Биология 6 класс. Споровые растения, мхи",
+          "channel": "Образование. Обучение - Znaika TV. Знайка.ру",
+          "seconds": 313,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=IxQEQEo-MYo",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "KPszcvt75JM",
+          "title": "6-sinf BIologiya(botanika) 42-mavzu Yo'sinlar bo'limi",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 609,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=KPszcvt75JM",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "У фунарии это зелёное листостебельное растение|Funariyaning yashil poyabargli o‘simligi"
+        },
+        {
+          "correct": 3,
+          "text": "У мха состоит из стопы, ножки и коробочки|Yo‘sinda tovon, band va ko‘sakchadan iborat"
+        },
+        {
+          "correct": 5,
+          "text": "Прикрепляет побег к влажной земле|Novdani nam tuproqqa biriktiradi"
+        },
+        {
+          "correct": 7,
+          "text": "Из неё вырастает зелёная нить предростка|Undan yashil dastlabki ip o‘sadi"
+        },
+        {
+          "correct": 3,
+          "text": "Какое поколение развивается прямо из зиготы?|Zigotadan bevosita qaysi avlod rivojlanadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какое поколение преобладает в зелёной дернинке мха?|Yo‘sinning yashil chimida qaysi avlod ustun?"
+        }
+      ]
+    },
+    "58": {
+      "grade": 6,
+      "source": 11,
+      "pages": "103-105",
+      "section": "V/43",
+      "intro": "Полевой хвощ узнают по членистому стеблю. Весной и летом над землёй появляются побеги разного вида, связанные общим подземным органом.|Dala qirqbo‘g‘imi bo‘g‘imli poyasidan taniladi. Bahor va yozda umumiy yerosti organidan turlicha yerusti novdalari chiqadi.",
+      "row": [
+        "Хвощи|Qirqbo‘g‘imlar",
+        "Корневище|Ildizpoya",
+        "Многолетняя подземная ось с почками|Kurtakli ko‘p yillik yerosti o‘qi",
+        "Весенний побег|Bahorgi novda",
+        "Светлый побег со спороносным колоском|Sporali boshoqchasi bor och rangli novda",
+        "Летний побег|Yozgi novda",
+        "Зелёная ветвистая часть для фотосинтеза|Fotosintez qiluvchi yashil shoxlangan qism",
+        "Спороносный колосок|Sporali boshoqcha",
+        "Верхушечное собрание спороносных структур|Uchda joylashgan spora hosil qiluvchi tuzilmalar to‘plami"
+      ],
+      "body": [
+        "На узлах расположены мелкие листья, сросшиеся в кольцо. Зелёный стебель и его боковые ветви выполняют значительную часть фотосинтеза. Запасы поступают в корневище.|Bo‘g‘imlarda halqa bo‘lib tutashgan mayda barglar bor. Yashil poya va yon shoxlar fotosintezning katta qismini bajaradi. Zaxira ildizpoyaga o‘tadi.",
+        "Из споры вырастает небольшой заросток. После оплодотворения на нём развивается новое растение. В отличие от размножения спорами, отрастание от корневища позволяет быстро занять соседнюю почву.|Sporadan kichik o‘simta o‘sadi. Urug‘lanishdan keyin unda yangi o‘simlik rivojlanadi. Spora bilan ko‘payishdan farqli ravishda ildizpoyadan o‘sish yaqin joyni tez egallashga imkon beradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "z8j1blTFbqE",
+          "title": "БИОЛОГИЯ 6 класс: Отдел Папоротниковидные. Плауны. Хвощи. Папоротники",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 351,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=z8j1blTFbqE",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "OG_1ZABQ9SQ",
+          "title": "6-sinf darsligi Qirqbo'g'imlar bo'limi",
+          "channel": "Progress Biologiya",
+          "seconds": 285,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=OG_1ZABQ9SQ",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Сохраняется после отмирания надземных частей|Yerusti qismlari qurigach saqlanadi"
+        },
+        {
+          "correct": 3,
+          "text": "У полевого хвоща обычно не ветвится и быстро отмирает|Dala qirqbo‘g‘imida odatda shoxlanmay, tez quriydi"
+        },
+        {
+          "correct": 5,
+          "text": "Напоминает маленькую ёлочку|Kichik archaga o‘xshaydi"
+        },
+        {
+          "correct": 7,
+          "text": "Содержит спорангии вместо цветков|Gullar o‘rniga sporangiylar saqlaydi"
+        },
+        {
+          "correct": 1,
+          "text": "Что связывает соседние надземные побеги под почвой?|Tuproqda qo‘shni yerusti novdalarini nima birlashtiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "На каком побеге боковые веточки образуют зелёные мутовки?|Qaysi novdada yon shoxlar yashil halqalar hosil qiladi?"
+        }
+      ]
+    }
+  }
+}

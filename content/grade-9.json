@@ -1,1 +1,137 @@
-{"rows":{"2":{"row":["Клетка|Hujayra","Ядро|Yadro","Хранит основную часть ДНК эукариот|Eukariot DNKsining asosiy qismini saqlaydi","Рибосома|Ribosoma","Собирает белок из аминокислот|Aminokislotalardan oqsil yig‘adi","Хлоропласт|Xloroplast","Осуществляет фотосинтез у растений|O‘simlikda fotosintezni amalga oshiradi","Митохондрия|Mitoxondriya","Место цикла Кребса у животных|Hayvonlarda Krebs sikli kechadigan joy"]},"13":{"row":["Методы биологии|Biologiyaning o‘rganish usullari","Наблюдение|Kuzatish","Регистрация явления без вмешательства, например даты первого цветения|Hodisaga aralashmasdan uni qayd etish, masalan, ilk gullash sanasini yozish","Сравнение|Taqqoslash","Выявление сходства и различий, например между листьями двух видов|Masalan, ikki tur barglari orasidagi o‘xshashlik va farqlarni aniqlash","Исторический метод|Tarixiy usul","Восстановление последовательности эволюционных изменений и их причин|Evolutsion o‘zgarishlar ketma-ketligi va ularning sabablarini aniqlash","Эксперимент|Tajriba","Проверка предположения путём намеренного изменения одного условия при контроле остальных|Boshqa sharoitlarni nazorat qilib, bitta sharoitni ataylab o‘zgartirish orqali taxminni tekshirish"],"intro":"Запись дат цветения даёт ряд наблюдений. Сопоставив записи за два года, можно найти различия, но их причина останется неизвестной. Как проверить влияние освещения, если полив и температура одинаковы?|Gullash sanalarini qayd etish kuzatuv ma’lumotlarini beradi. Ikki yillik yozuvlarni taqqoslab farqni topish mumkin, ammo uning sababi noma’lum qoladi. Sug‘orish va harorat bir xil bo‘lsa, yorug‘lik ta’sirini qanday tekshirish mumkin?","grade":9,"source":10,"pages":"3-4","section":"Kirish"}}}
+{
+  "rows": {
+    "2": {
+      "row": [
+        "Клетка|Hujayra",
+        "Ядро|Yadro",
+        "Хранит основную часть ДНК эукариот|Eukariot DNKsining asosiy qismini saqlaydi",
+        "Рибосома|Ribosoma",
+        "Собирает белок из аминокислот|Aminokislotalardan oqsil yig‘adi",
+        "Хлоропласт|Xloroplast",
+        "Осуществляет фотосинтез у растений|O‘simlikda fotosintezni amalga oshiradi",
+        "Митохондрия|Mitoxondriya",
+        "Место цикла Кребса у животных|Hayvonlarda Krebs sikli kechadigan joy"
+      ],
+      "intro": "В клетке листа разные структуры выполняют разные этапы обмена веществ. Информация о строении многих белков хранится в ядерной ДНК. Её копию в виде информационной РНК считывают рибосомы и соединяют аминокислоты в нужном порядке.|Barg hujayrasida turli tuzilmalar moddalar almashinuvining turli bosqichlarini bajaradi. Ko‘plab oqsillar tuzilishi haqidagi axborot yadro DNKsida saqlanadi. Ribosomalar uning axborot RNKsiga ko‘chirilgan nusxasini o‘qib, aminokislotalarni kerakli tartibda ulaydi.",
+      "body": [
+        "В хлоропластах энергия света используется для образования органических веществ. В митохондриях при клеточном дыхании энергия питательных веществ используется для синтеза АТФ. Поэтому зелёной клетке нужны обе структуры.|Xloroplastlarda yorug‘lik energiyasi organik moddalar hosil qilishga sarflanadi. Mitoxondriyalarda hujayraviy nafas olish vaqtida oziq moddalarning energiyasi ATF sinteziga sarflanadi. Shu sababli yashil hujayraga ikkala tuzilma ham zarur."
+      ],
+      "source": 10,
+      "pages": "40-45",
+      "questions": [
+        {
+          "text": "Какая структура окружена оболочкой с ядерными порами?|Qaysi tuzilma yadro teshikchalari bo‘lgan qobiq bilan o‘ralgan?",
+          "correct": 1
+        },
+        {
+          "text": "Какой из перечисленных объектов лишён мембраны?|Sanab o‘tilgan tuzilmalarning qaysi birida membrana yo‘q?",
+          "correct": 3
+        },
+        {
+          "text": "В каком органоиде тилакоиды образуют граны?|Qaysi organoidda tilakoidlar granalarni hosil qiladi?",
+          "correct": 5
+        },
+        {
+          "text": "В каком органоиде внутренняя мембрана образует кристы?|Qaysi organoidning ichki membranasi kristalarni hosil qiladi?",
+          "correct": 7
+        },
+        {
+          "text": "Какая частица считывает кодоны информационной РНК при трансляции?|Translatsiyada axborot RNK kodonlarini qaysi zarracha o‘qiydi?",
+          "correct": 3
+        },
+        {
+          "text": "Какая структура отличает зелёную клетку листа от клетки мышцы животного?|Qaysi tuzilma bargning yashil hujayrasini hayvon muskul hujayrasidan farqlaydi?",
+          "correct": 5
+        }
+      ],
+      "videos": {
+        "ru": {
+          "id": "xvXE5MCJA_I",
+          "title": "Биология 9 класс. Органоиды клетки и их функции",
+          "channel": "БИОЛОГИЯ",
+          "seconds": 556,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=xvXE5MCJA_I",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "bG-p-_QHF_E",
+          "title": "Sitoplazma va organoidlar: hujayra ichidagi hayot | 9-sinf biologiya | DTM",
+          "channel": "Maqsudxon Mo'minxonov | Biologiya",
+          "seconds": 3241,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=bG-p-_QHF_E",
+          "checked": "2026-12-27"
+        }
+      }
+    },
+    "13": {
+      "row": [
+        "Методы биологии|Biologiyaning o‘rganish usullari",
+        "Наблюдение|Kuzatish",
+        "Регистрация явления без вмешательства, например даты первого цветения|Hodisaga aralashmasdan uni qayd etish, masalan, ilk gullash sanasini yozish",
+        "Сравнение|Taqqoslash",
+        "Выявление сходства и различий, например между листьями двух видов|Masalan, ikki tur barglari orasidagi o‘xshashlik va farqlarni aniqlash",
+        "Исторический метод|Tarixiy usul",
+        "Восстановление последовательности эволюционных изменений и их причин|Evolutsion o‘zgarishlar ketma-ketligi va ularning sabablarini aniqlash",
+        "Эксперимент|Tajriba",
+        "Проверка предположения путём намеренного изменения одного условия при контроле остальных|Boshqa sharoitlarni nazorat qilib, bitta sharoitni ataylab o‘zgartirish orqali taxminni tekshirish"
+      ],
+      "intro": "Запись дат цветения даёт ряд наблюдений. Сопоставив записи за два года, можно найти различия, но их причина останется неизвестной. Как проверить влияние освещения, если полив и температура одинаковы?|Gullash sanalarini qayd etish kuzatuv ma’lumotlarini beradi. Ikki yillik yozuvlarni taqqoslab farqni topish mumkin, ammo uning sababi noma’lum qoladi. Sug‘orish va harorat bir xil bo‘lsa, yorug‘lik ta’sirini qanday tekshirish mumkin?",
+      "grade": 9,
+      "source": 10,
+      "pages": "3-4",
+      "section": "Kirish",
+      "videos": {
+        "ru": {
+          "id": "DY47lPvAYl0",
+          "title": "Методы исследования в биологии 9 класс",
+          "channel": "Понятные Уроки",
+          "seconds": 201,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=DY47lPvAYl0",
+          "checked": "2026-12-27"
+        },
+        "uz": {
+          "id": "WmFmtK2cy-I",
+          "title": "9-sinf. KIRISH. Kuzatish, taqqoslash, tarixiy va tajriba usullari II 9-синф. КИРИШ",
+          "channel": "Shahriyor Davronov",
+          "seconds": 211,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=WmFmtK2cy-I",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Орнитолог отмечает время прилёта птиц без вмешательства. Какой метод он использует?|Ornitolog aralashmasdan qushlar kelgan vaqtni yozadi. Qaysi usul ishlatilgan?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой метод нужен для поиска общих черт скелетов птицы и ящерицы?|Qush va kaltakesak skeletlarining umumiy belgilarini topish uchun qaysi usul kerak?"
+        },
+        {
+          "correct": 5,
+          "text": "По находкам разных эпох восстанавливают эволюцию лошади. Какой метод главный?|Turli davr topilmalari orqali ot evolutsiyasi tiklanmoqda. Asosiy usul qaysi?"
+        },
+        {
+          "correct": 7,
+          "text": "В двух одинаковых группах растений изменили только освещение. Что организовали?|Ikki bir xil o‘simlik guruhida faqat yoritish o‘zgartirildi. Nima tashkil etildi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой метод применяют при записи числа раскрытых бутонов без изменения условий?|Sharoitni o‘zgartirmay ochilgan g‘unchalar sonini yozish qaysi usul?"
+        },
+        {
+          "correct": 7,
+          "text": "Ученик проверяет влияние полива, задавая разное количество воды. Какой метод применён?|O‘quvchi turli miqdorda suv berib sug‘orish ta’sirini tekshiradi. Qaysi usul qo‘llangan?"
+        }
+      ],
+      "body": [
+        "Для проверки гипотезы о роли света нужны сопоставимые растения. Если в одной группе одновременно увеличить освещение и полив, определить причину различий станет трудно. Контрольная группа позволяет увидеть, как шёл бы рост без изучаемого изменения.|Yorug‘likning roli haqidagi taxminni tekshirish uchun o‘xshash o‘simliklar kerak. Bir guruhda yorug‘lik va sug‘orish birgalikda oshirilsa, farq sababini aniqlash qiyinlashadi. Nazorat guruhi o‘rganilayotgan o‘zgarishsiz o‘sish qanday kechishini ko‘rsatadi.",
+        "Методы дополняют друг друга. Наблюдения дают факты, сравнение помогает заметить закономерность. Эксперимент проверяет возможную причину. Для изучения прошлого используют также сведения о возрасте находок и последовательности изменений.|Usullar bir-birini to‘ldiradi. Kuzatish dalillar beradi, taqqoslash qonuniyatni aniqlashga yordam beradi. Tajriba ehtimoliy sababni tekshiradi. O‘tmishni o‘rganishda topilmalarning yoshi va o‘zgarishlar ketma-ketligi ham hisobga olinadi."
+      ]
+    }
+  }
+}

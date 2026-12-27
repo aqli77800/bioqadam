@@ -1,1 +1,178 @@
-{"rows":{"0":{"row":["Растение|O‘simlik","Корень|Ildiz","Поглощает воду из почвы|Tuproqdan suv oladi","Лист|Barg","Основной орган фотосинтеза|Asosiy fotosintez organi","Цветок|Gul","Орган полового размножения покрытосеменных|Yopiq urug‘lilarning jinsiy ko‘payish organi","Плод|Meva","Защищает семена|Urug‘larni himoya qiladi"]},"10":{"row":["Зоология · Ткани животных|Zoologiya · Hayvon to‘qimalari","Эпителиальная ткань|Epiteliy to‘qimasi","Плотно прилегающие клетки покрывают тело и выстилают полости органов|Zich joylashgan hujayralari tana yuzasi va organlar bo‘shlig‘ini qoplaydi","Соединительная ткань|Biriktiruvchi to‘qima","Для этой группы характерно развитое межклеточное вещество. К ней относятся кровь и кость|Hujayralararo moddasi yaxshi rivojlangan. Qon va suyak shu guruhga kiradi","Мышечная ткань|Muskul to‘qimasi","Сокращение её волокон приводит в движение части тела|Tolalari qisqarib tana qismlarini harakatga keltiradi","Нервная ткань|Nerv to‘qimasi","Её нейроны принимают и передают сигналы по своим отросткам|Neyronlari o‘z o‘simtalari orqali signallarni qabul qiladi va uzatadi"],"intro":"Клетки одной ткани выполняют согласованную работу. Например, в стенке кишечника внутренний слой отделяет содержимое от других тканей, а сокращения стенки продвигают пищу. Какие две ткани выполняют эти задачи?|Bir to‘qimaga mansub hujayralar birgalikda ishlaydi. Masalan, ichakning ichki qavati undagi oziqni boshqa to‘qimalardan ajratadi, devor qisqarishi esa oziqni siljitadi. Bu vazifalarni qaysi ikki to‘qima bajaradi?","grade":7,"source":7,"pages":"7-10","section":"I/2"},"11":{"row":["Признаки живого|Tiriklikka xos xususiyatlar","Раздражимость|Ta’sirlanish","Способность воспринимать изменение среды и отвечать на него|Muhit o‘zgarishini sezish va unga javob berish qobiliyati","Рост|O‘sish","Необратимое увеличение размеров или сухой массы организма|Organizm o‘lchami yoki quruq massasining qaytmas tarzda ortishi","Размножение|Ko‘payish","Образование новых особей своего вида|O‘z turiga mansub yangi avlod hosil qilish","Выделение|Ayirish","Удаление из организма ненужных продуктов обмена веществ|Moddalar almashinuvida hosil bo‘lgan keraksiz mahsulotlarni organizmdan chiqarish"],"intro":"Ветка качается на ветру, а молодой побег изгибается к свету. Во втором случае растение реагирует на изменение среды за счёт роста. Одного движения мало, чтобы признать объект живым. Какие ещё признаки можно заметить у растения за год?|Shox shamolda tebranadi, yosh novda esa yorug‘likka tomon egiladi. Ikkinchi holatda o‘simlik muhit ta’siriga o‘sish orqali javob beradi. Jismni tirik deb hisoblash uchun birgina harakat yetarli emas. Bir yil davomida o‘simlikda yana qanday belgilarni kuzatish mumkin?","grade":7,"source":26,"pages":"11-13","section":"I/1.1"}}}
+{
+  "rows": {
+    "0": {
+      "row": [
+        "Растение|O‘simlik",
+        "Корень|Ildiz",
+        "Поглощает воду из почвы|Tuproqdan suv oladi",
+        "Лист|Barg",
+        "Основной орган фотосинтеза|Asosiy fotosintez organi",
+        "Цветок|Gul",
+        "Орган полового размножения покрытосеменных|Yopiq urug‘lilarning jinsiy ko‘payish organi",
+        "Плод|Meva",
+        "Защищает семена|Urug‘larni himoya qiladi"
+      ],
+      "videos": {
+        "ru": {
+          "id": "otffxFNDSGA",
+          "title": "Вегетативные органы растений | ЕГЭ Биология | Даниил Дарвин",
+          "channel": "ЕГЭ БИОЛОГИЯ | Вероника Вавилова | Вебиум",
+          "seconds": 309,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=otffxFNDSGA",
+          "checked": "2026-12-27"
+        }
+      },
+      "source": 26,
+      "pages": "33,118,170,178",
+      "intro": "Проследите путь воды от почвы до листа. Длинные корневые волоски увеличивают площадь поглощения. Вода проходит через мембрану осмосом и затем поступает в сосуды ксилемы. По ним она поднимается к листьям.|Suvning tuproqdan barggacha bo‘lgan yo‘lini kuzating. Uzun ildiz tukchalari shimish yuzasini kengaytiradi. Suv membranadan osmos orqali o‘tadi va ksilema naylariga kiradi. Ular orqali barglarga ko‘tariladi.",
+      "body": [
+        "В освещённом листе образуются сахара. По флоэме сахароза направляется к органам, где расходуется или запасается. Пока плод растёт, лист служит источником сахаров, а плод получает их. Для образования плода необходим цветок, в котором находится завязь.|Yoritilgan bargda shakar hosil bo‘ladi. Saxaroza floema orqali sarflanadigan yoki to‘planadigan organlarga yo‘naladi. Meva o‘sayotganda barg shakar manbai bo‘ladi, meva uni qabul qiladi. Meva hosil bo‘lishi uchun tugunchali gul kerak."
+      ],
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой орган увеличивает поверхность поглощения воды с помощью волосков?|Qaysi organ tukchalar yordamida suv shimish yuzasini kengaytiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Где у растения широкая плоская пластинка улавливает свет?|O‘simlikning qaysi organida keng yassi yaproq yorug‘likni tutadi?"
+        },
+        {
+          "correct": 5,
+          "text": "В каком органе до оплодотворения находятся семязачатки яблони?|Urug‘lanishdan avval olmaning urug‘kurtaklari qaysi organda joylashadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой орган развивается из завязи томата?|Pomidor tugunchasidan qaysi organ rivojlanadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой орган служит главным источником сахаров для растущей груши на ветке?|Novdada o‘sayotgan nok mevasi uchun qaysi organ asosiy shakar manbaidir?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой орган привлекает опылителей венчиком?|Qaysi organ gultoji bilan changlatuvchilarni jalb qiladi?"
+        }
+      ]
+    },
+    "10": {
+      "row": [
+        "Зоология · Ткани животных|Zoologiya · Hayvon to‘qimalari",
+        "Эпителиальная ткань|Epiteliy to‘qimasi",
+        "Плотно прилегающие клетки покрывают тело и выстилают полости органов|Zich joylashgan hujayralari tana yuzasi va organlar bo‘shlig‘ini qoplaydi",
+        "Соединительная ткань|Biriktiruvchi to‘qima",
+        "Для этой группы характерно развитое межклеточное вещество. К ней относятся кровь и кость|Hujayralararo moddasi yaxshi rivojlangan. Qon va suyak shu guruhga kiradi",
+        "Мышечная ткань|Muskul to‘qimasi",
+        "Сокращение её волокон приводит в движение части тела|Tolalari qisqarib tana qismlarini harakatga keltiradi",
+        "Нервная ткань|Nerv to‘qimasi",
+        "Её нейроны принимают и передают сигналы по своим отросткам|Neyronlari o‘z o‘simtalari orqali signallarni qabul qiladi va uzatadi"
+      ],
+      "intro": "Клетки одной ткани выполняют согласованную работу. Например, в стенке кишечника внутренний слой отделяет содержимое от других тканей, а сокращения стенки продвигают пищу. Какие две ткани выполняют эти задачи?|Bir to‘qimaga mansub hujayralar birgalikda ishlaydi. Masalan, ichakning ichki qavati undagi oziqni boshqa to‘qimalardan ajratadi, devor qisqarishi esa oziqni siljitadi. Bu vazifalarni qaysi ikki to‘qima bajaradi?",
+      "grade": 7,
+      "source": 7,
+      "pages": "7-10",
+      "section": "I/2",
+      "videos": {
+        "ru": {
+          "id": "ivev0fRKmQo",
+          "title": "Ткани животных. Биология 6 класс. Строение Функции. Нервная, мышечная, эпителиальная, соединительная",
+          "channel": "Видеоуроки Лэйдл - Ladle",
+          "seconds": 591,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=ivev0fRKmQo",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какая ткань образует покров поверхности тела?|Tana yuzasi qoplamini qaysi to‘qima hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "К какой группе относится сухожилие?|Pay qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что обеспечивает сокращение стенки сердца?|Yurak devorining qisqarishini nima ta’minlaydi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая ткань содержит клетки с длинными аксонами?|Uzun aksonli hujayralar qaysi to‘qimada uchraydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая ткань образует хрящ суставной поверхности?|Bo‘g‘im yuzasidagi tog‘ay qaysi to‘qimaga kiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какая ткань образует железы, выделяющие секрет?|Sekret ajratuvchi bezlarni qaysi to‘qima hosil qiladi?"
+        }
+      ],
+      "body": [
+        "Клетки эпителия расположены близко друг к другу, поэтому образуют непрерывный покров. В соединительной ткани свойства межклеточного вещества существенно различаются. Жидкая плазма позволяет крови переносить вещества, а твёрдое вещество кости обеспечивает опору.|Epiteliy hujayralari bir-biriga yaqin joylashib, uzluksiz qoplama hosil qiladi. Biriktiruvchi to‘qimalarda hujayralararo modda xossalari turlicha. Suyuq plazma qonda moddalarni tashishga imkon beradi, suyakning qattiq moddasi esa tayanch bo‘ladi.",
+        "При движении нервные сигналы управляют сокращением мышечных волокон. Мышца через сухожилие тянет кость. Разберите этот пример по этапам. Получение сигнала, создание усилия и передача усилия требуют разных свойств тканей.|Harakat vaqtida nerv signallari muskul tolalari qisqarishini boshqaradi. Muskul pay orqali suyakni tortadi. Misolni bosqichlarga ajrating. Signalni qabul qilish, kuch hosil qilish va uni uzatish uchun to‘qimalarning turli xossalari kerak."
+      ]
+    },
+    "11": {
+      "row": [
+        "Признаки живого|Tiriklikka xos xususiyatlar",
+        "Раздражимость|Ta’sirlanish",
+        "Способность воспринимать изменение среды и отвечать на него|Muhit o‘zgarishini sezish va unga javob berish qobiliyati",
+        "Рост|O‘sish",
+        "Необратимое увеличение размеров или сухой массы организма|Organizm o‘lchami yoki quruq massasining qaytmas tarzda ortishi",
+        "Размножение|Ko‘payish",
+        "Образование новых особей своего вида|O‘z turiga mansub yangi avlod hosil qilish",
+        "Выделение|Ayirish",
+        "Удаление из организма ненужных продуктов обмена веществ|Moddalar almashinuvida hosil bo‘lgan keraksiz mahsulotlarni organizmdan chiqarish"
+      ],
+      "intro": "Ветка качается на ветру, а молодой побег изгибается к свету. Во втором случае растение реагирует на изменение среды за счёт роста. Одного движения мало, чтобы признать объект живым. Какие ещё признаки можно заметить у растения за год?|Shox shamolda tebranadi, yosh novda esa yorug‘likka tomon egiladi. Ikkinchi holatda o‘simlik muhit ta’siriga o‘sish orqali javob beradi. Jismni tirik deb hisoblash uchun birgina harakat yetarli emas. Bir yil davomida o‘simlikda yana qanday belgilarni kuzatish mumkin?",
+      "grade": 7,
+      "source": 26,
+      "pages": "11-13",
+      "section": "I/1.1",
+      "videos": {
+        "ru": {
+          "id": "yiYaxTcjf-o",
+          "title": "Признаки и свойства живого | Биология",
+          "channel": "Подготовка к ЕГЭ и ОГЭ | Think24",
+          "seconds": 275,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=yiYaxTcjf-o",
+          "checked": "2026-12-27"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Листья мимозы складываются при касании. Какое свойство проявилось?|Mimoza barglari tegilganda yig‘iladi. Qaysi xossa namoyon bo‘ldi?"
+        },
+        {
+          "correct": 3,
+          "text": "Как назвать необратимое удлинение корня за неделю?|Ildizning bir haftada qaytmas tarzda uzayishi qanday ataladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Гидра образовала почку, из которой развилась новая особь. Какой процесс произошёл?|Gidra kurtagidan yangi individ rivojlandi. Bu qanday jarayon?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называется удаление мочевины из организма?|Organizmdan mochevina chiqarilishi nima deyiladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Зрачок сужается при ярком свете. Какое свойство демонстрирует реакция?|Yorqin nurda ko‘z qorachig‘i torayadi. Bu reaksiya qaysi xossani ko‘rsatadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какое свойство обеспечивает смену поколений вида?|Tur avlodlari almashinuvini qaysi xossa ta’minlaydi?"
+        }
+      ],
+      "body": [
+        "Рост связан с увеличением числа клеток или их размеров. При развитии меняются и функции частей организма. У проростка появляется лист, способный к фотосинтезу. Увеличение площади листа показывает рост, а появление нового органа отражает развитие.|O‘sish hujayralar soni yoki o‘lchami ortishi bilan bog‘liq. Rivojlanishda organizm qismlarining vazifalari ham o‘zgaradi. Niholda fotosintezga qodir barg paydo bo‘ladi. Barg yuzasining kattalashishi o‘sishni, yangi organ paydo bo‘lishi rivojlanishni ko‘rsatadi.",
+        "Питание даёт организму вещества, а при клеточном дыхании высвобождается энергия для работы клеток. Ненужные продукты обмена выводятся. Отдельная особь может не оставить потомства, но для продолжения существования вида размножение необходимо.|Oziqlanish organizmni moddalar bilan ta’minlaydi, hujayraviy nafas olishda esa hujayra faoliyati uchun energiya ajraladi. Keraksiz almashinuv mahsulotlari chiqariladi. Ayrim individ nasl qoldirmasligi mumkin, lekin turning davom etishi uchun ko‘payish zarur."
+      ]
+    }
+  }
+}
