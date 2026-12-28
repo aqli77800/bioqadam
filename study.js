@@ -1623,6 +1623,52 @@ const catalog=[
    "uz"
   ],
   "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Углеводы, липиды и белки|Uglevodlar, lipidlar va oqsillar",
+  "chapter": "II",
+  "number": "2.1",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Строение ДНК|DNKning tuzilishi",
+  "chapter": "II",
+  "number": "2.2",
+  "source": 26,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Ферменты как биологические катализаторы|Fermentlar biologik katalizator sifatida",
+  "chapter": "III",
+  "number": "3.1",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "От чего зависит активность фермента|Ferment faolligiga ta’sir etuvchi omillar",
+  "chapter": "III",
+  "number": "3.2",
+  "source": 26,
+  "video": [],
+  "extra": 6
  }
 ]
 const data=catalog.map(item=>[item.title])
@@ -1723,6 +1769,8 @@ const books={
 }
 const botany=['Мир растений|O‘simliklar dunyosi','Клетка — основа жизни|Hujayra — hayotning asosi','Органы цветковых растений|Gulli o‘simliklarning organlari','Жизнедеятельность растений|O‘simliklarning hayotiy faoliyati','Систематика растений|O‘simliklar sistematikasi']
 const chapters={
+  '26/II':'Биомолекулы|Biomolekulalar',
+  '26/III':'Ферменты|Fermentlar',
   '7/II':'Одноклеточные|Bir hujayralilar',
   '7/III':'Кишечнополостные|Bo‘shliqichlilar',
   '7/V':'Кольчатые черви|Halqali chuvalchanglar',

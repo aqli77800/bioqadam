@@ -3862,6 +3862,236 @@
           "text": "Как называется совокупность наследственных сведений независимо от того, записаны они в ДНК или РНК?|DNK yoki RNKda yozilganidan qat’i nazar jami irsiy ma’lumot nima deyiladi?"
         }
       ]
+    },
+    "138": {
+      "grade": 7,
+      "source": 26,
+      "pages": "44-50",
+      "section": "II/2.1",
+      "intro": "Зерно пшеницы и семя подсолнечника запасают вещества для роста зародыша. Почему у пшеницы особенно много крахмала, а из подсолнечника получают масло? Сравним разные формы запаса.|Bug‘doy doni va kungaboqar urug‘i murtak o‘sishi uchun modda to‘playdi. Nega bug‘doyda kraxmal ko‘p, kungaboqardan esa moy olinadi? Zaxira shakllarini solishtiramiz.",
+      "row": [
+        "Углеводы, липиды и белки|Uglevodlar, lipidlar va oqsillar",
+        "Глюкоза|Glyukoza",
+        "Простой сахар, используемый клетками как источник энергии и звено сложных углеводов|Hujayralar energiya manbai va murakkab uglevodlar bo‘g‘ini sifatida ishlatadigan oddiy shakar",
+        "Крахмал|Kraxmal",
+        "Запасной углевод растений из множества соединённых остатков глюкозы|Glyukoza qoldiqlari birikishidan tuzilgan o‘simlik zaxira uglevodi",
+        "Жиры|Yog‘lar",
+        "Богатые энергией липиды, молекулы которых содержат остаток глицерина и три остатка жирных кислот|Molekulasida glitserin va uchta yog‘ kislotasi qoldig‘i bor energiyaga boy lipidlar",
+        "Белки|Oqsillar",
+        "Молекулы из цепей аминокислот, выполняющие строительные, транспортные и другие функции|Aminokislotalar zanjiridan tuzilib, qurilish, tashish va boshqa vazifalarni bajaradigan molekulalar"
+      ],
+      "body": [
+        "Клетки могут соединять остатки глюкозы разными способами. У растений из них образуются запасной крахмал и прочная целлюлоза клеточных стенок. У животных сходную с крахмалом запасную функцию выполняет гликоген. Свойства зависят и от состава, и от связей между звеньями.|Hujayralar glyukoza qoldiqlarini turlicha biriktiradi. O‘simliklarda ulardan zaxira kraxmal va hujayra devorining mustahkam sellyulozasi hosil bo‘ladi. Hayvonlarda kraxmalga o‘xshash zaxira vazifasini glikogen bajaradi. Xossalar tarkibga ham, bo‘g‘inlar orasidagi bog‘larga ham bog‘liq.",
+        "В равной массе жиров обычно запасено больше энергии, чем в углеводах. Жиры плохо смешиваются с водой. Белки отличаются последовательностью аминокислот. От неё зависит пространственная форма, а от формы — способность связывать определённые вещества или ускорять реакции.|Teng massadagi yog‘larda odatda uglevodlarga qaraganda ko‘proq energiya saqlanadi. Yog‘lar suv bilan yomon aralashadi. Oqsillar aminokislotalar ketma-ketligi bilan farqlanadi. Ketma-ketlik fazoviy shaklga, shakl esa muayyan moddalarni bog‘lash yoki reaksiyani tezlatish qobiliyatiga ta’sir qiladi.",
+        "Разбор данных по тетради, стр. 21–24. В готовой таблице йодная проба образца А стала сине-чёрной, а биуретовая проба Б — фиолетовой. В А обнаружен крахмал, в Б белок. Эти два наблюдения не исключают других компонентов и не показывают их точную массу.|Mashq kitobining 21–24-betlari bo‘yicha ma’lumot tahlili. Tayyor jadvalda A namunaning yod sinovi ko‘k-qora, B ning biuret sinovi binafsha bo‘lgan. A da kraxmal, B da oqsil aniqlangan. Ikki kuzatuv boshqa moddalar yo‘qligini isbotlamaydi va aniq massani ko‘rsatmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "VctZYprHbhE",
+          "title": "Биология  7кл №13 урок Органические вещества белки, жиры, углеводы в продуктах питания",
+          "channel": "Орал қаласы Әдістемелік кабинет",
+          "seconds": 612,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=VctZYprHbhE",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой простой сахар образуется при полном расщеплении крахмала?|Kraxmal to‘liq parchalanganda qaysi oddiy shakar hosil bo‘ladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой запас клубня картофеля даёт сине-чёрное окрашивание с йодом?|Kartoshka tugunagidagi qaysi zaxira modda yod bilan ko‘k-qora rang beradi?"
+        },
+        {
+          "correct": 5,
+          "text": "В какой форме семя подсолнечника запасает значительное количество энергии в масле?|Kungaboqar urug‘i moyida energiyaning katta qismini qaysi moddalar shaklida saqlaydi?"
+        },
+        {
+          "correct": 7,
+          "text": "К какой группе относится гемоглобин, состоящий из аминокислотных цепей с небелковыми компонентами?|Aminokislota zanjirlari va qo‘shimcha qismlardan tuzilgan gemoglobin qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какую группу веществ выявляет фиолетовая окраска биуретовой пробы?|Biuret sinovida binafsha rang qaysi moddalar guruhini ko‘rsatadi?"
+        },
+        {
+          "correct": 5,
+          "text": "При расщеплении какой группы веществ можно получить глицерин и жирные кислоты?|Qaysi moddalar parchalanganda glitserin va yog‘ kislotalari hosil bo‘lishi mumkin?"
+        }
+      ]
+    },
+    "139": {
+      "grade": 7,
+      "source": 26,
+      "pages": "51-56",
+      "section": "II/2.2",
+      "intro": "Четырёх типов оснований достаточно для записи огромного разнообразия наследственной информации. Представь алфавит из четырёх букв, у которого значение слова зависит от порядка букв.|Irsiy axborotning ulkan xilma-xilligini yozish uchun to‘rt xil asos yetadi. So‘z ma’nosi harflar tartibiga bog‘liq bo‘lgan to‘rt harfli alifboni tasavvur qil.",
+      "row": [
+        "Строение ДНК|DNKning tuzilishi",
+        "Нуклеотид|Nukleotid",
+        "Звено ДНК из сахара, фосфатной группы и азотистого основания|Shakar, fosfat guruhi va azotli asosdan iborat DNK bo‘g‘ini",
+        "Дезоксирибоза|Dezoksiriboza",
+        "Пятиуглеродный сахар в составе ДНК|DNK tarkibidagi besh uglerodli shakar",
+        "Комплементарность|Komplementarlik",
+        "Избирательное соответствие оснований двух цепей, при котором А образует пару с Т, а Г с Ц|Ikki zanjir asoslarining A bilan T, G bilan C juftlashadigan tanlab mos kelishi",
+        "Двойная спираль|Qo‘sh spiral",
+        "Пространственная форма двух цепей ДНК, закрученных вокруг общей оси|Umumiy o‘q atrofida buralgan ikki DNK zanjirining fazoviy shakli"
+      ],
+      "body": [
+        "Снаружи каждой цепи чередуются сахара и фосфатные группы. Внутрь обращены основания — аденин, тимин, гуанин и цитозин. Водородные связи между парными основаниями удерживают две противоположно направленные цепи вместе.|Har bir zanjirning tashqarisida shakar va fosfat guruhlari navbatlashadi. Ichkariga adenin, timin, guanin va sitozin qaragan. Juft asoslar orasidagi vodorod bog‘lari qarama-qarshi yo‘nalgan ikki zanjirni birga tutadi.",
+        "Порядок оснований несёт информацию. Два фрагмента могут содержать одинаковое число каждого основания и всё же различаться их порядком. РНК также состоит из нуклеотидов, но содержит рибозу и обычно урацил вместо тимина. Разные РНК участвуют в образовании белков.|Axborot asoslar tartibida saqlanadi. Ikki bo‘lakda har bir asos soni teng bo‘lsa ham tartibi farq qilishi mumkin. RNK ham nukleotidlardan tuzilgan, ammo riboza va odatda timin o‘rniga uratsil tutadi. Turli RNKlar oqsil hosil bo‘lishida qatnashadi.",
+        "Задание по тетради, стр. 25. У модели десять пар оснований, из них четыре пары А и Т. Остальные шесть пар состоят из Г и Ц. Всего двадцать нуклеотидов, по четыре с аденином и тимином, по шесть с гуанином и цитозином. Проверь сумму.|Mashq kitobi, 25-bet asosidagi topshiriq. Modelda o‘n juft asos bor, to‘rt jufti A va T. Qolgan olti juft G va C dan iborat. Jami yigirmata nukleotid, adenin va timin to‘rttadan, guanin va sitozin oltitadan. Yig‘indini tekshir."
+      ],
+      "videos": {
+        "uz": {
+          "id": "Zu2XYy0cz9E",
+          "title": "DNKning molekulyar tuzilishi | Uglerodning xususiyatlari | Biologiya | Khan Academy Oʻzbek",
+          "channel": "Khan Academy Uzbek",
+          "seconds": 802,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=Zu2XYy0cz9E",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Как называется целое звено, в состав которого входят дезоксирибоза, фосфат и аденин?|Dezoksiriboza, fosfat va adenindan iborat butun bo‘g‘in nima deyiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой сахар вместе с фосфатом образует основу цепи ДНК?|Fosfat bilan DNK zanjiri asosini qaysi shakar hosil qiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой принцип позволяет определить парное основание напротив цитозина?|Sitozin qarshisidagi asosni qaysi tamoyil bilan aniqlash mumkin?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют форму молекулы, которую сравнивают с винтовой лестницей?|Burama zinapoyaga qiyoslanadigan molekula shakli nima deyiladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какие единицы считают, получая двадцать для модели из десяти пар оснований?|O‘n juft asosli modelda qaysi birliklar sanalganda yigirmata chiqadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Почему в целой двухцепочечной молекуле число аденинов равно числу тиминов? Укажи принцип.|Nega butun ikki zanjirli molekulada adenin va timin soni teng? Tamoyilni tanla."
+        }
+      ]
+    },
+    "140": {
+      "grade": 7,
+      "source": 26,
+      "pages": "59-61",
+      "section": "III/3.1",
+      "intro": "В пищеварительной системе одновременно расщепляются разные вещества. Почему для переработки крахмала, белков и жиров нужны разные ферменты?|Hazm tizimida turli moddalar bir vaqtda parchalanadi. Nega kraxmal, oqsil va yog‘larni parchalashga turli fermentlar kerak?",
+      "row": [
+        "Ферменты как биологические катализаторы|Fermentlar biologik katalizator sifatida",
+        "Фермент|Ferment",
+        "Биологический катализатор, ускоряющий реакцию и восстанавливающийся в конце её цикла|Reaksiyani tezlashtirib, sikl oxirida dastlabki holatiga qaytadigan biologik katalizator",
+        "Субстрат|Substrat",
+        "Исходное вещество, на которое действует фермент|Ferment ta’sir qiladigan boshlang‘ich modda",
+        "Активный центр|Faol markaz",
+        "Участок фермента, где связывается и превращается исходное вещество|Fermentning boshlang‘ich modda birikib o‘zgaradigan qismi",
+        "Продукт реакции|Reaksiya mahsuloti",
+        "Вещество, образовавшееся в результате химического превращения|Kimyoviy o‘zgarish natijasida hosil bo‘lgan modda"
+      ],
+      "body": [
+        "Для начала химического превращения требуется преодолеть энергетический барьер. Фермент снижает этот барьер. При одной и той же температуре больше молекул успевает вступить в реакцию за единицу времени.|Kimyoviy o‘zgarish boshlanishi uchun energiya to‘sig‘ini yengish kerak. Ferment bu to‘siqni pasaytiradi. Bir xil haroratda vaqt birligi ichida ko‘proq molekula reaksiyaga kirishadi.",
+        "Субстрат связывается с активным центром. Образуется временный комплекс, затем продукты отделяются. Освободившийся фермент может участвовать в следующем цикле. У амилазы и протеазы активные центры различаются, поэтому первая действует на крахмал, а вторая на белки.|Substrat faol markazga birikadi. Vaqtinchalik majmua hosil bo‘lib, keyin mahsulotlar ajraladi. Bo‘shagan ferment navbatdagi siklda qatnashadi. Amilaza va proteazaning faol markazlari farqli, shu sababli birinchisi kraxmalga, ikkinchisi oqsilga ta’sir qiladi.",
+        "Модель по тетради, стр. 26–28. Нарисуй три состояния — свободный фермент, комплекс, свободный фермент рядом с двумя продуктами расщепления. Обведи часть, повторившуюся без изменения в начале и конце. Так можно отличить катализатор от расходуемого вещества.|Mashq kitobining 26–28-betlari bo‘yicha model. Uch holatni chiz — erkin ferment, majmua, ikkita parchalanish mahsuloti yonidagi erkin ferment. Boshida va oxirida o‘zgarmagan qismni aylana bilan belgila. Katalizatorni sarflanadigan moddadan shunday ajratish mumkin."
+      ],
+      "videos": {
+        "ru": {
+          "id": "MPDWTebSEgQ",
+          "title": "Биохимия. Основные свойства ферментов как биологических катализаторов.",
+          "channel": "Я ЖЕ БИОХИМИК",
+          "seconds": 832,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=MPDWTebSEgQ",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Чем является амилаза по роли в реакции расщепления крахмала?|Kraxmal parchalanishidagi vazifasiga ko‘ra amilaza nima?"
+        },
+        {
+          "correct": 3,
+          "text": "Какую роль играет жир в реакции с липазой?|Lipaza qatnashadigan reaksiyada yog‘ qanday vazifa bajaradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Где временно удерживается молекула, подходящая ферменту по форме и свойствам?|Shakli va xossalari mos molekula fermentning qayerida vaqtincha tutiladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют образовавшийся при расщеплении жира глицерин по отношению к реакции?|Yog‘ parchalanganda hosil bo‘lgan glitserin reaksiyaga nisbatan nima deyiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какова роль белка, который расщепляется протеазой?|Proteaza parchalayotgan oqsilning vazifasi qanday?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая часть фермента определяет избирательность связывания молекул?|Fermentning qaysi qismi molekulalarning tanlab birikishini belgilaydi?"
+        }
+      ]
+    },
+    "141": {
+      "grade": 7,
+      "source": 26,
+      "pages": "61-72",
+      "section": "III/3.2",
+      "intro": "Два образца могут дать одно и то же количество продукта за разное время. Как сравнить скорость реакций и не спутать её с конечным результатом?|Ikki namuna bir xil miqdordagi mahsulotni turli vaqtda berishi mumkin. Reaksiya tezligini oxirgi natija bilan adashtirmay qanday solishtiramiz?",
+      "row": [
+        "От чего зависит активность фермента|Ferment faolligiga ta’sir etuvchi omillar",
+        "Скорость реакции|Reaksiya tezligi",
+        "Изменение количества вещества за единицу времени при заданных условиях|Berilgan sharoitda vaqt birligidagi modda miqdori o‘zgarishi",
+        "Оптимум|Optimum",
+        "Значение фактора, при котором активность в сравниваемых условиях наибольшая|Solishtirilayotgan sharoitda faollik eng yuqori bo‘lgan omil qiymati",
+        "Денатурация|Denaturatsiya",
+        "Нарушение пространственной структуры белка, способное изменить его активный центр|Oqsil fazoviy tuzilishining faol markazni o‘zgartirishi mumkin bo‘lgan buzilishi",
+        "Водородный показатель pH|Vodorod ko‘rsatkichi pH",
+        "Числовая характеристика кислотности среды|Muhit kislotaligining sonli ko‘rsatkichi"
+      ],
+      "body": [
+        "При низкой температуре молекулы движутся медленнее. По мере нагревания чаще происходят результативные столкновения. При чрезмерном нагреве структура белкового фермента может нарушиться. Охлаждение замедляет работу по другой причине и обычно не разрушает структуру.|Past haroratda molekulalar sekinroq harakatlanadi. Harorat oshganda natijali to‘qnashuvlar ko‘payadi. Haddan tashqari issiqda oqsil ferment tuzilishi buzilishi mumkin. Sovish boshqa sababga ko‘ra ishni sekinlashtiradi va odatda tuzilishni buzmaydi.",
+        "Кислотность влияет на заряд групп активного центра. Одни пищеварительные ферменты работают лучше в кислой среде желудка, другие в слабощелочной среде кишечника. Для сравнения влияния одного фактора нужно учитывать, одинаковы ли остальные условия.|Kislotalik faol markaz guruhlari zaryadiga ta’sir qiladi. Ayrim hazm fermentlari oshqozonning kislotali muhitida, boshqalari ichakning kuchsiz ishqoriy muhitida yaxshiroq ishlaydi. Bitta omil ta’sirini solishtirganda boshqa sharoitlar tengligini tekshirish kerak.",
+        "Разбери условные данные. В первом случае 12 единиц продукта образовались за 3 минуты, во втором — за 6. Средние скорости равны 4 и 2 единицам в минуту. Первая реакция вдвое быстрее. Двух точек недостаточно, чтобы установить положение максимума на всей кривой.|Shartli ma’lumotlarni tahlil qil. Birinchi holda 12 birlik mahsulot 3 daqiqada, ikkinchisida 6 daqiqada hosil bo‘ldi. O‘rtacha tezliklar daqiqasiga 4 va 2 birlik. Birinchi reaksiya ikki baravar tez. Butun egri chiziqning eng yuqori nuqtasini aniqlashga ikkita nuqta yetmaydi."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что характеризует число условных единиц продукта за минуту?|Bir daqiqadagi shartli mahsulot birliklari soni nimani ifodalaydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Как называют значение температуры у вершины кривой активности?|Faollik egri chizig‘i cho‘qqisiga mos harorat qiymati nima deyiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называется потеря исходной объёмной формы белка при сильном нагревании?|Kuchli qizish ta’sirida oqsilning dastlabki fazoviy shaklini yo‘qotishi nima deyiladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какую величину откладывают по горизонтали при сравнении активности в кислой, нейтральной и щелочной средах?|Kislotali, neytral va ishqoriy muhitdagi faollik solishtirilganda gorizontal o‘qqa qaysi kattalik qo‘yiladi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой показатель в примере равен четырём единицам в минуту?|Misolda qaysi ko‘rsatkich daqiqasiga to‘rt birlikka teng?"
+        },
+        {
+          "correct": 3,
+          "text": "Как называется значение кислотности, при котором данный фермент работает быстрее всего?|Muayyan ferment eng tez ishlaydigan kislotalik qiymati nima deyiladi?"
+        }
+      ]
     }
   }
 }
