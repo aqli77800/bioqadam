@@ -174,7 +174,8 @@
       ],
       "body": [
         "Рост связан с увеличением числа клеток или их размеров. При развитии меняются и функции частей организма. У проростка появляется лист, способный к фотосинтезу. Увеличение площади листа показывает рост, а появление нового органа отражает развитие.|O‘sish hujayralar soni yoki o‘lchami ortishi bilan bog‘liq. Rivojlanishda organizm qismlarining vazifalari ham o‘zgaradi. Niholda fotosintezga qodir barg paydo bo‘ladi. Barg yuzasining kattalashishi o‘sishni, yangi organ paydo bo‘lishi rivojlanishni ko‘rsatadi.",
-        "Питание даёт организму вещества, а при клеточном дыхании высвобождается энергия для работы клеток. Ненужные продукты обмена выводятся. Отдельная особь может не оставить потомства, но для продолжения существования вида размножение необходимо.|Oziqlanish organizmni moddalar bilan ta’minlaydi, hujayraviy nafas olishda esa hujayra faoliyati uchun energiya ajraladi. Keraksiz almashinuv mahsulotlari chiqariladi. Ayrim individ nasl qoldirmasligi mumkin, lekin turning davom etishi uchun ko‘payish zarur."
+        "Питание даёт организму вещества, а при клеточном дыхании высвобождается энергия для работы клеток. Ненужные продукты обмена выводятся. Отдельная особь может не оставить потомства, но для продолжения существования вида размножение необходимо.|Oziqlanish organizmni moddalar bilan ta’minlaydi, hujayraviy nafas olishda esa hujayra faoliyati uchun energiya ajraladi. Keraksiz almashinuv mahsulotlari chiqariladi. Ayrim individ nasl qoldirmasligi mumkin, lekin turning davom etishi uchun ko‘payish zarur.",
+        "Практикум со стр. 13. Напиши семь карточек с названиями процессов и семь с примерами. Соедини движение с изгибом побега, чувствительность с реакцией на свет, рост с увеличением массы, питание с получением веществ, дыхание с высвобождением энергии, выделение с удалением продуктов обмена, размножение с появлением потомства. Одно наблюдение может иллюстрировать сразу два признака.|13-betdagi amaliy ish. Yetti kartochkaga jarayonlar, yana yettitasiga misollar yoz. Harakatni novdaning egilishi, ta’sirlanishni yorug‘likka javob, o‘sishni massa ortishi, oziqlanishni moddalar olish, nafas olishni energiya ajralishi, ayirishni almashinuv mahsulotlari chiqarilishi, ko‘payishni nasl paydo bo‘lishi bilan bog‘la. Bir kuzatuv ikki belgini ko‘rsatishi mumkin."
       ]
     },
     "74": {
@@ -3490,6 +3491,375 @@
         {
           "correct": 5,
           "text": "Какой представитель мелкого рогатого скота из урока приспособлен к пастбищам засушливых районов Узбекистана?|Darsdagi qaysi mayda shoxli chorva vakili O‘zbekistonning qurg‘oqchil yaylovlariga moslashgan?"
+        }
+      ]
+    },
+    "132": {
+      "grade": 7,
+      "source": 26,
+      "pages": "13-15",
+      "section": "I/1.2",
+      "intro": "Лошадь и осёл внешне сходны, а две породы собак могут сильно различаться. Почему внешний облик сам по себе не определяет вид?|Ot va eshak o‘xshash, ikki it zoti esa juda farqli bo‘lishi mumkin. Nega faqat tashqi ko‘rinish turni belgilamaydi?",
+      "row": [
+        "Биологическая классификация|Biologik klassifikatsiya",
+        "Вид|Tur",
+        "Основная единица классификации, для многих животных объединяющая способных давать плодовитое потомство особей общего происхождения|Ko‘p hayvonlarda kelib chiqishi umumiy va serpusht avlod bera oladigan individlarni birlashtiruvchi asosiy tasnif birligi",
+        "Род|Urug‘",
+        "Группа близких видов, обозначаемая первым словом научного названия|Ilmiy nomning birinchi so‘zi bildiradigan yaqin turlar guruhi",
+        "Класс|Sinf",
+        "Ранг животных, объединяющий родственные отряды внутри типа|Tip ichidagi qarindosh turkumlarni birlashtiradigan daraja",
+        "Тип|Tip",
+        "Крупная группа животных, объединяющая классы с общими чертами плана строения|Tuzilish rejasi umumiy sinflarni birlashtiradigan yirik hayvonlar guruhi"
+      ],
+      "body": [
+        "Классификация помогает показать родство. От более узкой группы к широкой у животных идут вид, род, семейство, отряд, класс и тип. Два вида одного рода обязательно относятся к одному семейству. Обратное заключение неверно, ведь в семействе может быть несколько родов.|Tasnif qarindoshlikni ko‘rsatadi. Hayvonlarda tor guruhdan kengiga tur, urug‘, oila, turkum, sinf va tip ketadi. Bir urug‘ning ikki turi albatta bitta oilaga kiradi. Aksincha xulosa to‘g‘ri emas, chunki oilada bir nechta urug‘ bo‘lishi mumkin.",
+        "В названиях Equus caballus и Equus asinus первое слово пишется с прописной буквы, второе со строчной. Только сочетание обоих называет вид. Мул, потомок осла и лошади, обычно бесплоден. Поэтому самого факта появления гибрида недостаточно для объединения родителей в один вид.|Equus caballus va Equus asinus nomlarida birinchi so‘z bosh harf, ikkinchisi kichik harf bilan boshlanadi. Ikkala so‘z birgalikda turni bildiradi. Ot va eshakdan tug‘ilgan xachir odatda bepusht. Shuning uchun duragay tug‘ilishining o‘zi ota-onani bir turga kiritishga yetmaydi.",
+        "Сравни медведку и махаона. Медведка относится к прямокрылым, махаон к чешуекрылым. Их объединяют и тип Членистоногие, и класс Насекомые. Если требуется самая узкая общая группа из этих двух, выбирай класс. Всегда проверяй, о каком уровне спрашивают.|Buzoqbosh va maxaonni solishtir. Buzoqbosh to‘g‘riqanotlilar, maxaon tangachaqanotlilar turkumiga kiradi. Ikkalasi ham bo‘g‘imoyoqlilar tipi va hasharotlar sinfiga mansub. Eng tor umumiy guruh so‘ralsa, sinfni tanla. Qaysi daraja so‘ralganini doim tekshir."
+      ],
+      "videos": {
+        "ru": {
+          "id": "hvBkSn29i5M",
+          "title": "Биология. Урок №2  Использование бинарной номенклатуры для описания различных видов",
+          "channel": "Орал қаласы Әдістемелік кабинет",
+          "seconds": 649,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=hvBkSn29i5M",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой единице соответствует полное научное название Equus caballus?|Equus caballus to‘liq ilmiy nomi qaysi birlikka mos?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой ранг обозначает общее слово Equus у лошади и осла?|Ot va eshakdagi umumiy Equus so‘zi qaysi darajani bildiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Каков самый узкий из предложенных общих рангов медведки и бабочки махаона, относящихся к разным отрядам насекомых?|Hasharotlarning turli turkumlariga mansub buzoqbosh va maxaon uchun taklif etilgan eng tor umumiy daraja qaysi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой ранг имеют членистоногие, включающие паукообразных и насекомых?|O‘rgimchaksimonlar va hasharotlarni birlashtiruvchi bo‘g‘imoyoqlilar qanday darajaga ega?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой ранг общий для двух видов, если у них совпадает первое слово двойного названия?|Qo‘sh nomning birinchi so‘zi bir xil bo‘lgan ikki tur uchun qaysi daraja umumiy?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая из предложенных единиц самая широкая и включает разные классы животных?|Taklif qilingan birliklardan qaysi biri eng keng bo‘lib, hayvonlarning turli sinflarini qamrab oladi?"
+        }
+      ]
+    },
+    "133": {
+      "grade": 7,
+      "source": 26,
+      "pages": "15-18",
+      "section": "I/1.3",
+      "intro": "Для распознавания животного не обязательно знать все его признаки. Достаточно выбрать несколько наблюдаемых различий, которые шаг за шагом исключают лишние варианты.|Hayvonni aniqlash uchun barcha belgilarini bilish shart emas. Ortiqcha variantlarni bosqichma-bosqich chiqaradigan bir nechta kuzatiladigan farq yetarli.",
+      "row": [
+        "Определитель организмов|Organizmlar aniqlagichi",
+        "Дихотомический ключ|Dixotomik kalit",
+        "Определитель, в котором на каждом шаге выбирают одно из двух противоположных описаний|Har bosqichda ikki qarama-qarshi tavsifdan biri tanlanadigan aniqlagich",
+        "Признак|Belgi",
+        "Наблюдаемое свойство организма, по которому его сравнивают с другими|Organizmni boshqalarga solishtirishga xizmat qiladigan kuzatiluvchi xususiyat",
+        "Развилка|Tanlov bosqichi",
+        "Один шаг ключа с двумя взаимоисключающими вариантами|Kalitning bir-birini istisno etuvchi ikki variantli bitta qadami",
+        "Конечный ответ|Yakuniy javob",
+        "Название объекта, полученное в конце пути по ключу|Kalit yo‘li oxirida olingan obyekt nomi"
+      ],
+      "body": [
+        "Рассмотрим только дождевого червя, взрослого жука и паука. На первом шаге проверь наличие членистых ног. Если их нет, это червь. Если они есть, переходи к подсчёту пар. Три пары у жука, четыре у паука.|Faqat yomg‘ir chuvalchangi, voyaga yetgan qo‘ng‘iz va o‘rgimchakni ko‘ramiz. Avval bo‘g‘imli oyoqlar borligini tekshir. Yo‘q bo‘lsa, bu chuvalchang. Bor bo‘lsa, juftlarni sana. Qo‘ng‘izda uch, o‘rgimchakda to‘rt juft.",
+        "Фразы «крупный» и «тёмный» не образуют надёжную пару. Одно животное может быть и крупным, и тёмным. Лучше сравнивать один признак в двух состояниях. Слова «больше пяти пар» и «не больше пяти пар» включают случай ровно пяти пар во второй вариант.|«Yirik» va «to‘q rangli» ishonchli juft emas. Bitta hayvon ham yirik, ham to‘q rangli bo‘lishi mumkin. Bitta belgining ikki holatini taqqoslash yaxshiroq. «Besh juftdan ortiq» va «besh juftdan ortiq emas» juftligida aynan besh ikkinchi variantga kiradi.",
+        "Добавь в пример речного рака. После проверки наличия ног выдели пять пар ходильных ног, включая клешни. Для оставшихся оставь выбор между тремя и четырьмя парами. Проведи все четыре объекта по ключу. У каждого должен быть ровно один результат.|Misolga daryo qisqichbaqasini qo‘sh. Oyoqlar borligini tekshirgach, qisqichlar bilan birga besh juft yurish oyog‘i borini ajrat. Qolganlarga uch va to‘rt juft orasida tanlov qoldir. To‘rtta obyektni kalitdan o‘tkaz. Har biri bittagina natija berishi kerak."
+      ],
+      "videos": {
+        "ru": {
+          "id": "jZ9biXohUoA",
+          "title": "КГУ \"Средняя школа №21\"  Урок биологии 7 класс Дихотомический ключ. Малютина Н.В",
+          "channel": "Средняя школа 21",
+          "seconds": 403,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=jZ9biXohUoA",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Как называется весь инструмент, ведущий от пар признаков к названию организма?|Belgilar juftligidan organizm nomigacha olib boradigan vosita nima deyiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Чем в ключе является число пар ходильных ног?|Kalitda yurish oyoqlari juftlari soni nima hisoblanadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как назвать отдельную пару «членистые ноги есть» и «членистых ног нет»?|«Bo‘g‘imli oyoqlar bor» va «bo‘g‘imli oyoqlar yo‘q» juftligi kalitning qanday qismi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что получено, если вместо номера следующего шага указано «паук»?|Keyingi qadam raqami o‘rniga «o‘rgimchak» yozilgan bo‘lsa, nima olingan?"
+        },
+        {
+          "correct": 5,
+          "text": "Что нужно исправить в ключе в том месте, где сразу оба варианта подходят одному животному?|Kalitning ikkala varianti ham bitta hayvonga mos kelgan joyida qaysi qismni tuzatish kerak?"
+        },
+        {
+          "correct": 3,
+          "text": "Чем является наличие или отсутствие крыльев при сравнении двух взрослых насекомых?|Ikki voyaga yetgan hasharotni solishtirishda qanotning bor yoki yo‘qligi nima hisoblanadi?"
+        }
+      ]
+    },
+    "134": {
+      "grade": 7,
+      "source": 26,
+      "pages": "18-25",
+      "section": "I/1.4",
+      "intro": "Почему неподвижный гриб не относят к растениям, а прикреплённую к камню актинию считают животным? Сравним клетки и способы получения пищи.|Nega harakatsiz zamburug‘ o‘simliklarga kiritilmaydi, toshga yopishgan aktiniya esa hayvon sanaladi? Hujayralar va oziqlanishni solishtiramiz.",
+      "row": [
+        "Разнообразие клеточных организмов|Hujayraviy organizmlar xilma-xilligi",
+        "Прокариот|Prokariot",
+        "Организм, клетки которого не имеют окружённого мембраной ядра|Hujayralarida membrana bilan o‘ralgan yadro bo‘lmagan organizm",
+        "Эукариот|Eukariot",
+        "Организм, основной план строения клеток которого включает оформленное ядро|Hujayralarining asosiy tuzilishida shakllangan yadro mavjud organizm",
+        "Гифа|Gifa",
+        "Тонкая растущая нить тела многоклеточного гриба|Ko‘p hujayrali zamburug‘ tanasining o‘suvchi ingichka ipi",
+        "Грибница|Mitseliy",
+        "Разветвлённая сеть нитей, составляющая основную часть тела многих грибов|Ko‘p zamburug‘lar tanasining asosiy qismini tashkil etuvchi tarmoqlangan iplar to‘ri"
+      ],
+      "body": [
+        "Наличие ядра и число клеток — разные признаки. Амёба и бактерия состоят из одной клетки, но у амёбы есть оформленное ядро. Животные, растения, грибы и разнообразные протисты относятся к эукариотам. В учебной классификации эти группы рассматривают отдельно.|Yadroning mavjudligi va hujayralar soni turli belgilardir. Amyoba va bakteriya bittadan hujayrali, ammo amyobada shakllangan yadro bor. Hayvonlar, o‘simliklar, zamburug‘lar va xilma-xil protistlar eukariotlardir. Darslik tasnifida bu guruhlar alohida o‘rganiladi.",
+        "Зелёные растения образуют органические вещества на свету. У грибов нет хлоропластов. Они выделяют ферменты и всасывают растворённые продукты расщепления. Актиния захватывает готовую пищу щупальцами, хотя редко меняет место.|Yashil o‘simliklar yorug‘likda organik moddalar hosil qiladi. Zamburug‘larda xloroplast yo‘q. Ular ferment ajratib, erigan parchalanish mahsulotlarini so‘radi. Aktiniya joyini kam o‘zgartirsa ham tayyor oziqni paypaslagichlari bilan tutadi.",
+        "Начерти таблицу с графами «ядро», «фотосинтез», «получение готовой пищи». Для берёзы, шампиньона и актинии первая графа совпадёт. Две другие помогут различить организмы без опоры на их подвижность.|«Yadro», «fotosintez», «tayyor oziq olish» ustunlari bilan jadval chiz. Qayin, shampinyon va aktiniya uchun birinchi ustun mos keladi. Qolgan ikkitasi harakatchanlikka tayanmasdan organizmlarni ajratishga yordam beradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "XoidKO0K0eg",
+          "title": "Биология. № 7 урок Общая характеристика пяти царств живых организмов",
+          "channel": "Орал қаласы Әдістемелік кабинет",
+          "seconds": 926,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=XoidKO0K0eg",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какой группе по строению клетки относится бактерия с ДНК в цитоплазме без ядра?|DNKsi sitoplazmada joylashgan, yadrosi yo‘q bakteriya hujayra tuzilishiga ko‘ra qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой термин объединяет по строению клеток амёбу, гриб, яблоню и человека?|Amyoba, zamburug‘, olma va odamni hujayra tuzilishi bo‘yicha qaysi atama birlashtiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называют одну нить гриба, проникающую между волокнами древесины?|Yog‘och tolalari orasiga kiradigan bitta zamburug‘ ipi nima deyiladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что остаётся в почве после исчезновения шляпки и ножки гриба?|Zamburug‘ qalpoqchasi va oyoqchasi yo‘qolgach tuproqda nima qoladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что образуют многочисленные переплетённые гифы вместе?|Ko‘plab chalkashgan gifalar birgalikda nimani hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Как назвать одноклеточный организм с настоящим ядром независимо от способа питания?|Haqiqiy yadroli bir hujayrali organizm oziqlanishidan qat’i nazar nima deyiladi?"
+        }
+      ]
+    },
+    "135": {
+      "grade": 7,
+      "source": 26,
+      "pages": "25-32",
+      "section": "I/1.5",
+      "intro": "Если использовать только среду обитания, кит и акула попадут в одну группу. Построим определитель по признакам строения и развития.|Faqat yashash muhitiga qaralsa, kit va akula bir guruhga tushadi. Tuzilish va rivojlanish belgilaridan aniqlagich tuzamiz.",
+      "row": [
+        "Как различать группы животных|Hayvonot dunyosi guruhlarini ajratish",
+        "Членистоногие|Bo‘g‘imoyoqlilar",
+        "Животные с парными членистыми конечностями и наружным скелетом|Juft bo‘g‘imli oyoqlar va tashqi skeletli hayvonlar",
+        "Земноводные|Amfibiyalar",
+        "Позвоночные с обычно влажной проницаемой кожей и у многих видов водной личинкой|Terisi odatda nam va o‘tkazuvchan, ko‘p turlarida suv lichinkasi bor umurtqalilar",
+        "Птицы|Qushlar",
+        "Позвоночные, для которых характерен перьевой покров|Pat qoplami xos bo‘lgan umurtqalilar",
+        "Млекопитающие|Sutemizuvchilar",
+        "Позвоночные, самки которых выкармливают детёнышей молоком|Urg‘ochilari bolalarini sut bilan boqadigan umurtqalilar"
+      ],
+      "body": [
+        "Сначала отдели позвоночных от животных без позвоночника. У взрослых насекомых три пары ног и одна пара усиков. У паукообразных обычно четыре пары ходильных ног и нет усиков. У ракообразных две пары усиков. У многоножек заметно много повторяющихся отделов с ногами.|Avval umurtqalilarni umurtqasizlardan ajrat. Voyaga yetgan hasharotlarda uch juft oyoq va bir juft mo‘ylov bor. O‘rgimchaksimonlarda odatda to‘rt juft yurish oyog‘i bor, mo‘ylov yo‘q. Qisqichbaqasimonlarda ikki juft mo‘ylov bor. Ko‘poyoqlilarda oyoqli bo‘g‘imlar ko‘p marta takrorlanadi.",
+        "У позвоночных сравни покров и дыхание. Рыбы обычно имеют плавники и дышат жабрами. Пресмыкающиеся дышат лёгкими и имеют сухой роговой покров. Птиц отличают перья, а млекопитающих — молочные железы. Наличие крыльев само по себе не доказывает принадлежность к птицам.|Umurtqalilarning qoplami va nafas olishini solishtir. Baliqlarda odatda suzgichlar bor va ular jabralar bilan nafas oladi. Sudralib yuruvchilar o‘pkadan nafas oladi, qoplami quruq va muguzli. Qushlarni patlar, sutemizuvchilarni sut bezlari ajratadi. Qanotning o‘zi qushlik dalili emas.",
+        "Сравни две карточки «летает, есть шерсть, кормит молоком» и «плавает, есть перья, откладывает яйца». Это признаки летучей мыши и пингвина. Если заменить первую графу в каждой карточке, название класса останется прежним.|«Uchadi, juni bor, sut bilan boqadi» va «suzadi, pati bor, tuxum qo‘yadi» kartochkalarini solishtir. Bu ko‘rshapalak va pingvin belgilari. Har kartochkadagi birinchi belgini almashtirsang ham sinf o‘zgarmaydi."
+      ],
+      "videos": {
+        "uz": {
+          "id": "Q4SxXfGK0_4",
+          "title": "9-sinf Biologiya 7-mavzu Hayvonot dunyosi",
+          "channel": "𝓑𝓲𝓸 𝘼𝘽",
+          "seconds": 714,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=Q4SxXfGK0_4",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "В какой тип входят рак, паук и жук при различном числе ног?|Oyoqlari soni har xil bo‘lgan qisqichbaqa, o‘rgimchak va qo‘ng‘iz qaysi tipga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "К какой группе отнести животное с голой кожей, у которого головастик превращается во взрослую форму?|Yalang‘och terili, itbaliqdan voyaga yetadigan hayvon qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "К какой группе относится нелетающий пингвин, если его тело покрыто перьями?|Tanasi patli, uchmaydigan pingvin qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "В какой класс попадут кит и летучая мышь по признаку вскармливания потомства?|Naslni boqish belgisiga ko‘ra kit va ko‘rshapalak qaysi sinfga kiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "К какой группе относится животное с наружным скелетом, тремя парами ног и усиками?|Tashqi skeletli, uch juft oyoqli va mo‘ylovli hayvon qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой класс узнают по сочетанию шерсти и молочных желёз, даже если передние конечности стали крыльями?|Oldingi oyoqlar qanotga aylansa ham jun va sut bezlari qaysi sinfni ko‘rsatadi?"
+        }
+      ]
+    },
+    "136": {
+      "grade": 7,
+      "source": 26,
+      "pages": "32-35",
+      "section": "I/1.6",
+      "intro": "У папоротника и фасоли есть корни, стебли и листья. Какие признаки показывают, что размножаются они по-разному?|Qirqquloq va loviyada ildiz, poya va barg bor. Qaysi belgilar ularning turlicha ko‘payishini ko‘rsatadi?",
+      "row": [
+        "Группы растений|O‘simliklar dunyosi guruhlari",
+        "Папоротники|Qirqquloqlar",
+        "Сосудистые споровые растения, у многих видов которых спорангии собраны снизу листа|Ko‘p turlarida sporangiylar barg ostida to‘plangan o‘tkazuvchi to‘qimali sporali o‘simliklar",
+        "Цветковые|Gulli o‘simliklar",
+        "Семенные растения, у которых семязачатки заключены в завязи, а семена созревают в плодах|Urug‘kurtaklari tugunchada joylashib, urug‘lari mevada yetiladigan o‘simliklar",
+        "Однодольные|Bir urug‘pallalilar",
+        "Группа цветковых с одной семядолей в зародыше|Murtagida bitta urug‘palla bo‘lgan gulli o‘simliklar guruhi",
+        "Двудольные|Ikki urug‘pallalilar",
+        "Учебная группа цветковых с двумя семядолями в зародыше|Murtagida ikkita urug‘palla bo‘lgan gulli o‘simliklarning darslikdagi guruhi"
+      ],
+      "body": [
+        "С нижней стороны листа многих папоротников видны группы спорангиев. В них созревают споры. Из споры развивается маленький заросток. У цветковых после оплодотворения из семязачатка образуется семя с зародышем. Спора и семя различаются строением.|Ko‘p qirqquloqlar bargi ostida sporangiylar guruhlari bor. Ularda sporalar yetiladi. Sporadan kichik o‘simta rivojlanadi. Gulli o‘simliklarda urug‘lanishdan keyin urug‘kurtakdan murtakli urug‘ hosil bo‘ladi. Spora va urug‘ tuzilishi bilan farqlanadi.",
+        "У однодольных часто встречаются параллельные жилки, мочковатые корни и части цветка, кратные трём. Для многих двудольных характерны сетчатые жилки, стержневой корень и части цветка по четыре или пять. У признаков листа и корня бывают исключения.|Bir urug‘pallalilarda ko‘pincha parallel tomirlar, popuk ildiz va uchtadan joylashgan gul qismlari uchraydi. Ko‘p ikki urug‘pallalilarga to‘rsimon tomirlar, o‘q ildiz va to‘rt yoki beshtadan gul qismlari xos. Barg va ildiz belgilarida istisnolar bor.",
+        "Раздели на пары пшеницу, кукурузу, горох и фасоль. Сначала используй рисунок жилок, затем проверь вывод по числу семядолей. Пшеница и кукуруза образуют первую пару, горох и фасоль — вторую.|Bug‘doy, makkajo‘xori, no‘xat va loviyani juftlarga ajrat. Avval tomirlar joylashuviga qarab, keyin urug‘palla soni bilan xulosani tekshir. Bug‘doy va makkajo‘xori birinchi, no‘xat va loviya ikkinchi juft."
+      ],
+      "videos": {
+        "ru": {
+          "id": "q8ppMaap8uc",
+          "title": "БИОЛОГИЯ 6 класс: Ботаника. Классификация растений",
+          "channel": "OnliSkill - видеоуроки с 5 по 11 класс",
+          "seconds": 829,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=q8ppMaap8uc",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какой группе относят растение с корневищем, рассечёнными листьями и сорусами вместо семян?|Ildizpoyali, qirqilgan bargli, urug‘ o‘rniga soruslari bo‘lgan o‘simlik qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая общая группа объединяет пшеницу и фасоль по образованию цветков и плодов?|Gul va meva hosil qilishiga ko‘ra bug‘doy va loviyani qaysi guruh birlashtiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "К какой группе относится кукуруза с одной семядолей и параллельными жилками?|Bir urug‘pallali, parallel tomirli makkajo‘xori qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "В какую группу помещают фасоль с двумя семядолями и сетчатым жилкованием?|Ikki urug‘pallali va to‘rsimon tomirli loviya qaysi guruhga kiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую из двух групп цветковых предполагают по мочковатым корням и трём частям в каждом круге околоцветника?|Popuk ildiz va gulqo‘rg‘onning har doirasidagi uchta qism gulli o‘simliklarning qaysi guruhiga xos?"
+        },
+        {
+          "correct": 1,
+          "text": "У какой группы из списка споры дают начало заростку без образования семени?|Ro‘yxatdagi qaysi guruhda sporadan urug‘siz o‘simta rivojlanadi?"
+        }
+      ]
+    },
+    "137": {
+      "grade": 7,
+      "source": 26,
+      "pages": "35-36",
+      "section": "I/1.7",
+      "intro": "Вирус и бактериальная клетка могут быть невидимы без увеличения. Почему малый размер не делает их одной группой?|Virus ham, bakteriya hujayrasi ham kattalashtirmasdan ko‘rinmasligi mumkin. Nega kichik o‘lcham ularni bir guruhga kiritmaydi?",
+      "row": [
+        "Вирусы и клеточное строение|Viruslar va hujayraviy tuzilish",
+        "Вирус|Virus",
+        "Неклеточная биологическая форма, образование новых частиц которой зависит от живой клетки|Yangi zarrachalari hosil bo‘lishi tirik hujayraga bog‘liq hujayrasiz biologik shakl",
+        "Капсид|Kapsid",
+        "Белковая оболочка вирусной частицы вокруг её генетического материала|Virus zarrachasining irsiy materialini o‘ragan oqsil qobiq",
+        "Геном|Genom",
+        "Совокупность наследственной информации, записанная у вируса в ДНК или РНК|Virusda DNK yoki RNKda yozilgan irsiy axborot majmui",
+        "Клетка-хозяин|Xo‘jayin hujayra",
+        "Живая клетка, структуры которой необходимы для образования новых вирусных частиц|Yangi virus zarrachalari hosil bo‘lishiga tuzilmalari zarur bo‘lgan tirik hujayra"
+      ],
+      "body": [
+        "У бактерии нет оформленного ядра, но есть мембрана, цитоплазма и рибосомы. Вирусная частица не имеет такого клеточного устройства. В простейшем случае она состоит из нуклеиновой кислоты и белкового покрытия. У некоторых вирусов есть дополнительная наружная оболочка.|Bakteriyada shakllangan yadro yo‘q, lekin membrana, sitoplazma va ribosomalar mavjud. Virus zarrachasida bunday hujayraviy tuzilish yo‘q. Eng sodda holda u nuklein kislota va oqsil qoplamdan iborat. Ayrim viruslarda qo‘shimcha tashqi qobiq bor.",
+        "У клетки обмен веществ обеспечивает получение энергии и синтез собственных компонентов. Вирусная частица вне клетки самостоятельно не питается, не растёт и не делится. Наследственная информация сохраняется, но для её реализации нужны клеточные структуры.|Hujayrada moddalar almashinuvi energiya olish va o‘z qismlarini sintezlashni ta’minlaydi. Virus zarrachasi hujayradan tashqarida mustaqil oziqlanmaydi, o‘smaydi va bo‘linmaydi. Irsiy axborot saqlanadi, lekin undan foydalanish uchun hujayra tuzilmalari kerak.",
+        "Составь две колонки «бактерия» и «вирус». Отметь наличие генетического материала в обеих, а цитоплазмы и рибосом только в первой. Значит, отсутствие ядра ещё не позволяет отличить вирус от прокариотической клетки.|«Bakteriya» va «virus» ustunlarini tuz. Ikkalasida irsiy materialni, faqat birinchisida sitoplazma va ribosomalarni belgila. Demak, yadro yo‘qligining o‘zi virusni prokariot hujayradan ajratish uchun yetmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "AYGmsf0mWAw",
+          "title": "Как устроен ВИРУС? Бактериофаг, ВИЧ, вирус табачной мозайки",
+          "channel": "BEE Biology",
+          "seconds": 340,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=AYGmsf0mWAw",
+          "checked": "2026-12-28"
+        },
+        "uz": {
+          "id": "ow5VC8vXayo",
+          "title": "Viruslar | Viruslar | Biologiya",
+          "channel": "Khan Academy Uzbek",
+          "seconds": 1631,
+          "lang": "uz",
+          "url": "https://www.youtube.com/watch?v=ow5VC8vXayo",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что из изученного не имеет собственной цитоплазмы и рибосом, но содержит наследственную информацию?|O‘rganilganlardan nimada o‘z sitoplazmasi va ribosomalari yo‘q, lekin irsiy axborot bor?"
+        },
+        {
+          "correct": 3,
+          "text": "Какую часть простейшей модели вируса изображают наружным белковым слоем?|Oddiy virus modelida tashqi oqsil qavati qaysi qismni bildiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называют весь наследственный материал вирусной частицы?|Virus zarrachasining jami irsiy materiali nima deyiladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Чьи рибосомы обеспечивают синтез вирусных белков?|Virus oqsillari sintezini qaysi hujayraning ribosomalari ta’minlaydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что образовано белком и защищает нуклеиновую кислоту вируса?|Virus nuklein kislotasini himoya qiladigan oqsilli qism nima?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называется совокупность наследственных сведений независимо от того, записаны они в ДНК или РНК?|DNK yoki RNKda yozilganidan qat’i nazar jami irsiy ma’lumot nima deyiladi?"
         }
       ]
     }

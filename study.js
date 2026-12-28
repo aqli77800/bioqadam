@@ -1550,6 +1550,79 @@ const catalog=[
   "source": 7,
   "video": [],
   "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Биологическая классификация|Biologik klassifikatsiya",
+  "chapter": "I",
+  "number": "1.2",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Определитель организмов|Organizmlar aniqlagichi",
+  "chapter": "I",
+  "number": "1.3",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Разнообразие клеточных организмов|Hujayraviy organizmlar xilma-xilligi",
+  "chapter": "I",
+  "number": "1.4",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Как различать группы животных|Hayvonot dunyosi guruhlarini ajratish",
+  "chapter": "I",
+  "number": "1.5",
+  "source": 26,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Группы растений|O‘simliklar dunyosi guruhlari",
+  "chapter": "I",
+  "number": "1.6",
+  "source": 26,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Вирусы и клеточное строение|Viruslar va hujayraviy tuzilish",
+  "chapter": "I",
+  "number": "1.7",
+  "source": 26,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
  }
 ]
 const data=catalog.map(item=>[item.title])
