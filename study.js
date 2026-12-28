@@ -890,6 +890,162 @@ const catalog=[
    "ru"
   ],
   "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Зоология и её задачи|Zoologiya fani va uning vazifalari",
+  "chapter": "I",
+  "number": "1",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Обыкновенная амёба и ложноножки|Oddiy amyoba va soxta oyoqlar",
+  "chapter": "II",
+  "number": "3",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Жгутиковые. Эвглена и вольвокс|Xivchinlilar. Evglena va volvoks",
+  "chapter": "II",
+  "number": "4",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Инфузория-туфелька и споровики|Tufelka infuzoriyasi va sporalilar",
+  "chapter": "II",
+  "number": "5",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Пресноводная гидра|Chuchuk suv gidrasi",
+  "chapter": "III",
+  "number": "6",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Морские кишечнополостные|Dengiz bo‘shliqichlilari",
+  "chapter": "III",
+  "number": "7",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Ресничные черви. Белая планария|Kiprikli chuvalchanglar. Oq planariya",
+  "chapter": "IV",
+  "number": "8",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Сосальщики и ленточные черви|So‘rg‘ichlilar va tasmasimon chuvalchanglar",
+  "chapter": "IV",
+  "number": "9",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Круглые черви. Человеческая аскарида|To‘garak chuvalchanglar. Odam askaridasi",
+  "chapter": "IV",
+  "number": "10",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Разнообразие паразитических червей|Parazit chuvalchanglarning xilma-xilligi",
+  "chapter": "IV",
+  "number": "11",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Дождевой червь. Движение, нервная система и развитие|Yomg‘ir chuvalchangining harakati, nerv sistemasi va rivojlanishi",
+  "chapter": "V",
+  "number": "12",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутреннее строение и роль кольчатых червей|Halqali chuvalchanglarning ichki tuzilishi va ahamiyati",
+  "chapter": "V",
+  "number": "13",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Брюхоногие моллюски. Прудовик|Qorinoyoqli mollyuskalar. Chuchuk suv shillig‘i",
+  "chapter": "VI",
+  "number": "14",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Двустворчатые и головоногие моллюски|Ikki pallali va boshoyoqli mollyuskalar",
+  "chapter": "VI",
+  "number": "15",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
  }
 ]
 const data=catalog.map(item=>[item.title])
@@ -937,7 +1093,13 @@ function needsContent(ids,resume){
 }
 let uz=(new URLSearchParams(location.search).get('lang')||localStorage.lang)=='uz'
 const t=s=>s.split('|')[+uz]||s.split('|')[0], hist=JSON.parse(localStorage.results||'[]')
-function el(tag,s='',parent=page){let e=document.createElement(tag);e.textContent=t(s);parent.append(e);return e}
+function el(tag,s='',parent=page){let e=document.createElement(tag);const value=()=>typeof s==='function'?s():t(s)
+ e.textContent=value()
+ if(typeof s==='function'||s.includes('|')){
+   const text=e.firstChild
+   e.translateText=()=>{if(text)text.nodeValue=value()}
+ }
+ parent.append(e);return e}
 function btn(s,f,p){let b=el('button',s,p);b.onclick=f;return b}
 const all=data.slice(0,start7).flatMap((d,i)=>[1,3,5,7].map(k=>({i,k})))
 function nameOf(i){if(unitFor(i))return unitFor(i).grade+t(' класс · |-sinf · ')+t(data[i][0]);if(i>=start7)return "7 · § "+data[i][0];return (7+i)+t(' класс · |-sinf · ')+t(data[i][0])}
@@ -946,7 +1108,7 @@ function unitFor(i){return units[i-extraStart]}
 function unitTest(i){quiz(bankFor([i]))}
 let pdf
 function read7(pg,parent=page){
- if(pdf){let a=el('a',t('Читать · стр. |O‘qish · bet ')+pg,parent);a.href=pdf+'#page='+pg;a.target='_blank'}
+ if(pdf){let a=el('a',()=>t('Читать · стр. |O‘qish · bet ')+pg,parent);a.href=pdf+'#page='+pg;a.target='_blank'}
 }
 function book7(){
  if(needsContent([start7],book7))return
@@ -960,7 +1122,7 @@ function book7(){
  let group,chapter
  for(let [num,title,pg] of toc){
  let ch=num.split('.')[0]
- if(ch!==chapter){chapter=ch;group=el('details');el('summary',t('Глава |Bob ')+ch+' · '+title,group)}
+ if(ch!==chapter){chapter=ch;group=el('details');el('summary',()=>t('Глава |Bob ')+ch+' · '+title,group)}
  let line=el(pdf?'a':'p',num+'  '+title+' · '+pg,group)
  if(pdf){line.href=pdf+'#page='+pg;line.target='_blank'}
  }}
@@ -976,7 +1138,7 @@ function tests7(){
 const books={
   11:'Ботаника · 2017|Botanika · 2017',
   7:'Зоология · 2017|Zoologiya · 2017',
-  26:'Биология · 7|Biologiya · 7',
+  26:'Биология · 7 класс · Уроки|Biologiya · 7-sinf · Darslar',
   29:'Биология · 2025|Biologiya · 2025',
   10:'Основы биологии|Biologiya asoslari',
   1:'Биология · 2022|Biologiya · 2022',
@@ -984,6 +1146,11 @@ const books={
 }
 const botany=['Мир растений|O‘simliklar dunyosi','Клетка — основа жизни|Hujayra — hayotning asosi','Органы цветковых растений|Gulli o‘simliklarning organlari','Жизнедеятельность растений|O‘simliklarning hayotiy faoliyati','Систематика растений|O‘simliklar sistematikasi']
 const chapters={
+  '7/II':'Одноклеточные|Bir hujayralilar',
+  '7/III':'Кишечнополостные|Bo‘shliqichlilar',
+  '7/V':'Кольчатые черви|Halqali chuvalchanglar',
+  '7/VI':'Моллюски|Mollyuskalar',
+  '7/IV':'Плоские и круглые черви|Yassi va to‘garak chuvalchanglar',
   7:'Общая характеристика животных|Hayvonlarning umumiy tavsifi',
   26:'Свойства живого и классификация|Tiriklik xususiyatlari va klassifikatsiya',
   29:'Дыхание и газообмен|Nafas olish va gazlar almashinuvi',
@@ -1006,7 +1173,7 @@ function exam(grade){
  quiz(list)
 }
 function menu(n){
- screen(labels[n])
+ screen(labels[n]);refreshLanguage=()=>menu(n)
  if(n===3)btn('Все классы · 20 вопросов|Barcha sinflar · 20 savol',()=>exam())
  for(const g of grades){
    const ids=byGrade(g).filter(i=>n!==2||catalog[i].video?.includes(uz?'uz':'ru'))
@@ -1014,7 +1181,10 @@ function menu(n){
  }
 }
 function gradeMenu(n,g,ids){
- screen(gradeName(g))
+ if(n===2)ids=byGrade(g).filter(i=>catalog[i].video?.includes(uz?'uz':'ru'))
+ screen(()=>gradeName(g))
+ if(n===2)refreshLanguage=()=>gradeMenu(n,g,ids)
+ if(!ids.length)return noVideo()
  if(n===0)btn('Итоговый тест · 20|Yakuniy test · 20',()=>exam(g))
  const sources=[...new Set(ids.map(i=>catalog[i].source))]
  const open=source=>chapterMenu(n,g,source,ids.filter(i=>catalog[i].source===source))
@@ -1022,29 +1192,44 @@ function gradeMenu(n,g,ids){
  if(sources.length===1&&g!==7&&n!==0)return open(sources[0])
  for(const source of sources)btn(books[source]||'Повторение|Takrorlash',()=>open(source))
 }
+function noVideo(){el('p','На этом языке видео пока нет.|Bu tilda hozircha video yo‘q.')}
 function chapterMenu(n,g,source,ids){
- screen(books[source]||gradeName(g))
- if(source===undefined)return paragraphMenu(n,gradeName(g),ids)
- for(const ch of ['Kirish','I','II','III','IV','V']){
+ screen(books[source]||(()=>gradeName(g)))
+ if(n===2){
+   refreshLanguage=()=>chapterMenu(n,g,source,ids)
+   ids=byGrade(g).filter(i=>catalog[i].source===source&&catalog[i].video?.includes(uz?'uz':'ru'))
+   if(!ids.length)return noVideo()
+ }
+ if(source===undefined)return paragraphMenu(n,()=>gradeName(g),ids)
+ for(const ch of ['Kirish','I','II','III','IV','V','VI','VII','VIII']){
    const group=ids.filter(i=>catalog[i].chapter===ch).sort((a,b)=>parseFloat(catalog[a].number)-parseFloat(catalog[b].number))
    if(!group.length)continue
-   const title=(ch==='Kirish'?'':ch+' · ')+t(source===11?botany[['I','II','III','IV','V'].indexOf(ch)]:chapters[source])
+   const title=()=>(ch==='Kirish'?'':ch+' · ')+t(source===11?botany[['I','II','III','IV','V'].indexOf(ch)]:chapters[source+'/'+ch]||chapters[source])
    btn(title,()=>paragraphMenu(n,title,group))
  }
 }
 function paragraphMenu(n,title,ids){
  screen(title)
+ if(n===2){
+   const {grade,source,chapter}=catalog[ids[0]]
+   refreshLanguage=()=>paragraphMenu(n,title,ids)
+   const visible=byGrade(grade).filter(i=>catalog[i].source===source&&catalog[i].chapter===chapter&&catalog[i].video?.includes(uz?'uz':'ru'))
+   if(!visible.length)return noVideo()
+   ids=visible.sort((a,b)=>parseFloat(catalog[a].number)-parseFloat(catalog[b].number))
+ }
  if(n===0&&ids.length>1)btn('Тест по главе|Bob bo‘yicha test',()=>quiz(shuffle(bankFor(ids)).slice(0,20)))
  for(const i of ids){
    const num=catalog[i].number
-   btn((num&&num!=='0'?'§ '+num+' · ':'')+t(data[i][0]),()=>n===0?unitTest(i):lesson(i,n))
+   btn(()=>(num&&num!=='0'?'§ '+num+' · ':'')+t(data[i][0]),()=>n===0?unitTest(i):lesson(i,n))
  }
 }
 function lesson(i,n){
  if(needsContent([i],()=>lesson(i,n)))return
  const entry=catalog[i].entry
- screen(nameOf(i))
+ screen(()=>nameOf(i))
+ refreshLanguage=()=>lesson(i,n)
  const video=entry.videos?.[uz?'uz':'ru']
+ if(n===2&&!video)noVideo()
  if(n===2&&video){
    const a=el('a')
    a.textContent=video.title+' · '+video.channel+' ↗'
@@ -1062,7 +1247,7 @@ function quiz(list){
  if(needsContent(list.map(q=>q.i),()=>quiz(list)))return
  let started=Date.now(),items=shuffle([...list]),bad=[],idx=0
  function next(){if(idx==items.length){localStorage.errors=JSON.stringify(bad);let score=(idx-bad.length)+' / '+idx;hist.unshift(new Date().toLocaleDateString()+' · '+(idx==20?(new Set(items.map(q=>catalog[q.i].grade)).size===1?catalog[items[0].i].grade:'6–11'):unitFor(items[0].i)?unitFor(items[0].i).grade:items[0].i>=start7?"7 · PDF":items[0].i+7)+' · '+score);localStorage.results=JSON.stringify(hist)
- screen(t('Верно |To‘g‘ri ')+score);let pct=Math.round(100*(idx-bad.length)/idx);page.className='result';if(pct>=75)celebrate();let ring=el('strong',pct+'%');ring.style.setProperty('--score',pct+'%');el('p','+'+(idx-bad.length)*10+' XP  ·  '+Math.round((Date.now()-started)/1000)+t(' сек.| soniya'));if(bad.length)btn('Повторить ошибки|Xatolarni takrorlash',()=>quiz(bad));if(bad.length)el('h3','Разбор ошибок|Xatolar tahlili')
- for(let {i,k,j} of bad){let d=data[i];el('p',promptFor(i,k)+'\n✗ '+t(d[j])+'\n✓ '+t(d[answerKey(i,k)]));if(i>=start7&&i<extraStart)read7([[7,7,8,7],[37,37,37,37],[48,51,56,59],[169,169,169,169]][i-start7][(k-1)/2]);else btn(nameOf(i)+' →',()=>lesson(i,1))}btn('Повторить|Takrorlash',()=>quiz(list));return}
- let {i,k}=items[idx],d=data[i];screen(nameOf(i));el('p',(idx+1)+' / '+items.length);page.className="quiz";let bar=el('progress');bar.max=items.length;bar.value=idx+1;el('h3',promptFor(i,k));shuffle([1,3,5,7]).forEach(j=>btn(d[j],async e=>{let b=e.currentTarget,buttons=[...page.querySelectorAll("button")];buttons.forEach(x=>x.disabled=true);try{let ok=j===answerKey(i,k);record(i,k,ok);if(!ok)bad.push({i,k,j});b.className=ok?"yes":"no";idx++;setTimeout(()=>{if(b.isConnected)next()},400)}catch{buttons.forEach(x=>x.disabled=false);el("p","Повторите попытку|Qayta urining")}}))}
+ screen(()=>t('Верно |To‘g‘ri ')+score);let pct=Math.round(100*(idx-bad.length)/idx);page.className='result';if(pct>=75)celebrate();let ring=el('strong',pct+'%');ring.style.setProperty('--score',pct+'%');const elapsed=Math.round((Date.now()-started)/1000);el('p',()=>'+'+(idx-bad.length)*10+' XP  ·  '+elapsed+t(' сек.| soniya'));if(bad.length)btn('Повторить ошибки|Xatolarni takrorlash',()=>quiz(bad));if(bad.length)el('h3','Разбор ошибок|Xatolar tahlili')
+ for(let {i,k,j} of bad){let d=data[i];el('p',()=>promptFor(i,k)+'\n✗ '+t(d[j])+'\n✓ '+t(d[answerKey(i,k)]));if(i>=start7&&i<extraStart)read7([[7,7,8,7],[37,37,37,37],[48,51,56,59],[169,169,169,169]][i-start7][(k-1)/2]);else btn(()=>nameOf(i)+' →',()=>lesson(i,1))}btn('Повторить|Takrorlash',()=>quiz(list));return}
+ let {i,k}=items[idx],d=data[i];screen(()=>nameOf(i));el('p',(idx+1)+' / '+items.length);page.className="quiz";let bar=el('progress');bar.max=items.length;bar.value=idx+1;el('h3',()=>promptFor(i,k));shuffle([1,3,5,7]).forEach(j=>btn(d[j],async e=>{let b=e.currentTarget,buttons=[...page.querySelectorAll("button")];buttons.forEach(x=>x.disabled=true);try{let ok=j===answerKey(i,k);record(i,k,ok);if(!ok)bad.push({i,k,j});b.className=ok?"yes":"no";idx++;setTimeout(()=>{if(b.isConnected)next()},400)}catch{buttons.forEach(x=>x.disabled=false);el("p","Повторите попытку|Qayta urining")}}))}
  next()}

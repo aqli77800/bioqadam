@@ -9,7 +9,20 @@ function record(i,k,ok){
  localStorage.master=JSON.stringify([...master]);localStorage.activity=JSON.stringify(days)
 }
 function connect(){const tg=window.Telegram?.WebApp;if(!tg)return;tg.ready();tg.expand();student=tg.initDataUnsafe?.user||{};toolbar()}
-function swap(){uz=!uz;localStorage.lang=uz?'uz':'ru';home()}
+let refreshLanguage
+function swap(){
+ const y=scrollY
+ uz=!uz
+ document.documentElement.lang=localStorage.lang=uz?'uz':'ru'
+ if(refreshLanguage)refreshLanguage()
+ else{
+   toolbar()
+   nav.querySelectorAll('button').forEach((b,i)=>b.lastChild.textContent=t(navLabels[i]))
+   for(const node of page.querySelectorAll('*'))node.translateText?.()
+ }
+ scrollTo(0,y)
+}
+const navLabels=['Главная|Asosiy','Обучение|Ta’lim','AI','Статистика|Statistika','Профиль|Profil']
 function toolbar(){
  let streak=0;while(days[date((days[date()]?0:-1)-streak)])streak++
  head.replaceChildren();let av=btn('',profile,head);av.innerHTML='<img alt="" src="logo.svg">';if(student.photo_url?.startsWith('https://')){av.firstChild.onerror=function(){this.onerror=null;this.src='logo.svg'};av.firstChild.src=student.photo_url}
@@ -20,10 +33,11 @@ function toolbar(){
  ;['Профиль|Profil','Серия|Ketma-ketlik','Уведомления|Bildirishnomalar','Язык|Til'].forEach((v,i)=>head.querySelectorAll('button')[i].ariaLabel=t(v))
 }
 function frame(n){
+ refreshLanguage=null
  navigation++
  tab=n;document.documentElement.lang=uz?'uz':'ru';toolbar();page.replaceChildren();page.className='';scrollTo(0,0)
  nav.replaceChildren();nav.style.setProperty('--pos',n)
- ;['Главная|Asosiy','Обучение|Ta’lim','AI','Статистика|Statistika','Профиль|Profil'].forEach((s,i)=>{let b=btn(s,[home,learn,chat,stats,profile][i],nav);b.insertAdjacentHTML('afterbegin',ico(['house','book-open','sparkles','chart-no-axes-column','user-round'][i]));if(n==i)b.className='on'})
+ ;navLabels.forEach((s,i)=>{let b=btn(s,[home,learn,chat,stats,profile][i],nav);b.insertAdjacentHTML('afterbegin',ico(['house','book-open','sparkles','chart-no-axes-column','user-round'][i]));if(n==i)b.className='on'})
  page.animate([{opacity:.25,transform:'translateY(8px)'},{}],{duration:motion()?300:0})
 }
 function motion(){return !matchMedia('(prefers-reduced-motion: reduce)').matches}
@@ -37,11 +51,11 @@ function activity(){
 }
 function cards(){
  let grid=el('aside')
- ;[1,0,2,3].forEach((i,j)=>{let b=btn('',()=>menu(i),grid);el('b',labels[i],b);el('small',['7–11 классы|7–11-sinflar','По темам|Mavzular','Поиск уроков|Dars izlash','Подготовка|Tayyorgarlik'][j],b);el('i','',b);b.insertAdjacentHTML('beforeend',ico('arrow-up-right'));b.style.setProperty('--i',j)})
+ ;[1,0,2,3].forEach((i,j)=>{let b=btn('',()=>menu(i),grid);el('b',labels[i],b);el('small',['6–11 классы|6–11-sinflar','По темам|Mavzular','Видео по темам|Mavzular bo‘yicha videodarslar','Подготовка|Tayyorgarlik'][j],b);el('i','',b);b.insertAdjacentHTML('beforeend',ico('arrow-up-right'));b.style.setProperty('--i',j)})
  let ai=btn('',chat);ai.className='ai';el('b','BioQadam AI',ai);el('small','Не понял тему?|Mavzu tushunarsizmi?',ai);el('span','Задать вопрос|Savol berish',ai).insertAdjacentHTML('beforeend',ico('arrow-right'))
 }
 function home(){
- frame(0);page.className='home'
+ frame(0);refreshLanguage=home;page.className='home'
  let a=el('article');el('small','7 КЛАСС   •   БИОЛОГИЯ|7-SINF   •   BIOLOGIYA',a)
  el('h1','Разнообразие живых организмов|Tirik organizmlarning xilmaxilligi',a)
  el('div',t('Тема 1.1   ·   |Mavzu 1.1   ·   ')+master.size*25+'%',a)
@@ -52,13 +66,13 @@ function home(){
 function first(){if(needsContent([start7],first))return;screen('1.1 · '+toc[0][1]);let d=data[start7];for(let k=1;k<9;k+=2){let p=el('p',d[k+1]);el('b',d[k],p)}
  btn('Проверить себя|O‘zingizni tekshiring',()=>quiz([1,3,5,7].map(k=>({i:start7,k}))));btn(labels[1],book7)}
 function learn(){screen('Обучение|Ta’lim');cards();btn(labels[4],dictionary)}
-function stats(){screen('Статистика|Statistika',3);activity();let bad=JSON.parse(localStorage.errors||'[]');if(bad.length)btn('Повторить ошибки|Xatolarni takrorlash',()=>quiz(bad));el('h3','История на устройстве|Qurilmadagi tarix');if(!hist.length)btn('Пройти первый тест|Birinchi test',first);hist.forEach(x=>el('p',x))}
+function stats(){screen('Статистика|Statistika',3);refreshLanguage=stats;activity();let bad=JSON.parse(localStorage.errors||'[]');if(bad.length)btn('Повторить ошибки|Xatolarni takrorlash',()=>quiz(bad));el('h3','История на устройстве|Qurilmadagi tarix');if(!hist.length)btn('Пройти первый тест|Birinchi test',first);hist.forEach(x=>el('p',x))}
 function profile(){screen('Профиль|Profil',4);el('h3','Настройки|Sozlamalar');btn('Язык   ·   Русский|Til   ·   O‘zbekcha',swap);btn('Сменить тему|Ko‘rinishni almashtirish',()=>{localStorage.dark=+document.body.classList.toggle('dark')});btn('Мой прогресс|Natijalarim',stats);btn(labels[4],dictionary)}
 function terms(q,includeUnits=false){let rows=[];for(let d of data.slice(0,start7).concat(includeUnits?data.slice(extraStart):[]))for(let k=1;k<9;k+=2)if(!q||t(d[k]).toLowerCase().includes(q)||q.includes(t(d[k]).toLowerCase()))rows.push(t(d[k])+' — '+t(d[k+1]));return rows}
-function dictionary(){if(needsContent(catalog.flatMap((_,i)=>i<start7||i>=extraStart?[i]:[]),dictionary))return;screen(labels[4]);let input=el('input');input.placeholder=t('Введите термин|Atama kiriting');let box=el('div');input.oninput=()=>{box.replaceChildren();let rows=terms(input.value.trim().toLowerCase(),true);if(!rows.length)el('p','Нет совпадений|Topilmadi',box);rows.forEach(x=>el('p',x,box))};input.oninput()}
+function dictionary(){if(needsContent(catalog.flatMap((_,i)=>i<start7||i>=extraStart?[i]:[]),dictionary))return;screen(labels[4]);let input=el('input');input.placeholder=t('Введите термин|Atama kiriting');let box=el('div');input.oninput=()=>{box.replaceChildren();let rows=terms(input.value.trim().toLowerCase(),true);if(!rows.length)el('p','Нет совпадений|Topilmadi',box);rows.forEach(x=>el('p',x,box))};input.translateText=()=>{input.placeholder=t("Введите термин|Atama kiriting");input.oninput()};input.oninput()}
 function chat(){
  screen('BioQadam AI',2);el('p',local?'Задайте вопрос о биологии. Не вводите личные данные.|Biologiyadan savol bering. Shaxsiy ma’lumot yozmang.':'AI не подключён. Доступен поиск по словарю. Например, «Ядро».|AI ulanmagan. Lug‘atdan izlang. Masalan, «Yadro».')
- let box=el('div'),form=el('form'),input=el('input','',form);input.maxLength=800;input.placeholder=t('Ваш вопрос|Savolingiz');let send=btn('',()=>{},form);send.innerHTML=ico('arrow-right');send.ariaLabel=t('Отправить|Yuborish')
+ let box=el('div'),form=el('form'),input=el('input','',form);input.maxLength=800;input.placeholder=t('Ваш вопрос|Savolingiz');let send=btn('',()=>{},form);send.innerHTML=ico('arrow-right');send.ariaLabel=t('Отправить|Yuborish');input.translateText=()=>{input.placeholder=t('Ваш вопрос|Savolingiz');send.ariaLabel=t('Отправить|Yuborish')}
  form.onsubmit=async e=>{e.preventDefault();let text=input.value.trim();if(!text||send.disabled)return;input.value='';send.disabled=true;let mine=el('p','',box);mine.className='mine';mine.textContent=text;let reply=el('p','…',box);reply.className='loading'
  try{if(!local){await Promise.all([...new Set(catalog.slice(0,start7).map(x=>x.group))].map(loadGroup));reply.textContent=terms(text.toLowerCase()).join('\n')||t('Термин не найден|Atama topilmadi');return}
  let r=await fetch('/ask',{method:'POST',headers:{'X-Telegram-Data':window.Telegram?.WebApp.initData||new URLSearchParams(location.hash.slice(1)).get('tgWebAppData')||'','Content-Type':'application/json'},body:JSON.stringify({text,lang:uz?'uz':'ru'})})

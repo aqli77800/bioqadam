@@ -112,7 +112,10 @@
       ],
       "body": [
         "Клетки эпителия расположены близко друг к другу, поэтому образуют непрерывный покров. В соединительной ткани свойства межклеточного вещества существенно различаются. Жидкая плазма позволяет крови переносить вещества, а твёрдое вещество кости обеспечивает опору.|Epiteliy hujayralari bir-biriga yaqin joylashib, uzluksiz qoplama hosil qiladi. Biriktiruvchi to‘qimalarda hujayralararo modda xossalari turlicha. Suyuq plazma qonda moddalarni tashishga imkon beradi, suyakning qattiq moddasi esa tayanch bo‘ladi.",
-        "При движении нервные сигналы управляют сокращением мышечных волокон. Мышца через сухожилие тянет кость. Разберите этот пример по этапам. Получение сигнала, создание усилия и передача усилия требуют разных свойств тканей.|Harakat vaqtida nerv signallari muskul tolalari qisqarishini boshqaradi. Muskul pay orqali suyakni tortadi. Misolni bosqichlarga ajrating. Signalni qabul qilish, kuch hosil qilish va uni uzatish uchun to‘qimalarning turli xossalari kerak."
+        "При движении нервные сигналы управляют сокращением мышечных волокон. Мышца через сухожилие тянет кость. Разберите этот пример по этапам. Получение сигнала, создание усилия и передача усилия требуют разных свойств тканей.|Harakat vaqtida nerv signallari muskul tolalari qisqarishini boshqaradi. Muskul pay orqali suyakni tortadi. Misolni bosqichlarga ajrating. Signalni qabul qilish, kuch hosil qilish va uni uzatish uchun to‘qimalarning turli xossalari kerak.",
+        "Сердце образовано несколькими тканями. Мышечная ткань сокращается, внутренняя выстилка контактирует с кровью, соединительная ткань придаёт прочность клапанам. Вместе с сосудами сердце входит в систему кровообращения. Так клетки образуют ткани, ткани — органы, а органы совместно выполняют общую задачу.|Yurak bir nechta to‘qimadan tuzilgan. Muskul to‘qimasi qisqaradi, ichki qoplama qonga tegib turadi, biriktiruvchi to‘qima klapanlarga mustahkamlik beradi. Yurak tomirlar bilan birga qon aylanish tizimiga kiradi. Demak, hujayralar to‘qimalarni, to‘qimalar organlarni hosil qiladi, organlar esa umumiy vazifani bajaradi.",
+        "При классификации сравнивают родственные признаки. Близкие виды объединяют в род, далее следуют семейство, отряд, класс и тип. У воробья и летучей мыши есть крылья и позвоночник, но перья указывают на принадлежность воробья к птицам, а шерсть и вскармливание молоком — летучей мыши к млекопитающим.|Tasniflashda qarindoshlikni ko‘rsatuvchi belgilar solishtiriladi. Yaqin turlar urug‘ga birlashadi, keyin oila, turkum, sinf va tip keladi. Chumchuq va ko‘rshapalakda qanot ham, umurtqa pog‘onasi ham bor. Patlar chumchuq qushlarga, jun va bolasini sut bilan boqish esa ko‘rshapalak sutemizuvchilarga kirishini ko‘rsatadi.",
+        "Сопоставь ящерицу и воробья. Оба позвоночные, но температура тела ящерицы сильнее зависит от нагрева среды. Воробей поддерживает её относительно постоянной за счёт обмена веществ. Для сравнения организмов важно уточнять, какой признак выбран.|Kaltakesak va chumchuqni solishtir. Ikkalasi ham umurtqali, ammo kaltakesak tanasining harorati muhit issiqligiga ko‘proq bog‘liq. Chumchuq moddalar almashinuvi hisobiga tana haroratini nisbatan doimiy saqlaydi. Organizmlarni solishtirishda qaysi belgi tanlanganini aniqlash muhim."
       ]
     },
     "11": {
@@ -172,6 +175,800 @@
       "body": [
         "Рост связан с увеличением числа клеток или их размеров. При развитии меняются и функции частей организма. У проростка появляется лист, способный к фотосинтезу. Увеличение площади листа показывает рост, а появление нового органа отражает развитие.|O‘sish hujayralar soni yoki o‘lchami ortishi bilan bog‘liq. Rivojlanishda organizm qismlarining vazifalari ham o‘zgaradi. Niholda fotosintezga qodir barg paydo bo‘ladi. Barg yuzasining kattalashishi o‘sishni, yangi organ paydo bo‘lishi rivojlanishni ko‘rsatadi.",
         "Питание даёт организму вещества, а при клеточном дыхании высвобождается энергия для работы клеток. Ненужные продукты обмена выводятся. Отдельная особь может не оставить потомства, но для продолжения существования вида размножение необходимо.|Oziqlanish organizmni moddalar bilan ta’minlaydi, hujayraviy nafas olishda esa hujayra faoliyati uchun energiya ajraladi. Keraksiz almashinuv mahsulotlari chiqariladi. Ayrim individ nasl qoldirmasligi mumkin, lekin turning davom etishi uchun ko‘payish zarur."
+      ]
+    },
+    "74": {
+      "grade": 7,
+      "source": 7,
+      "pages": "4-7",
+      "section": "I/1",
+      "intro": "На одной яблоне пчела собирает нектар, гусеница объедает лист, а синица ловит гусеницу. Зоологу важно выяснить, как устроены эти животные, чем питаются и как влияют друг на друга.|Bitta olma daraxtida asalari gulshirasi yig‘adi, qurt bargni kemiradi, chittak esa qurtni tutadi. Zoolog bu hayvonlarning tuzilishi, oziqlanishi va bir-biriga ta’sirini o‘rganadi.",
+      "row": [
+        "Зоология и её задачи|Zoologiya fani va uning vazifalari",
+        "Зоология|Zoologiya",
+        "Наука о строении, жизнедеятельности, развитии и распространении животных|Hayvonlarning tuzilishi, hayot kechirishi, rivojlanishi va tarqalishini o‘rganuvchi fan",
+        "Среда обитания|Yashash muhiti",
+        "Окружение, в котором организм находит необходимые условия для жизни|Organizm hayoti uchun zarur sharoitlar mavjud bo‘lgan atrof",
+        "Хищник|Yirtqich",
+        "Животное, добывающее пищу охотой на других животных|Boshqa hayvonlarni ovlab oziqlanadigan hayvon",
+        "Паразит|Parazit",
+        "Организм, живущий на хозяине или внутри него и питающийся за его счёт во вред ему|Xo‘jayin tanasida yoki uning ustida yashab, uning hisobiga oziqlanadigan va unga zarar yetkazadigan organizm"
+      ],
+      "body": [
+        "Чтобы узнать, как животное приспособлено к жизни, свяжи его строение с движением. Широкая перепонка между пальцами утки отталкивает воду, а сильные передние лапы крота раздвигают почву. В обоих случаях конечности работают в разной по плотности среде.|Hayvonning yashashga moslanishini tushunish uchun tuzilishini harakati bilan bog‘la. O‘rdak barmoqlari orasidagi keng parda suvni orqaga itaradi, ko‘rsichqonning kuchli old oyoqlari esa tuproqni suradi. Ularning oyoqlari zichligi turlicha muhitda ishlaydi.",
+        "Пища связывает животных с другими организмами. Гусеница получает вещества из листа, синица — из тела гусеницы. Пчела при сборе нектара переносит пыльцу между цветками. Так один и тот же сад служит местом питания и местом опыления.|Oziq hayvonlarni boshqa organizmlar bilan bog‘laydi. Qurt oziq moddalarni bargdan, chittak esa qurtdan oladi. Asalari gulshirasi yig‘ayotganda changni guldan gulga ko‘chiradi. Demak, bir bog‘da oziqlanish ham, changlanish ham sodir bo‘ladi.",
+        "Почему исчезновение зарослей у берега может сократить число птиц? Вместе с растениями исчезают укрытия, места для гнёзд и часть насекомых. Для охраны редкого вида нужно знать, какие условия ему необходимы в разные сезоны.|Nega qirg‘oqdagi chakalakzor yo‘qolsa, qushlar kamayishi mumkin? O‘simliklar bilan birga pana joylar, uya qurish joylari va hasharotlarning bir qismi yo‘qoladi. Noyob turni muhofaza qilish uchun turli fasllarda unga qanday sharoit kerakligini bilish zarur.",
+        "Понаблюдай за птицей издалека. Запиши место, действие и возможное объяснение. «Птица клюёт кору» — наблюдение. «Она ищет насекомых» — предположение. Подтвердить его можно, увидев добычу. Так зоолог проверяет связь между поведением и условиями жизни.|Qushni uzoqdan kuzat. Joy, harakat va ehtimoliy sababni yoz. «Qush po‘stloqni cho‘qiyapti» — kuzatuv. «U hasharot izlayapti» — taxmin. O‘ljani ko‘rsang, taxmin tasdiqlanadi. Zoolog xatti-harakat va yashash sharoiti orasidagi bog‘lanishni shunday tekshiradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "oBEjjAbh-Rg",
+          "title": "1. Животные — многоклеточные организмы. Зоология беспозвоночных - 7 класс",
+          "channel": "Дети и Наука",
+          "seconds": 617,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=oBEjjAbh-Rg",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "К какой науке относится изучение перелётов журавлей?|Turnalarning ko‘chib yurishini o‘rganish qaysi fanga kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что представляет собой почва для постоянно живущего в ней дождевого червя?|Tuproq unda doimiy yashaydigan yomg‘ir chuvalchangi uchun nima hisoblanadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую роль играет стрекоза, которая на лету ловит комаров?|Uchib ketayotgan chivinlarni tutadigan ninachi qanday rol bajaradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют вошь, постоянно живущую на теле хозяина и питающуюся его кровью?|Xo‘jayin tanasida doim yashab, uning qonini so‘ruvchi bit nima deyiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую роль в цепи «лист — гусеница — синица» играет синица по отношению к гусенице?|«Barg — qurt — chittak» zanjirida chittak qurtga nisbatan qanday rol bajaradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какое общее понятие объединяет воду для рыбы и организм хозяина для внутреннего паразита?|Baliq uchun suv va ichki parazit uchun xo‘jayin organizmini qaysi umumiy tushuncha birlashtiradi?"
+        }
+      ]
+    },
+    "75": {
+      "grade": 7,
+      "source": 7,
+      "pages": "11-14",
+      "section": "II/3",
+      "intro": "Как одна клетка может перемещаться, захватывать пищу и поддерживать постоянный объём? Рассмотрим пресноводную амёбу. В учебнике она отнесена к простейшим, в современной биологии её рассматривают как одноклеточного эукариота.|Bitta hujayra qanday qilib siljiydi, oziq tutadi va hajmini saqlaydi? Chuchuk suvda yashovchi oddiy amyobani ko‘rib chiqamiz. Darslikda u sodda hayvonlar qatorida, zamonaviy biologiyada esa bir hujayrali eukariot sifatida o‘rganiladi.",
+      "row": [
+        "Обыкновенная амёба и ложноножки|Oddiy amyoba va soxta oyoqlar",
+        "Ложноножка|Soxta oyoq",
+        "Временный выступ цитоплазмы, покрытый клеточной мембраной|Hujayra membranasi bilan qoplangan vaqtinchalik sitoplazma bo‘rtmasi",
+        "Пищеварительная вакуоль|Hazm qilish vakuolasi",
+        "Пузырёк, внутри которого ферменты расщепляют захваченную пищу|Yutilgan oziq fermentlar ta’sirida parchalanadigan pufakcha",
+        "Сократительная вакуоль|Qisqaruvchi vakuola",
+        "Полость, периодически выводящая избыток воды из клетки|Hujayradan ortiqcha suvni davriy chiqaradigan bo‘shliq",
+        "Ядро|Yadro",
+        "Часть клетки, где находится основная наследственная информация амёбы|Amyobaning asosiy irsiy axboroti saqlanadigan hujayra qismi"
+      ],
+      "body": [
+        "Мембрана амёбы гибкая. На одном краю клетки возникает выступ, в него перетекает цитоплазма, а противоположный край подтягивается. Когда направление меняется, выступ образуется в другом месте. Поэтому у амёбы нет постоянной передней части тела.|Amyoba membranasi egiluvchan. Hujayraning bir chetida bo‘rtma paydo bo‘ladi, unga sitoplazma oqadi, qarama-qarshi chet esa tortiladi. Yo‘nalish o‘zgarsa, bo‘rtma boshqa joyda paydo bo‘ladi. Shuning uchun amyobaning doimiy old tomoni yo‘q.",
+        "Края мембраны огибают частицу пищи и смыкаются. Внутри образовавшегося пузырька пища расщепляется, растворимые вещества переходят в цитоплазму. Непереваренные остатки выходят наружу при слиянии пузырька с поверхностью клетки.|Membrana chetlari oziq zarrasini o‘rab tutashadi. Hosil bo‘lgan pufakchada oziq parchalanadi, eruvchan moddalar sitoplazmaga o‘tadi. Pufakcha hujayra yuzasi bilan qo‘shilganda hazm bo‘lmagan qoldiqlar tashqariga chiqadi.",
+        "В пресной воде растворённых веществ меньше, чем внутри амёбы. Вода поступает через мембрану путём осмоса. Сократительная вакуоль отводит излишек. Кислород и углекислый газ проходят через поверхность клетки путём диффузии.|Chuchuk suvda erigan moddalar amyoba ichidagidan kam. Suv membranadan osmos orqali kiradi. Qisqaruvchi vakuola ortiqcha suvni chiqaradi. Kislorod va karbonat angidrid hujayra yuzasi orqali diffuziya yo‘li bilan o‘tadi.",
+        "При делении каждая дочерняя клетка получает ядро и часть цитоплазмы. При неблагоприятных условиях амёба может округлиться и образовать защитную цисту. Различай два результата. Две клетки означают размножение, одна в оболочке — переживание неблагоприятного периода.|Bo‘linishda har bir yangi hujayraga yadro va sitoplazmaning bir qismi o‘tadi. Noqulay sharoitda amyoba yumaloqlashib, himoya sistasini hosil qilishi mumkin. Ikki natijani farqla. Ikkita hujayra ko‘payishni, qobiqli bitta hujayra esa noqulay davrni o‘tkazishni bildiradi."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Чем амёба обхватывает пищевую частицу с двух сторон?|Amyoba oziq zarrasini ikki tomondan nima bilan o‘rab oladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Где окажется съеденная частица сразу после замыкания мембраны вокруг неё?|Yutilgan zarra atrofida membrana tutashgach, zarra qayerda bo‘ladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой пузырёк ритмично наполняется прозрачной жидкостью и исчезает?|Qaysi pufakcha tiniq suyuqlikka muntazam to‘lib, yana yo‘qoladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая структура разделяется перед разделением тела амёбы надвое?|Amyoba tanasi ikkiga ajralishidan avval qaysi tuzilma bo‘linadi?"
+        },
+        {
+          "correct": 5,
+          "text": "При нарушении работы какой структуры амёба начнёт набухать в пресной воде?|Qaysi tuzilma ishlamay qolsa, amyoba chuchuk suvda shisha boshlaydi?"
+        },
+        {
+          "correct": 1,
+          "text": "Что образуется на новом переднем крае клетки при повороте амёбы?|Amyoba burilganda hujayraning yangi old chetida nima hosil bo‘ladi?"
+        }
+      ]
+    },
+    "76": {
+      "grade": 7,
+      "source": 7,
+      "pages": "14-17",
+      "section": "II/4",
+      "intro": "Зелёная эвглена меняет направление движения в зависимости от освещения. Как связаны её движение, восприятие света и способ питания?|Yashil evglena yorug‘likka qarab harakat yo‘nalishini o‘zgartiradi. Uning harakati, yorug‘likni sezishi va oziqlanish usuli qanday bog‘langan?",
+      "row": [
+        "Жгутиковые. Эвглена и вольвокс|Xivchinlilar. Evglena va volvoks",
+        "Жгутик|Xivchin",
+        "Длинный подвижный вырост клетки, создающий тягу в воде|Suvda tortish kuchini hosil qiladigan uzun harakatchan hujayra o‘simtasi",
+        "Светочувствительный аппарат|Yorug‘likni sezuvchi apparat",
+        "Система из фоторецептора и затеняющего его пигментного глазка|Fotoretseptor va uni soyalovchi pigmentli ko‘zchadan iborat tizim",
+        "Хлоропласт|Xloroplast",
+        "Зелёная структура клетки, где на свету образуются органические вещества|Hujayrada yorug‘lik ta’sirida organik moddalar hosil bo‘ladigan yashil tuzilma",
+        "Вольвокс|Volvoks",
+        "Зелёная водоросль, образующая шар из множества согласованно движущихся клеток|Ko‘plab hamjihat harakatlanuvchi hujayralardan sharsimon tuzilma hosil qiladigan yashil suvo‘t"
+      ],
+      "body": [
+        "В отличие от амёбы эвглена обычно сохраняет вытянутые очертания благодаря упругому поверхностному слою. Биение жгутика заставляет её плыть и поворачиваться. При вращении глазок то затеняет рецептор, то открывает его свету.|Amyobadan farqli ravishda evglena elastik sirt qavati tufayli odatda cho‘ziq shaklini saqlaydi. Xivchin harakati uni suzdirib aylantiradi. Aylanishda ko‘zcha retseptorni goh soyalaydi, goh unga yorug‘lik tushadi.",
+        "При достаточном освещении эвглена использует энергию света для образования органических веществ из углекислого газа и воды. В темноте фотосинтез прекращается. При наличии подходящих растворённых органических веществ эвглена может усваивать их из среды. Такое сочетание называют смешанным питанием.|Yetarli yorug‘likda evglena yorug‘lik energiyasi yordamida karbonat angidrid va suvdan organik moddalar hosil qiladi. Qorong‘ida fotosintez to‘xtaydi. Muhitda mos erigan organik moddalar bo‘lsa, evglena ularni o‘zlashtira oladi. Bu aralash oziqlanish deyiladi.",
+        "Эвглена делится вдоль длинной оси. У вольвокса многочисленные клетки расположены у поверхности шара, жгутики направлены наружу. Одни клетки обеспечивают движение, другие образуют дочерние колонии.|Evglena uzun o‘qi bo‘ylab bo‘linadi. Volvoksning ko‘p hujayralari shar yuzasida joylashgan, xivchinlari tashqariga qaragan. Ayrim hujayralar harakatni ta’minlasa, boshqalari yosh koloniyalarni hosil qiladi.",
+        "Нарисуй эвглену и проведи две стрелки от источника света. Одна ведёт к системе ориентации, вторая — к месту фотосинтеза. Так видно, почему способность найти освещённый участок и способность использовать свет зависят от разных структур.|Evglenani chizib, yorug‘lik manbaidan ikkita strelka chiz. Biri yo‘nalishni aniqlovchi tizimga, ikkinchisi fotosintez joyiga borsin. Yorug‘ joyni topish va nurdan foydalanish turli tuzilmalarga bog‘liqligi shunda ko‘rinadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "YbBF4x3ZG8Q",
+          "title": "Эвглена зелёная. Класс жгутиковые (жгутикоконсцы). Лекция и разбор заданий ЕГЭ по теме жгутиковые.",
+          "channel": "Studarium",
+          "seconds": 2695,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=YbBF4x3ZG8Q",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Чем эвглена активно движется без образования ложноножек?|Evglena soxta oyoq hosil qilmasdan nima yordamida faol siljiydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что помогает эвглене определять направление света при вращении тела?|Tana aylanayotganda evglenaga yorug‘lik yo‘nalishini aniqlashda nima yordam beradi?"
+        },
+        {
+          "correct": 5,
+          "text": "В какой части эвглены хлорофилл поглощает энергию света?|Evglena hujayrasining qaysi qismida xlorofill yorug‘lik energiyasini yutadi?"
+        },
+        {
+          "correct": 7,
+          "text": "У какого организма внутри большого шара видны дочерние шары?|Qaysi organizmning katta shari ichida yosh sharlar ko‘rinadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Какой орган движения направлен наружу у клеток на поверхности шара вольвокса?|Volvoks shari yuzasidagi hujayralarning qaysi harakat organi tashqariga qaragan?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая структура позволяет эвглене создавать сахара из неорганических веществ на свету?|Qaysi tuzilma evglenaga yorug‘likda anorganik moddalardan shakar hosil qilish imkonini beradi?"
+        }
+      ]
+    },
+    "77": {
+      "grade": 7,
+      "source": 7,
+      "pages": "18-22",
+      "section": "II/5",
+      "intro": "Инфузория-туфелька живёт в воде, а малярийный плазмодий зависит от хозяев. Сравним, как образ жизни отражается на строении одноклеточного организма.|Tufelka infuzoriyasi suvda yashaydi, bezgak plazmodiysi esa xo‘jayinlarga bog‘liq. Hayot tarzi bir hujayrali organizm tuzilishida qanday aks etishini solishtiramiz.",
+      "row": [
+        "Инфузория-туфелька и споровики|Tufelka infuzoriyasi va sporalilar",
+        "Реснички|Kiprikchalar",
+        "Короткие многочисленные выросты, согласованно бьющие на поверхности инфузории|Infuzoriya yuzasida uyg‘un tebranadigan ko‘p sonli kalta o‘simtalar",
+        "Клеточная глотка|Hujayra halqumi",
+        "Канал за клеточным ртом, в глубине которого формируются пищеварительные вакуоли|Hujayra og‘zidan keyingi, tubida hazm vakuolalari hosil bo‘ladigan kanal",
+        "Большое ядро|Katta yadro",
+        "Ядро инфузории, управляющее повседневной работой клетки и обменом веществ|Infuzoriya hujayrasining kundalik faoliyati va moddalar almashinuvini boshqaruvchi yadro",
+        "Малярийный плазмодий|Bezgak plazmodiysi",
+        "Одноклеточный паразит, часть жизни которого проходит в эритроцитах человека|Hayotining bir qismini odam eritrotsitlarida o‘tkazadigan bir hujayrali parazit"
+      ],
+      "body": [
+        "Туфелька сохраняет постоянные очертания. На одной стороне расположена ротовая впадина. Мелкие пищевые частицы движутся по ней к клеточному рту. Вакуоль с пищей отделяется от глотки и перемещается в цитоплазме, где переваренные вещества переходят в клетку.|Tufelka shaklini saqlab turadi. Bir tomonida og‘iz chuqurchasi joylashgan. Mayda oziq zarralari undan hujayra og‘ziga o‘tadi. Oziqli vakuola halqumdan ajralib sitoplazmada siljiydi, hazm bo‘lgan moddalar esa hujayraga o‘tadi.",
+        "Непереваренные остатки выходят через определённый участок поверхности. Избыток воды собирают две сократительные вакуоли с радиальными канальцами. Эти структуры узнают по звёздчатой форме.|Hazm bo‘lmagan qoldiqlar sirtning muayyan joyidan chiqariladi. Ortiqcha suvni nursimon naychalari bor ikkita qisqaruvchi vakuola yig‘adi. Ularni yulduzsimon shaklidan tanish mumkin.",
+        "При поперечном делении одной инфузории образуются две. При конъюгации две особи временно соединяются и обмениваются наследственным материалом при участии малых ядер. Сразу после расхождения особей по-прежнему две.|Bitta infuzoriya ko‘ndalang bo‘linganda ikkita hosil bo‘ladi. Konyugatsiyada ikki individ vaqtincha birikib, kichik yadrolar ishtirokida irsiy material almashadi. Ular ajralgach, individlar soni avvalgidek ikkita bo‘ladi.",
+        "Плазмодий получает вещества от хозяина. У него нет ротовой впадины с ресничками, как у туфельки. Для практического сравнения нарисуй туфельку по описанию и обозначь контур, углубление сбоку и две звёздчатые вакуоли. По каждому признаку объясни одну функцию клетки.|Plazmodiy moddalarni xo‘jayindan oladi. Unda tufelkadagidek kiprikchali og‘iz chuqurchasi yo‘q. Amaliy taqqoslash uchun tufelkani tavsif asosida chizib, tana chizig‘i, yon chuqurcha va ikkita yulduzsimon vakuolani belgilab, har bir belgi orqali hujayraning bitta vazifasini tushuntir."
+      ],
+      "videos": {
+        "ru": {
+          "id": "7_r6yDLO_s0",
+          "title": "Класс инфузории. Инфузория туфелька.",
+          "channel": "Учебник вслух.",
+          "seconds": 467,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=7_r6yDLO_s0",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что создаёт поток воды, направляющий частицы пищи к ротовой впадине?|Oziq zarralarini og‘iz chuqurchasiga olib boruvchi suv oqimini nima hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Куда попадают частицы сразу после прохождения клеточного рта?|Zarralar hujayra og‘zidan o‘tgach darhol qayerga tushadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какое из двух ядер обеспечивает текущую работу растущей туфельки?|O‘sayotgan tufelkaning joriy faoliyatini ikki yadroning qaysi biri ta’minlaydi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой организм из параграфа зависит и от позвоночного хозяина, и от комара?|Paragrafdagi qaysi organizm ham umurtqali xo‘jayinga, ham chivinga bog‘liq?"
+        },
+        {
+          "correct": 1,
+          "text": "Что заменяет туфельке длинный жгутик эвглены при плавании?|Suzishda tufelkada evglenaning uzun xivchini vazifasini nima bajaradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой из изученных организмов получает питание внутри клеток хозяина?|O‘rganilgan organizmlardan qaysi biri xo‘jayin hujayralari ichida oziqlanadi?"
+        }
+      ]
+    },
+    "78": {
+      "grade": 7,
+      "source": 7,
+      "pages": "23-26",
+      "section": "III/6",
+      "intro": "Гидра прикрепляется к водному растению одним концом тела, а другим ловит мелких водных животных. Как она замечает прикосновение и согласует движения без головного мозга?|Gidra tanasining bir uchi bilan suv o‘simligiga yopishadi, ikkinchi uchi bilan mayda suv hayvonlarini tutadi. Bosh miyasi bo‘lmasa ham tegishni qanday sezadi va harakatlarini qanday muvofiqlashtiradi?",
+      "row": [
+        "Пресноводная гидра|Chuchuk suv gidrasi",
+        "Подошва|Tovon",
+        "Расширенный участок тела полипа на конце, противоположном рту|Polip tanasining og‘izga qarama-qarshi uchidagi kengaygan qism",
+        "Стрекательная клетка|Otiluvchi hujayra",
+        "Клетка с капсулой и свёрнутой внутри нитью для защиты и охоты|Himoya va ov uchun kapsulasida o‘ralgan ipi bor hujayra",
+        "Нервная сеть|Nerv to‘ri",
+        "Система связанных отростками клеток, распространяющая возбуждение по телу|O‘simtalari orqali bog‘langan hujayralardan iborat, qo‘zg‘alishni tana bo‘ylab tarqatadigan tizim",
+        "Почкование|Kurtaklanish",
+        "Бесполое размножение путём роста новой особи на теле родительской|Ona tanasida yangi individ o‘sishi orqali jinssiz ko‘payish"
+      ],
+      "body": [
+        "Щупальца расходятся вокруг рта. Через продольную ось гидры можно провести несколько плоскостей, каждая разделит тело на сходные половины. При такой лучевой симметрии животное может ловить добычу, приближающуюся с разных сторон.|Paypaslagichlar og‘iz atrofida joylashgan. Gidraning bo‘ylama o‘qi orqali tanani o‘xshash bo‘laklarga ajratuvchi bir nechta tekislik o‘tkazish mumkin. Bunday radial simmetriya turli tomondan kelgan o‘ljani tutishga mos.",
+        "Между наружным и внутренним слоями клеток лежит тонкая неклеточная прослойка. Наружные клетки защищают тело и обеспечивают движение. Внутренние выделяют в кишечную полость пищеварительные вещества, а мелкие частицы поглощают и переваривают внутри клеток. Остатки удаляются через рот.|Tashqi va ichki hujayra qavatlari orasida hujayrasiz yupqa qatlam bor. Tashqi hujayralar tanani himoya qiladi va harakatni ta’minlaydi. Ichki qavat hujayralari ichak bo‘shlig‘iga hazm moddalarini ajratadi, mayda zarralarni esa yutib, hujayra ichida hazm qiladi. Qoldiqlar og‘iz orqali chiqariladi.",
+        "При прикосновении возбуждение распространяется по нервным клеткам, сократительные волокна укорачиваются, и гидра сжимается. Это пример рефлекса. Восстановление утраченного щупальца происходит медленнее благодаря делению и специализации клеток. Такой процесс называют регенерацией.|Tegilganda qo‘zg‘alish nerv hujayralari bo‘ylab tarqaladi, qisqaruvchi tolalar kaltalashib, gidra yig‘iladi. Bu refleksga misol. Yo‘qolgan paypaslagich hujayralar bo‘linishi va ixtisoslashuvi hisobiga sekinroq tiklanadi. Bu jarayon regeneratsiya deyiladi.",
+        "Сравни две схемы. На одной вырост образует рот и щупальца, затем отделяется. На другой половые клетки сливаются и образуют зиготу с защитной оболочкой. В первом случае новый организм развивается из клеток тела, во втором — из оплодотворённой яйцеклетки.|Ikki sxemani solishtir. Birida o‘simtada og‘iz va paypaslagichlar rivojlanib, yosh gidra ajraladi. Ikkinchisida jinsiy hujayralar qo‘shilib, himoya qobiqli zigota hosil bo‘ladi. Birinchi holda yangi organizm tana hujayralaridan, ikkinchisida urug‘langan tuxum hujayradan rivojlanadi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "lY4R8z-KgX8",
+          "title": "Многообразие и значение кишечнополостных. Видеоурок 8. Биология 7 класс",
+          "channel": "Онлайн-Школа с 1 по 11 класс",
+          "seconds": 645,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=lY4R8z-KgX8",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Чем гидра удерживается на подводном листе?|Gidra suv ostidagi bargga nimasi bilan yopishadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая клетка щупальца при раздражении выбрасывает нить?|Paypaslagichdagi qaysi hujayra ta’sirlanganda ipini otadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что передаёт сигнал от места прикосновения к удалённым участкам тела гидры?|Gidra tanasining tegilgan joyidan uzoq qismlariga signalni nima uzatadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называется процесс, при котором на боку гидры вырастает маленькая гидра?|Gidraning yon tomonida kichik gidra o‘sib chiqishi qanday jarayon?"
+        },
+        {
+          "correct": 7,
+          "text": "Каким способом гидра даёт потомство без слияния половых клеток?|Gidra jinsiy hujayralar qo‘shilmasdan qaysi usulda nasl beradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая структура связывает восприятие раздражения с сокращением тела при рефлексе?|Refleksda ta’sirni sezish va tananing qisqarishini qaysi tuzilma bog‘laydi?"
+        }
+      ]
+    },
+    "79": {
+      "grade": 7,
+      "source": 7,
+      "pages": "27-30",
+      "section": "III/7",
+      "intro": "Медуза плывёт в толще воды, актиния сидит на камне, а кораллы образуют рифы. Какие черты строения позволяют узнать в них родственников гидры?|Meduza suv qatlamida suzadi, aktiniya toshda yashaydi, korallar esa rif hosil qiladi. Qaysi tuzilish belgilari ularning gidraga qarindoshligini ko‘rsatadi?",
+      "row": [
+        "Морские кишечнополостные|Dengiz bo‘shliqichlilari",
+        "Актиния|Aktiniya",
+        "Одиночный морской полип с венчиком щупалец и без твёрдого скелета|Qattiq skeleti bo‘lmagan, og‘zi atrofida paypaslagichlari bor yakka dengiz polipi",
+        "Медуза|Meduza",
+        "Свободноплавающая форма с телом в виде зонтика|Tanasi soyabonsimon erkin suzuvchi shakl",
+        "Колония|Koloniya",
+        "Группа соединённых полипов, возникших при неполном отделении потомков|Yosh poliplar to‘liq ajralmay qolishi natijasida paydo bo‘lgan o‘zaro bog‘liq poliplar guruhi",
+        "Коралловый риф|Korall rifi",
+        "Морское образование, основу которого составляют накопившиеся известковые скелеты полипов|Asosini poliplarning to‘plangan ohak skeletlari tashkil qiladigan dengiz tuzilmasi"
+      ],
+      "body": [
+        "У полипа рот обычно направлен от поверхности прикрепления к воде. У медузы он расположен снизу зонтика. Проведи мысленную ось через рот каждой формы. Вокруг неё лучами расположены части тела, а щупальца снабжены стрекательными клетками.|Polip og‘zi odatda birikkan yuzadan suv tomonga qaragan. Meduzada u soyabonning pastida joylashgan. Har ikki shakl og‘zi orqali xayoliy o‘q o‘tkaz. Tana qismlari uning atrofida radial joylashgan, paypaslagichlarda esa otiluvchi hujayralar bor.",
+        "Между двумя клеточными слоями медузы находится толстая студенистая прослойка. Когда край зонтика сокращается, вода выталкивается в одну сторону, а тело движется в другую. При расслаблении под зонтик снова поступает вода.|Meduzaning ikki hujayra qavati orasida qalin dildiroq qatlam bor. Soyabon cheti qisqarganda suv bir tomonga otiladi, tana esa qarama-qarshi tomonga siljiydi. Bo‘shashganda soyabon ostiga yana suv kiradi.",
+        "При почковании рифообразующих кораллов дочерние полипы остаются рядом с родительскими. Каждый откладывает известковый скелет. После гибели старых полипов их скелеты сохраняются, а на поверхности растут новые поколения. Так маленькие животные изменяют рельеф дна.|Rif hosil qiluvchi korallarda kurtaklanishdan paydo bo‘lgan yosh poliplar ona polip yonida qoladi. Har biri ohak skelet hosil qiladi. Eski poliplar nobud bo‘lgach, skeletlari saqlanib, ustida yangi avlodlar o‘sadi. Shu tarzda mayda hayvonlar dengiz tubi relyefini o‘zgartiradi.",
+        "Составь схему рифа в разрезе. Сверху отметь живые полипы, под ними — скелеты прошлых поколений. Если риф кольцом окружает лагуну, его называют атоллом. Различай живую группу животных и созданное многими поколениями сооружение.|Rif kesimini chizib, yuqorida tirik poliplarni, pastda avvalgi avlodlar skeletlarini belgilab chiq. Lagunani halqa kabi o‘ragan rif atoll deyiladi. Tirik hayvonlar guruhi bilan ko‘p avlod hosil qilgan tuzilmani farqla."
+      ],
+      "videos": {
+        "ru": {
+          "id": "mn3ROeptJjY",
+          "title": "Тип Кишечнополостные  Морские Кишечнополостные | Биология 7 класс # 11| Инфоурок",
+          "channel": "ИНФОУРОК",
+          "seconds": 572,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=mn3ROeptJjY",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой одиночный полип напоминает цветок и может медленно перемещаться на подошве?|Qaysi yakka polip gulga o‘xshaydi va tovoni yordamida sekin siljiy oladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Кто перемещается, выталкивая воду из-под колокола?|Qaysi hayvon qo‘ng‘iroqsimon tanasi ostidan suv chiqarib harakatlanadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Как называется живое объединение коралловых полипов на общей основе?|Umumiy asosdagi tirik korall poliplari birlashmasi nima deyiladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что за многие поколения вырастает у тропического берега из скелетов кораллов?|Tropik sohil yaqinida ko‘p avlodlar davomida korall skeletlaridan nima o‘sib chiqadi?"
+        },
+        {
+          "correct": 3,
+          "text": "У какой формы особенно развита студенистая прослойка и рот находится снизу зонтика?|Qaysi shaklda dildiroq qatlam ayniqsa rivojlangan va og‘iz soyabon ostida joylashgan?"
+        },
+        {
+          "correct": 7,
+          "text": "К какому образованию относится атолл, окружающий лагуну?|Lagunani o‘rab turgan atoll qaysi tuzilma turiga kiradi?"
+        }
+      ]
+    },
+    "80": {
+      "grade": 7,
+      "source": 7,
+      "pages": "31-34",
+      "section": "IV/8",
+      "intro": "У планарии можно различить передний и задний концы, спинную и брюшную стороны. Как такой план строения связан с поиском добычи на дне водоёма?|Planariyaning old va orqa uchlari, orqa va qorin tomonlari farqlanadi. Bunday tuzilish suv tubida o‘lja izlash bilan qanday bog‘liq?",
+      "row": [
+        "Ресничные черви. Белая планария|Kiprikli chuvalchanglar. Oq planariya",
+        "Двусторонняя симметрия|Ikki tomonlama simmetriya",
+        "Расположение частей тела, при котором одна плоскость делит тело на зеркально сходные правую и левую половины|Tana qismlarining faqat bitta tekislik o‘ng va chap tomonni ko‘zgudagi aksdek ajrata oladigan joylashuvi",
+        "Ресничный эпителий|Kiprikli epiteliy",
+        "Покров из клеток с подвижными короткими выростами|Harakatchan kalta o‘simtali hujayralardan iborat qoplama",
+        "Глотка|Halqum",
+        "Мускулистый отдел пищеварительной системы, способный выдвигаться через рот|Hazm tizimining og‘iz orqali tashqariga chiqadigan muskulli bo‘limi",
+        "Разветвлённый кишечник|Shoxlangan ichak",
+        "Система слепо заканчивающихся пищеварительных ветвей, проникающих в разные части тела|Tananing turli qismlariga kirib boradigan, uchi berk hazm tarmoqlari tizimi"
+      ],
+      "body": [
+        "У переднего конца расположены два глазка и чувствительные боковые выросты. Сигналы поступают к парным нервным узлам. От них вдоль тела идут нервные стволы с поперечными перемычками. Такая связь помогает согласованно менять направление движения.|Oldingi uchida ikkita ko‘zcha va sezgir yon o‘simtalar bor. Signallar juft nerv tugunlariga boradi. Ulardan tana bo‘ylab ko‘ndalang tutashgan nerv tolalari tutamlari ketadi. Bu bog‘lanish harakat yo‘nalishini uyg‘un o‘zgartirishga yordam beradi.",
+        "Планария скользит благодаря ресничкам, а мышцы позволяют телу изгибаться и укорачиваться. Рот открывается примерно посередине брюшной стороны. Через него пища попадает в глотку, затем в кишечник. Через то же отверстие выходят непереваренные остатки.|Planariya kiprikchalari yordamida sirpanadi, muskullari esa tanani egib qisqartiradi. Og‘iz qorin tomonining taxminan o‘rtasida ochiladi. Oziq undan halqumga, keyin ichakka o‘tadi. Hazm bo‘lmagan qoldiqlar ham shu teshikdan chiqadi.",
+        "Кислород поступает через поверхность тонкого тела. Избыток воды выводят разветвлённые канальцы, в начале которых работают клетки с пучком ресничек. Канальцы открываются наружу, а ветви кишечника заканчиваются слепо. Это способ различить их.|Kislorod yupqa tana yuzasidan kiradi. Ortiqcha suvni boshlanishida bir tutam kiprikchali hujayralari bor shoxlangan naychalar chiqaradi. Naychalar tashqariga ochiladi, ichak shoxlari esa berk tugaydi. Ularni shu belgidan ajratish mumkin.",
+        "У одной особи формируются и яйцеклетки, и сперматозоиды. Такое животное называют гермафродитом. Из яиц в защитном коконе выходят молодые планарии. Нарисуй планарию и отметь глазки, рот и ветви кишечника, чтобы показать, где животное воспринимает раздражение, захватывает пищу и переваривает её.|Bir individda tuxum hujayralar ham, spermatozoidlar ham yetiladi. Bunday hayvon germafrodit deyiladi. Himoya pillasidagi tuxumlardan yosh planariyalar chiqadi. Hayvon ta’sirni qayerda sezishi, oziqni tutishi va hazm qilishini ko‘rsatish uchun planariyani chizib, ko‘zchalar, og‘iz va ichak shoxlarini belgila."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой тип симметрии отличает планарию от лучисто устроенной гидры?|Planariyani radial tuzilgan gidradan qaysi simmetriya turi ajratadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какая ткань обеспечивает плавное скольжение планарии по слизи?|Planariyaning shilimshiq ustida ravon sirpanishini qaysi to‘qima ta’minlaydi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой орган планария выдвигает с брюшной стороны при захвате пищи?|Planariya oziq tutganda qorin tomonidan qaysi organini chiqaradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что приближает перевариваемую пищу к тканям при отсутствии кровеносной системы?|Qon aylanish tizimi bo‘lmaganda hazm bo‘layotgan oziqni to‘qimalarga nima yaqinlashtiradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой отдел соединяет ротовое отверстие с кишечником планарии?|Planariyaning og‘iz teshigini ichak bilan qaysi bo‘lim bog‘laydi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что в пищеварительной системе узнают по трём главным ветвям с боковыми ответвлениями?|Hazm tizimida uchta yirik va ko‘plab yon shoxlardan qaysi organni aniqlash mumkin?"
+        }
+      ]
+    },
+    "81": {
+      "grade": 7,
+      "source": 7,
+      "pages": "34-38",
+      "section": "IV/9",
+      "intro": "Печёночный сосальщик и бычий цепень относятся к плоским червям. Один переваривает пищу в кишечнике, у другого кишечника нет. Как объяснить различие?|Jigar qurti va qoramol tasmasimon chuvalchangi yassi chuvalchanglarga kiradi. Biri oziqni ichagida hazm qiladi, ikkinchisida ichak yo‘q. Farqni qanday tushuntirish mumkin?",
+      "row": [
+        "Сосальщики и ленточные черви|So‘rg‘ichlilar va tasmasimon chuvalchanglar",
+        "Печёночный сосальщик|Jigar qurti",
+        "Листовидный плоский червь с ротовой и брюшной присосками и разветвлённым кишечником|Og‘iz va qorin so‘rg‘ichlari hamda shoxlangan ichagi bor bargsimon yassi chuvalchang",
+        "Бычий цепень|Qoramol tasmasimon chuvalchangi",
+        "Ленточный червь с головкой без крючьев и длинной цепью члеников|Ilmoqsiz boshcha va uzun bo‘g‘imlar zanjiriga ega tasmasimon chuvalchang",
+        "Промежуточный хозяин|Oraliq xo‘jayin",
+        "Организм, в котором проходит личиночная стадия или бесполая часть цикла паразита|Parazitning lichinkalik yoki jinssiz rivojlanish davri o‘tadigan organizm",
+        "Окончательный хозяин|Asosiy xo‘jayin",
+        "Организм, в котором паразит достигает половой зрелости или размножается половым путём|Parazit jinsiy voyaga yetadigan yoki jinsiy ko‘payadigan organizm"
+      ],
+      "body": [
+        "У сосальщика ротовая присоска окружает вход в глотку. Брюшная удерживает тело на месте. Питательные вещества после переваривания распределяются благодаря ветвям кишечника. Обе присоски участвуют в прикреплении, но рот есть только в одной.|Jigar qurtining og‘iz so‘rg‘ichi halqumga kirish joyini o‘raydi. Qorin so‘rg‘ichi tanani tutib turadi. Hazmdan keyin moddalar ichak shoxlari yordamida tarqaladi. Ikkala so‘rg‘ich ham yopishishga xizmat qiladi, ammo faqat bittasida og‘iz bor.",
+        "У цепня головка служит для прикрепления. За ней расположена шейка, где формируются новые членики. Через покров поступают уже расщеплённые хозяином вещества. Длинное плоское тело обеспечивает большую площадь всасывания.|Tasmasimon chuvalchangning boshchasi yopishishga xizmat qiladi. Undan keyingi bo‘yin qismida yangi bo‘g‘imlar hosil bo‘ladi. Xo‘jayin hazm qilgan moddalar tana qoplami orqali so‘riladi. Uzun yassi tana katta so‘rish yuzasini ta’minlaydi.",
+        "У сосальщика личиночные стадии связаны с пресноводным моллюском, а взрослый червь живёт, например, у овцы. У бычьего цепня личиночная стадия в мышцах скота называется финной. Взрослая форма живёт у человека. Роль хозяина определяют по стадии паразита.|Jigar qurtining lichinkalik davrlari chuchuk suv shillig‘i bilan bog‘liq, voyaga yetgan qurt esa masalan, qo‘yda yashaydi. Qoramol tasmasimon chuvalchangining mol muskullaridagi lichinkasi finna deyiladi. Voyaga yetgan shakli odamda yashaydi. Xo‘jayin vazifasi parazit bosqichiga qarab aniqlanadi.",
+        "Нарисуй две колонки для сравнения. В первой отметь листовидное тело и кишечные ветви, во второй — членики и всасывающую поверхность. Общий признак обеих колонок — органы прикрепления. Их наличие само по себе не определяет способ питания.|Taqqoslash uchun ikki ustun chiz. Birinchisida bargsimon tana va ichak shoxlarini, ikkinchisida bo‘g‘imlar va so‘ruvchi yuzani qayd et. Ikki ustunning umumiy belgisi yopishish organlaridir. Faqat ularning mavjudligiga qarab oziqlanish usulini aniqlab bo‘lmaydi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "4MJaBX8kQkU",
+          "title": "15. Разнообразие плоских червей: сосальщики и цепни. Биология 7 класс - Константинов.",
+          "channel": "Краткий док",
+          "seconds": 330,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=4MJaBX8kQkU",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какой червь из двух изученных сохраняет кишечник и живёт в желчных протоках?|O‘rganilgan ikki chuvalchangdan qaysi birida ichak saqlangan va u o‘t yo‘llarida yashaydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой червь с четырьмя присосками на головке получает пищу всей поверхностью тела?|Boshchasida to‘rtta so‘rg‘ichi bor qaysi chuvalchang oziqni butun tana yuzasi bilan oladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую роль в развитии бычьего цепня играет крупный рогатый скот?|Qoramol tasmasimon chuvalchangining rivojlanishida qoramol qanday o‘rin tutadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Как называют человека по отношению к взрослому бычьему цепню в его кишечнике?|Ichagida voyaga yetgan qoramol tasmasimon chuvalchangi bo‘lgan odam qanday xo‘jayin hisoblanadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какую роль для печёночного сосальщика выполняет пресноводный моллюск?|Chuchuk suv shillig‘i jigar qurti uchun qanday xo‘jayin?"
+        },
+        {
+          "correct": 7,
+          "text": "Какую роль играет овца, если в ней живёт половозрелый сосальщик?|Jinsiy voyaga yetgan jigar qurti yashaydigan qo‘y qanday xo‘jayin hisoblanadi?"
+        }
+      ]
+    },
+    "82": {
+      "grade": 7,
+      "source": 7,
+      "pages": "38-41",
+      "section": "IV/10",
+      "intro": "Сравни поперечные срезы планарии и аскариды. У первой тело уплощено, у второй почти круглое. Какие различия во внутреннем строении видны на этих срезах?|Planariya va askaridaning ko‘ndalang kesimlarini solishtir. Birinchisining tanasi yassi, ikkinchisiniki deyarli doira shaklida. Kesimda ichki tuzilishning qanday farqlari ko‘rinadi?",
+      "row": [
+        "Круглые черви. Человеческая аскарида|To‘garak chuvalchanglar. Odam askaridasi",
+        "Кутикула|Kutikula",
+        "Плотный наружный неклеточный покров, образованный клетками под ним|Ostidagi hujayralar hosil qiladigan zich hujayrasiz tashqi qoplam",
+        "Первичная полость тела|Birlamchi tana bo‘shlig‘i",
+        "Заполненное жидкостью пространство между стенкой тела и внутренними органами без собственной сплошной эпителиальной выстилки|Tana devori va ichki organlar orasidagi suyuqlik bilan to‘lgan, yaxlit epiteliy qoplamasi bo‘lmagan joy",
+        "Продольные мышцы|Bo‘ylama muskullar",
+        "Сократительные волокна, идущие вдоль длинной оси тела|Tananing uzun o‘qi bo‘ylab yo‘nalgan qisqaruvchi tolalar",
+        "Сквозной кишечник|Ikki uchi ochiq ichak",
+        "Пищеварительный канал с отдельными входным и выходным отверстиями|Kirish va chiqish teshiklari alohida bo‘lgan hazm yo‘li"
+      ],
+      "body": [
+        "Под кутикулой лежит слой клеток и продольная мускулатура. Жидкость полости тела почти не сжимается. Когда мышцы одной стороны укорачиваются, противоположная сторона растягивается. При смене сокращающейся стороны меняется направление изгиба.|Kutikula ostida hujayralar qavati va bo‘ylama muskullar yotadi. Tana bo‘shlig‘i suyuqligi deyarli siqilmaydi. Bir tomondagi muskullar qisqarganda qarama-qarshi tomon cho‘ziladi. Qisqarayotgan tomon almashsa, egilish yo‘nalishi o‘zgaradi.",
+        "Пища движется от рта через глотку по кишечнику к заднему отверстию. Продукты обмена клеток поступают в выделительные каналы. Различай два процесса. Непереваренная пища остаётся в просвете кишечника, а отходы обмена образуются в клетках.|Oziq og‘izdan halqum orqali ichak bo‘ylab orqa chiqaruv teshigiga boradi. Hujayralardagi almashinuv mahsulotlari ayirish naylariga o‘tadi. Ikki jarayonni farqla. Hazm bo‘lmagan oziq ichak ichida qoladi, almashinuv chiqindilari esa hujayralarda hosil bo‘ladi.",
+        "Самец и самка — разные особи. У самца задний конец изогнут. В цикле аскариды нет промежуточного хозяина. Яйца проходят часть развития во внешней среде, а личинки в организме перемещаются между органами до созревания в кишечнике.|Erkak va urg‘ochi alohida individlardir. Erkagining keyingi uchi egilgan. Askarida rivojlanishida oraliq xo‘jayin yo‘q. Tuxumlar rivojlanishining bir qismi tashqi muhitda o‘tadi. Organizmda lichinkalar ichakda voyaga yetguncha organlar orasida ko‘chadi.",
+        "На поперечном срезе обозначь две границы. Снаружи тело ограничивает кутикула, внутри стенка кишечника отделяет пищу от полостной жидкости. Так можно отличить полость тела от просвета органа.|Ko‘ndalang kesimda ikkita chegarani belgila. Tashqarida tanani kutikula chegaralaydi, ichkarida ichak devori oziqni tana bo‘shlig‘i suyuqligidan ajratadi. Tana bo‘shlig‘i bilan organ ichini shunday farqlash mumkin."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что первым встретится при движении от внешней среды вглубь тела аскариды?|Tashqi muhitdan askarida tanasi ichiga qarab yurilganda birinchi nima uchraydi?"
+        },
+        {
+          "correct": 3,
+          "text": "Где у аскариды находится жидкость, служащая опорой для работы мышц?|Askaridada muskullar faoliyatiga tayanch bo‘ladigan suyuqlik qayerda joylashgan?"
+        },
+        {
+          "correct": 5,
+          "text": "Что поочерёдно сокращается на разных сторонах тела и вызывает изгибы аскариды?|Tananing turli tomonlarida navbat bilan qisqarib, askaridani nima egadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой признак пищеварительной системы позволяет остаткам пищи выходить отдельно от места её поступления?|Hazm tizimining qaysi belgisi oziq qoldiqlari kirish joyidan boshqa teshik orqali chiqishiga imkon beradi?"
+        },
+        {
+          "correct": 3,
+          "text": "Что на срезе окружает кишечник снаружи и содержит другие внутренние органы?|Kesimda ichakni tashqaridan o‘rab, boshqa ichki organlarni ham o‘z ichiga olgan joy qaysi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая особенность кишечника отличает аскариду от планарии с единственным пищеварительным отверстием?|Askaridani bitta hazm teshikli planariyadan ichakning qaysi xususiyati ajratadi?"
+        }
+      ]
+    },
+    "83": {
+      "grade": 7,
+      "source": 7,
+      "pages": "41-44",
+      "section": "IV/11",
+      "intro": "Паразитические черви живут не только в животных. Некоторые поражают корни растений. Сравним форму тела, органы прикрепления и место обитания четырёх видов.|Parazit chuvalchanglar faqat hayvonlarda yashamaydi. Ayrimlari o‘simlik ildizlarini zararlaydi. To‘rt turning tana shakli, yopishish organlari va yashash joyini solishtiramiz.",
+      "row": [
+        "Разнообразие паразитических червей|Parazit chuvalchanglarning xilma-xilligi",
+        "Эхинококк|Exinokokk",
+        "Мелкий ленточный червь, взрослая форма которого обитает в кишечнике псовых|Voyaga yetgan shakli itsimonlar ichagida yashaydigan mayda tasmasimon chuvalchang",
+        "Свиной цепень|Cho‘chqa tasmasimon chuvalchangi",
+        "Длинный ленточный червь с присосками и венчиком крючьев на головке, обычный промежуточный хозяин которого — свинья|Boshchasida so‘rg‘ichlar va halqa bo‘lib joylashgan ilmoqlari bor, odatdagi oraliq xo‘jayini cho‘chqa bo‘lgan uzun tasmasimon chuvalchang",
+        "Острица|Bolalar gijjasi",
+        "Небольшой круглый червь кишечника человека с заострённым задним концом у самки|Odam ichagida yashovchi, urg‘ochisining orqa uchi o‘tkir mayda to‘garak chuvalchang",
+        "Галловая нематода|Bo‘rtma nematodasi",
+        "Паразитический круглый червь, вызывающий разрастание тканей корня|Ildiz to‘qimalarining o‘sib bo‘rtishiga sabab bo‘ladigan parazit to‘garak chuvalchang"
+      ],
+      "body": [
+        "Сначала определи общий план строения. У ленточных червей плоское тело состоит из члеников, а питательные вещества всасываются через покров. У нематод тело не поделено на членики, есть пищеварительный канал. Паразитизм встречается в обеих группах.|Avval umumiy tuzilishni aniqlang. Tasmasimon chuvalchanglarning yassi tanasi bo‘g‘imlardan iborat, oziq moddalar qoplam orqali so‘riladi. Nematodalarning tanasi bo‘g‘imlarga bo‘linmagan, hazm yo‘li mavjud. Ikkala guruhda ham parazitlar bor.",
+        "У эхинококка взрослый червь и личинка различаются по строению и месту обитания. Взрослая особь прикреплена в кишечнике окончательного хозяина. В тканях промежуточного хозяина развивается пузырчатая стадия. Сравнивать длину взрослых червей и размер личиночных пузырей как один признак нельзя.|Exinokokkning voyaga yetgan shakli va lichinkasi tuzilishi hamda yashash joyi bilan farqlanadi. Voyaga yetgan individ asosiy xo‘jayin ichagiga yopishadi. Oraliq xo‘jayin to‘qimalarida pufakli bosqich rivojlanadi. Voyaga yetgan qurt uzunligi bilan lichinka pufagi hajmini bitta belgi deb solishtirib bo‘lmaydi.",
+        "У растений разрастание поражённых тканей меняет строение корня. В результате к побегам может поступать меньше воды и минеральных веществ. Так воздействие на один орган отражается на росте всего растения.|O‘simlikda zararlangan to‘qimalar o‘sib, ildiz tuzilishini o‘zgartiradi. Natijada novdalarga kamroq suv va mineral moddalar yetib borishi mumkin. Bir organga ta’sir butun o‘simlikning o‘sishida aks etadi.",
+        "Составь таблицу с графами «форма тела», «хозяин» и «стадия». Взрослых острицу и свиного цепня объединяет место обитания, а острицу и галловую нематоду — план строения. Поэтому место обитания само по себе не доказывает родство.|«Tana shakli», «xo‘jayin» va «bosqich» ustunlari bilan jadval tuz. Voyaga yetgan bolalar gijjasi va cho‘chqa tasmasimon chuvalchangini yashash joyi, bolalar gijjasi va bo‘rtma nematodasini esa tana tuzilishi birlashtiradi. Demak, yashash joyining o‘zi qarindoshlikni isbotlamaydi."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "У какого червя взрослое тело состоит всего из нескольких члеников, а личинка образует пузырь во внутренних органах?|Qaysi chuvalchangning voyaga yetgan tanasi bir nechta bo‘g‘imdan iborat, lichinkasi esa ichki organlarda pufak hosil qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой длинный цепень отличается от бычьего крючьями на головке?|Qaysi uzun tasmasimon chuvalchang qoramol tasmasimon chuvalchangidan boshchasidagi ilmoqlari bilan farq qiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какой из четырёх видов относится к круглым червям и живёт в кишечнике человека?|To‘rt turdan qaysi biri to‘garak chuvalchang bo‘lib, odam ichagida yashaydi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой из этих червей связан с образованием вздутий на корнях хлопчатника?|G‘o‘za ildizlarida bo‘rtmalar paydo bo‘lishi qaysi chuvalchang bilan bog‘liq?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой паразит может нарушить снабжение листьев водой через повреждение корня?|Qaysi parazit ildizni zararlab, barglarning suv bilan ta’minlanishini buzishi mumkin?"
+        },
+        {
+          "correct": 1,
+          "text": "Для какого из перечисленных ленточных червей собака служит окончательным хозяином?|Sanab o‘tilgan tasmasimon chuvalchanglarning qaysi biri uchun it asosiy xo‘jayin hisoblanadi?"
+        }
+      ]
+    },
+    "84": {
+      "grade": 7,
+      "source": 7,
+      "pages": "45-48",
+      "section": "V/12",
+      "intro": "Передняя часть червя то вытягивается и становится тонкой, то укорачивается и утолщается. Как эти изменения продвигают всё тело вперёд, если ног у червя нет?|Chuvalchang tanasining old qismi goh cho‘zilib ingichkalashadi, goh qisqarib yo‘g‘onlashadi. Oyoqlari bo‘lmasa ham bu o‘zgarishlar butun tanani qanday oldinga siljitadi?",
+      "row": [
+        "Дождевой червь. Движение, нервная система и развитие|Yomg‘ir chuvalchangining harakati, nerv sistemasi va rivojlanishi",
+        "Щетинки|Tuklar",
+        "Короткие упругие выросты, которыми червь цепляется за неровности грунта|Chuvalchang tuproq notekisliklariga tayanadigan kalta qayishqoq o‘simtalar",
+        "Кольцевые мышцы|Halqa muskullar",
+        "Волокна, опоясывающие сегмент и уменьшающие его диаметр при сокращении|Bo‘g‘imni o‘rab, qisqarganda uning diametrini kichraytiradigan tolalar",
+        "Продольные мышцы|Bo‘ylama muskullar",
+        "Волокна вдоль тела, при сокращении которых сегмент становится короче и толще|Tana bo‘ylab joylashgan, qisqarganda bo‘g‘imni kaltalashtirib yo‘g‘onlashtiradigan tolalar",
+        "Поясок|Belbog‘",
+        "Утолщение покрова нескольких соседних сегментов, выделяющее материал для кокона|Pilla moddasini ajratuvchi bir necha qo‘shni bo‘g‘im qoplamining yo‘g‘onlashgan qismi"
+      ],
+      "body": [
+        "Поперечные бороздки снаружи обозначают границы сегментов. Внутренние перегородки делят заполненную жидкостью полость на участки. Жидкость почти не сжимается, поэтому при уменьшении диаметра сегмент удлиняется. Смена формы соседних сегментов создаёт волну движения.|Tashqi ko‘ndalang egatlar bo‘g‘im chegaralarini bildiradi. Ichki to‘siqlar suyuqlik bilan to‘lgan bo‘shliqni qismlarga ajratadi. Suyuqlik deyarli siqilmagani uchun diametr kichrayganda bo‘g‘im uzayadi. Qo‘shni bo‘g‘imlar shaklining o‘zgarishi harakat to‘lqinini hosil qiladi.",
+        "Чувствительные клетки кожи воспринимают прикосновение. По нервам сигнал достигает узлов брюшной нервной цепочки, откуда команды поступают к мышцам. Быстрое отдёргивание тела — рефлекс. В передней части тела нервные узлы соединены вокруг глотки.|Teridagi sezgir hujayralar tegishni sezadi. Signal nervlar orqali qorin nerv zanjiri tugunlariga yetadi, ulardan muskullarga buyruq boradi. Tananing tez tortilishi refleksdir. Oldingi qismda nerv tugunlari halqum atrofida tutashgan.",
+        "У одной особи есть мужские и женские органы. Два червя обмениваются половыми клетками. Из выделений пояска образуется оболочка кокона, где происходит оплодотворение и развиваются зародыши. Молодой червь похож на взрослого, личиночной стадии нет.|Bir individda erkaklik va urg‘ochilik organlari bor. Ikki chuvalchang o‘zaro jinsiy hujayralar almashadi. Belbog‘ ajratmalaridan pilla qobig‘i hosil bo‘ladi. Pillada urug‘lanish va murtak rivojlanishi yuz beradi. Yosh chuvalchang voyaga yetganiga o‘xshaydi, lichinkalik davri yo‘q.",
+        "Практикум (стр. 52). Изобрази два состояния одного сегмента как длинный узкий и короткий широкий прямоугольники. Подпиши работающие мышцы. Объясни, почему по гладкому стеклу червь движется хуже, чем по шероховатой почве. Для продвижения вместе с сокращением нужна опора для щетинок.|Amaliy ish (52-bet). Bir bo‘g‘imning ikki holatini uzun tor va kalta keng to‘rtburchak shaklida chiz. Ishlayotgan muskullarni yoz. Nega chuvalchang silliq oynada g‘adir-budur tuproqdagidan qiyinroq yurishini tushuntir. Siljish uchun qisqarish bilan birga tuklarga tayanch ham kerak."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Что мешает задней части тела скользить назад при вытягивании переднего конца?|Oldingi uchi cho‘zilganda orqa qismining orqaga sirpanishiga nima to‘sqinlik qiladi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какие мышцы сокращаются, когда передние сегменты становятся длиннее и тоньше?|Oldingi bo‘g‘imlar uzayib ingichkalashganda qaysi muskullar qisqaradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что подтягивает заднюю часть тела к закреплённому переднему концу?|Orqa qismni mahkamlangan oldingi uchga qaysi muskullar tortadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какое утолщение ближе к переднему концу заметно у половозрелого червя?|Voyaga yetgan chuvalchangning oldingi uchiga yaqin qaysi yo‘g‘onlashgan qism ko‘rinadi?"
+        },
+        {
+          "correct": 1,
+          "text": "Каким структурам особенно трудно найти опору на гладком стекле?|Silliq oynada aynan qaysi tuzilmalar tayanch topishda qiynaladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какая часть тела участвует в образовании защитной оболочки для развивающихся зародышей?|Rivojlanayotgan murtaklarga himoya qobig‘i hosil qilishda tananing qaysi qismi qatnashadi?"
+        }
+      ]
+    },
+    "85": {
+      "grade": 7,
+      "source": 7,
+      "pages": "48-52",
+      "section": "V/13",
+      "intro": "Пища проходит через червя вместе с частицами почвы. Проследим, где она измельчается, как питательные вещества достигают мышц и почему ходы червя полезны корням.|Oziq tuproq zarralari bilan chuvalchang tanasidan o‘tadi. U qayerda maydalanishi, oziq moddalar muskullarga qanday yetishi va chuvalchang yo‘llari ildizlarga nega foydali ekanini kuzatamiz.",
+      "row": [
+        "Внутреннее строение и роль кольчатых червей|Halqali chuvalchanglarning ichki tuzilishi va ahamiyati",
+        "Зоб|Jig‘ildon",
+        "Расширение пищевода для временного накопления пищи|Qizilo‘ngachning oziq vaqtincha to‘planadigan kengaygan qismi",
+        "Мускулистый желудок|Muskulli oshqozon",
+        "Плотный отдел пищеварительного тракта, перетирающий пищевые частицы|Hazm yo‘lining oziq zarralarini ezib maydalaydigan qalin devorli qismi",
+        "Замкнутая кровеносная система|Yopiq qon aylanish tizimi",
+        "Сеть, в которой кровь на всём пути остаётся внутри сосудов|Qon butun yo‘l davomida tomirlar ichida qoladigan tarmoq",
+        "Выделительная трубочка|Ayirish naychasi",
+        "Канал с ресничной воронкой, отводящий продукты обмена через пору наружу|Almashinuv mahsulotlarini teshik orqali tashqariga olib chiqadigan kiprikli voronkali kanal"
+      ],
+      "body": [
+        "Рот, глотка и пищевод ведут к зобу. Из него пища поступает в желудок и далее в кишечник. После расщепления пищи питательные вещества всасываются через стенку кишечника, а непереваренный материал выходит через анальное отверстие.|Og‘iz, halqum va qizilo‘ngach jig‘ildonga olib boradi. Undan oziq oshqozonga, keyin ichakka o‘tadi. Oziq parchalangach, moddalar ichak devori orqali so‘riladi, hazm bo‘lmagan qism anal teshigidan chiqadi.",
+        "Кислород растворяется в тонкой плёнке влаги на коже и проникает в капилляры. По спинному сосуду кровь движется вперёд, по брюшному — назад. Сокращения кольцевых сосудов вокруг пищевода поддерживают движение крови. Высыхание кожи затрудняет поступление кислорода.|Kislorod teri ustidagi yupqa nam qatlamda erib, kapillarlarga o‘tadi. Orqa tomirda qon oldinga, qorin tomirida orqaga oqadi. Qizilo‘ngach atrofidagi halqa tomirlar qisqarishi qon harakatini ta’minlaydi. Teri qurisa, kislorod kirishi qiyinlashadi.",
+        "В большинстве сегментов повторяются парные органы выделения. Реснички направляют жидкость в воронку, затем по канальцу выводятся продукты обмена. В отличие от них непереваренные остатки движутся по кишечнику. Это два отдельных пути.|Ko‘pchilik bo‘g‘imlarda juft ayirish organlari takrorlanadi. Kiprikchalar suyuqlikni voronkaga yo‘naltiradi, keyin naycha orqali almashinuv mahsulotlari chiqariladi. Hazm bo‘lmagan qoldiqlar esa ichak bo‘ylab siljiydi. Bu ikki alohida yo‘ldir.",
+        "Сравни почвенного червя и морскую нереиду. У первого короткие щетинки упираются в грунт, у второй боковые выросты с многочисленными щетинками помогают плавать. Зарисуй ход червя рядом с корнем. По такому ходу в почву проникают воздух и вода, а переработанные растительные остатки перемешиваются с почвой.|Tuproq chuvalchangi va dengiz nereidasini solishtir. Birinchisining kalta tuklari tuproqqa tayanadi, ikkinchisining ko‘p tukli yon o‘simtalari suzishga yordam beradi. Ildiz yonida chuvalchang yo‘lini chiz. Bunday yo‘ldan tuproqqa havo va suv kiradi, qayta ishlangan o‘simlik qoldiqlari tuproq bilan aralashadi."
+      ],
+      "videos": {},
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Где задерживается пища непосредственно перед мускулистым желудком?|Oziq muskulli oshqozonga o‘tishdan oldin qayerda to‘planadi?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой орган после зоба механически обрабатывает растительные остатки?|Jig‘ildondan keyin o‘simlik qoldiqlariga qaysi organ mexanik ishlov beradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что связывает сосуды кожи, кишечника и мышц в единый путь переноса веществ?|Teri, ichak va muskul tomirlarini moddalar tashiladigan yagona yo‘lga nima birlashtiradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Куда из полости тела вместе с жидкостью поступают растворённые отходы?|Tana bo‘shlig‘idan suyuqlik bilan erigan chiqindilar qayerga o‘tadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая система доставляет поглощённый кожей кислород к удалённым тканям?|Teri orqali kirgan kislorodni uzoqdagi to‘qimalarga qaysi tizim yetkazadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Что начинается в полости тела воронкой и заканчивается порой на коже?|Tana bo‘shlig‘ida voronkadan boshlanib teridagi teshik bilan tugaydigan tuzilma nima?"
+        }
+      ]
+    },
+    "86": {
+      "grade": 7,
+      "source": 7,
+      "pages": "53-56",
+      "section": "VI/14",
+      "intro": "Прудовик ползёт по подводному листу, но время от времени поднимается к поверхности. Как связаны его движения с питанием и дыханием?|Chuchuk suv shillig‘i suv ostidagi bargda o‘rmalaydi, ammo vaqti-vaqti bilan suv yuzasiga ko‘tariladi. Uning harakati oziqlanish va nafas olish bilan qanday bog‘liq?",
+      "row": [
+        "Брюхоногие моллюски. Прудовик|Qorinoyoqli mollyuskalar. Chuchuk suv shillig‘i",
+        "Мантия|Mantiya",
+        "Складка покрова туловища, выделяющая вещество раковины|Tana qoplamining chig‘anoq moddasini ajratadigan burmasi",
+        "Мускулистая нога|Muskulli oyoq",
+        "Широкая брюшная часть тела, сокращения которой перемещают улитку|Tananing qisqarib shilliqni siljitadigan keng qorin qismi",
+        "Тёрка|Qirg‘ich",
+        "Лента с рядами мелких зубчиков в глотке моллюска|Mollyuska halqumidagi mayda tishchalar qatoridan iborat tasma",
+        "Лёгкое|O‘pka",
+        "Приспособленная для воздушного дыхания полость с густой сетью сосудов в стенке|Devori qon tomirlariga boy, havodan nafas olishga moslashgan bo‘shliq"
+      ],
+      "body": [
+        "У прудовика различают голову, туловище и ногу. На голове одна пара щупалец, у их основания находятся глаза. Туловище скрыто в спирально закрученной раковине. Волны сокращений ноги распространяются по подошве, а слизь облегчает скольжение.|Suv shillig‘ida bosh, gavda va oyoq farqlanadi. Boshida bir juft paypaslagich bor, ko‘zlari ularning asosida joylashgan. Gavda spiral chig‘anoq ichida. Oyoq qisqarish to‘lqinlari tovon bo‘ylab tarqaladi, shilimshiq sirpanishni yengillashtiradi.",
+        "Зубчики тёрки отделяют мелкие частицы пищи. Слюна смачивает их, затем пища через пищевод попадает в желудок. В переваривании участвует пищеварительная железа. Непереваренные остатки проходят по кишечнику и выводятся наружу.|Qirg‘ich tishchalari mayda oziq zarralarini ajratadi. So‘lak ularni namlaydi, oziq qizilo‘ngachdan oshqozonga o‘tadi. Hazmda jigar ham qatnashadi. Hazm bo‘lmagan qoldiqlar ichakdan o‘tib tashqariga chiqadi.",
+        "При открытии дыхательного отверстия воздух поступает в лёгкое. Через тонкую стенку кислород переходит в кровь. Сердце состоит из предсердия и желудочка. Кровь часть пути проходит в промежутках между органами, поэтому систему называют незамкнутой.|Nafas teshigi ochilganda havo o‘pkaga kiradi. Yupqa devor orqali kislorod qonga o‘tadi. Yurak bo‘lmacha va qorinchadan iborat. Qon yo‘lning bir qismini organlar orasidagi bo‘shliqlarda o‘tadi, shu sababli tizim ochiq deyiladi.",
+        "У прудовика образуются оба типа половых клеток. Яйца в слизистой кладке прикрепляются к водным растениям. Молодые улитки уже имеют тонкую раковину. Составь две цепочки из описания. Движение по листу помогает добывать пищу, а подъём к поверхности позволяет обновить воздух.|Suv shillig‘ida har ikki xil jinsiy hujayra yetiladi. Shilimshiq ichidagi tuxumlar suv o‘simliklariga yopishadi. Yosh shilliqlarda yupqa chig‘anoq bo‘ladi. Tavsifdan ikki bog‘lanish tuz. Bargda yurish oziq topishga, yuzaga chiqish esa havoni yangilashga yordam beradi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "FHSROe2WBLA",
+          "title": "Класс Брюхоногие моллюски. Биология 7 класс",
+          "channel": "Александра",
+          "seconds": 710,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=FHSROe2WBLA",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Какая складка отделена от туловища мантийной полостью?|Qaysi burma gavdadan mantiya bo‘shlig‘i bilan ajralgan?"
+        },
+        {
+          "correct": 3,
+          "text": "Какой орган прижимается к листу, пока прудовик скользит по нему?|Suv shillig‘i bargda sirpanayotganda qaysi organi bargga tegib turadi?"
+        },
+        {
+          "correct": 5,
+          "text": "Чем прудовик соскребает налёт водорослей с камня?|Suv shillig‘i tosh ustidagi suvo‘tlar qatlamini nima bilan qirib oladi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какой орган прудовик наполняет воздухом у поверхности воды?|Suv shillig‘i suv yuzasida qaysi organini havoga to‘ldiradi?"
+        },
+        {
+          "correct": 1,
+          "text": "Что образует новые слои раковины при росте моллюска?|Mollyuska o‘sganda chig‘anoqning yangi qatlamlarini nima hosil qiladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Какая структура механически отделяет пищу до её попадания в пищевод?|Oziq qizilo‘ngachga kirishidan oldin uni qaysi tuzilma mexanik ajratadi?"
+        }
+      ]
+    },
+    "87": {
+      "grade": 7,
+      "source": 7,
+      "pages": "56-59",
+      "section": "VI/15",
+      "intro": "Беззубка медленно перемещается по дну, а кальмар догоняет добычу. Сравним, как у этих моллюсков изменились нога и мантийная полость.|Baqachanoq suv tubida sekin siljiydi, kalmar esa o‘ljani quvib yetadi. Bu mollyuskalarda oyoq va mantiya bo‘shlig‘i qanday farqlanishini solishtiramiz.",
+      "row": [
+        "Двустворчатые и головоногие моллюски|Ikki pallali va boshoyoqli mollyuskalar",
+        "Вводной сифон|Kirish sifoni",
+        "Нижнее отверстие в задней части беззубки, через которое внутрь поступает вода|Baqachanoqning keyingi qismidagi suv kiradigan pastki teshik",
+        "Жабры|Jabralar",
+        "Органы газообмена, извлекающие растворённый в воде кислород|Suvda erigan kislorodni oladigan gaz almashinuvi organlari",
+        "Мускулы-замыкатели|Yopuvchi muskullar",
+        "Мышцы, соединяющие створки раковины изнутри и сближающие их при сокращении|Chig‘anoq pallalarini ichkaridan tutashtirib, qisqarganda yaqinlashtiradigan muskullar",
+        "Воронка|Voronka",
+        "Мускулистая трубка головоногих, направляющая струю воды при движении|Boshoyoqlilarda harakat vaqtida suv oqimini yo‘naltiradigan muskulli nay"
+      ],
+      "body": [
+        "Две створки беззубки соединены на спинной стороне упругой связкой. Когда замыкатели расслаблены, связка приоткрывает раковину. Из щели выдвигается клиновидная нога. Она закрепляется в грунте и подтягивает тело.|Baqachanoqning ikki pallasi orqa tomonda elastik boylam bilan tutashgan. Yopuvchi muskullar bo‘shashsa, boylam pallalarni biroz ochadi. Tirqishdan ponasimon oyoq chiqib, tuproqqa mahkamlanadi va tanani tortadi.",
+        "Реснички поддерживают ток воды через жабры к верхнему выводному сифону. Кислород переходит в кровь, а мелкие частицы направляются ко рту. При таком питании не нужна тёрка. У беззубки нет обособленной головы. Её личинки временно прикрепляются к рыбе, что помогает расселению.|Kiprikchalar suvni jabralar orqali yuqori chiqarish sifoniga yo‘naltiradi. Kislorod qonga o‘tadi, mayda zarralar esa og‘izga uzatiladi. Bunday oziqlanishda qirg‘ich kerak emas. Baqachanoqning alohida boshi yo‘q. Lichinkalari baliqqa vaqtincha yopishib, boshqa joylarga tarqaladi.",
+        "У головоногих части ноги преобразованы в окружающие рот конечности и воронку. Кальмар захватывает добычу щупальцами, хорошо развитые глаза помогают её заметить. При сокращении мантии вода выталкивается через воронку, а животное движется в обратную сторону.|Boshoyoqlilarda oyoq qismlari og‘izni o‘ragan paypaslagichlar va voronkaga aylangan. Kalmar o‘ljani paypaslagichlari bilan tutadi, rivojlangan ko‘zlari uni payqashga yordam beradi. Mantiya qisqarganda suv voronkadan otiladi, hayvon qarama-qarshi tomonga siljiydi.",
+        "Начерти две стрелки. У беззубки проведи путь воды от нижнего отверстия через жабры к верхнему. У кальмара направь струю вправо и покажи движение тела влево. В первом случае ток воды приносит пищу и кислород, во втором создаёт тягу.|Ikki strelka chiz. Baqachanoqda suv yo‘lini pastki teshikdan jabralar orqali yuqori teshikka yo‘naltir. Kalmarda suv oqimini o‘ngga, tana harakatini chapga ko‘rsat. Birinchi holda oqim oziq va kislorod olib keladi, ikkinchisida harakat kuchini hosil qiladi."
+      ],
+      "videos": {
+        "ru": {
+          "id": "IkaCIZOHzjs",
+          "title": "Биология. 7 класс. Кто такие моллюски? (1989)",
+          "channel": "Советское телевидение. ГОСТЕЛЕРАДИОФОНД",
+          "seconds": 1788,
+          "lang": "ru",
+          "url": "https://www.youtube.com/watch?v=IkaCIZOHzjs",
+          "checked": "2026-12-28"
+        }
+      },
+      "questions": [
+        {
+          "correct": 1,
+          "text": "Через что к жабрам беззубки поступает вода с частицами пищи?|Oziq zarralari bor suv baqachanoq jabralariga qayerdan kiradi?"
+        },
+        {
+          "correct": 3,
+          "text": "На какой парной структуре беззубки оседают пищевые частицы из проходящей воды?|Baqachanoqning qaysi juft tuzilmasida oqayotgan suvdan oziq zarralari ushlanib qoladi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что плотно закрывает раковину беззубки при опасности?|Xavf tug‘ilganda baqachanoq pallalarini nima zich yopadi?"
+        },
+        {
+          "correct": 7,
+          "text": "Через что кальмар резко выбрасывает воду из мантийной полости?|Kalmar mantiya bo‘shlig‘idagi suvni qayerdan keskin chiqaradi?"
+        },
+        {
+          "correct": 7,
+          "text": "Какую часть тела кальмар поворачивает, чтобы изменить направление струи?|Kalmar suv oqimi yo‘nalishini o‘zgartirish uchun qaysi qismini buradi?"
+        },
+        {
+          "correct": 5,
+          "text": "Что должно расслабиться, чтобы упругая связка приоткрыла створки?|Elastik boylam pallalarni ochishi uchun nima bo‘shashishi kerak?"
+        }
       ]
     }
   }
