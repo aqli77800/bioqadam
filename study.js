@@ -1046,6 +1046,510 @@ const catalog=[
    "ru"
   ],
   "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Речной рак. Внешнее строение и размножение|Daryo qisqichbaqasining tashqi tuzilishi va ko‘payishi",
+  "chapter": "VII",
+  "number": "16",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Речной рак. Внутреннее строение|Daryo qisqichbaqasining ichki tuzilishi",
+  "chapter": "VII",
+  "number": "17",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Паук-крестовик. Строение и образ жизни|Butli o‘rgimchakning tuzilishi va hayot kechirishi",
+  "chapter": "VII",
+  "number": "18",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Разнообразие паукообразных|O‘rgimchaksimonlarning xilma-xilligi",
+  "chapter": "VII",
+  "number": "19",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внешнее строение зелёной бронзовки|Yashil bronza qo‘ng‘izining tashqi tuzilishi",
+  "chapter": "VII",
+  "number": "20",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутреннее строение бронзовки|Yashil bronza qo‘ng‘izining ichki tuzilishi",
+  "chapter": "VII",
+  "number": "21",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Размножение и развитие насекомых|Hasharotlarning ko‘payishi va rivojlanishi",
+  "chapter": "VII",
+  "number": "22",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Насекомые с неполным превращением|Chala o‘zgarish bilan rivojlanadigan hasharotlar",
+  "chapter": "VII",
+  "number": "23",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Чешуекрылые. Бабочки и шелкопряд|Tangachaqanotlilar. Kapalaklar va ipak qurti",
+  "chapter": "VII",
+  "number": "24",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Перепончатокрылые. Медоносная пчела|Pardaqanotlilar. Asalari",
+  "chapter": "VII",
+  "number": "25",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Двукрылые. Комнатная муха|Ikki qanotlilar. Uy pashshasi",
+  "chapter": "VII",
+  "number": "26",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Происхождение и значение насекомых|Hasharotlarning kelib chiqishi va ahamiyati",
+  "chapter": "VII",
+  "number": "27",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Ланцетник и признаки хордовых|Lansetnik va xordalilarning belgilari",
+  "chapter": "VIII",
+  "number": "28",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Рыбы. Форма тела, скелет и плавательный пузырь|Baliqlar. Tana shakli, skelet va suzgich pufagi",
+  "chapter": "VIII",
+  "number": "29",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутреннее строение рыб|Baliqlarning ichki tuzilishi",
+  "chapter": "VIII",
+  "number": "30",
+  "source": 7,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Нервная система и органы чувств рыб|Baliqlarning nerv sistemasi va sezgi organlari",
+  "chapter": "VIII",
+  "number": "31",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Размножение и развитие рыб|Baliqlarning ko‘payishi va rivojlanishi",
+  "chapter": "VIII",
+  "number": "32",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Хрящевые рыбы|Tog‘ayli baliqlar",
+  "chapter": "VIII",
+  "number": "33",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Основные группы костных рыб|Suyakli baliqlarning asosiy guruhlari",
+  "chapter": "VIII",
+  "number": "34",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Озёрная лягушка. Скелет и движение|Ko‘l baqasi. Skeleti va harakati",
+  "chapter": "VIII",
+  "number": "35",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутреннее строение озёрной лягушки|Ko‘l baqasining ichki tuzilishi",
+  "chapter": "VIII",
+  "number": "36",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Развитие и разнообразие земноводных|Suvda ham quruqlikda yashovchilarning rivojlanishi va xilma-xilligi",
+  "chapter": "VIII",
+  "number": "37",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Прыткая ящерица. Жизнь на суше|Ildam kaltakesakning quruqlikdagi hayoti",
+  "chapter": "VIII",
+  "number": "38",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Чешуйчатые. Ящерицы и змеи|Tangachalilar. Kaltakesaklar va ilonlar",
+  "chapter": "VIII",
+  "number": "39",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Черепахи и крокодилы|Toshbaqalar va timsohlar",
+  "chapter": "VIII",
+  "number": "40",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Сизый голубь. Перья и полёт|Ko‘k kaptar. Patlar va parvoz",
+  "chapter": "VIII",
+  "number": "41",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Скелет и мышцы голубя|Ko‘k kaptarning skeleti va muskullari",
+  "chapter": "VIII",
+  "number": "42",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутренние органы и чувства птиц|Qushlarning ichki va sezgi organlari",
+  "chapter": "VIII",
+  "number": "43",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Развитие и происхождение птиц|Qushlarning rivojlanishi va kelib chiqishi",
+  "chapter": "VIII",
+  "number": "44",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Сезонные изменения в жизни птиц|Qushlarning mavsumiy hodisalarga moslanishi",
+  "chapter": "VIII",
+  "number": "45",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Птицы оазисов и пустынь|Voha va cho‘l qushlari",
+  "chapter": "VIII",
+  "number": "46",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Водоплавающие и прибрежные птицы|Suv havzalari va sohil qushlari",
+  "chapter": "VIII",
+  "number": "47",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Хищные птицы|Yirtqich qushlar",
+  "chapter": "VIII",
+  "number": "48",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Птицеводство|Parrandachilik",
+  "chapter": "VIII",
+  "number": "49",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Млекопитающие. Покровы, скелет и мышцы собаки|Sutemizuvchilar. Itning tana qoplami, skeleti va muskullari",
+  "chapter": "VIII",
+  "number": "50",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Внутреннее строение собаки|Itning ichki tuzilishi",
+  "chapter": "VIII",
+  "number": "51",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Размножение, развитие и происхождение млекопитающих|Sutemizuvchilarning ko‘payishi, rivojlanishi va kelib chiqishi",
+  "chapter": "VIII",
+  "number": "52",
+  "source": 7,
+  "video": [],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Яйцекладущие и сумчатые млекопитающие|Tuxum qo‘yuvchi va xaltali sutemizuvchilar",
+  "chapter": "VIII",
+  "number": "53",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Рукокрылые и грызуны|Qo‘lqanotlilar va kemiruvchilar",
+  "chapter": "VIII",
+  "number": "54",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Хищные млекопитающие|Yirtqich sutemizuvchilar",
+  "chapter": "VIII",
+  "number": "55",
+  "source": 7,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Морские млекопитающие|Dengiz sutemizuvchilari",
+  "chapter": "VIII",
+  "number": "56",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Копытные млекопитающие|Tuyoqli sutemizuvchilar",
+  "chapter": "VIII",
+  "number": "57",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Приматы и значение млекопитающих|Primatlar va sutemizuvchilarning ahamiyati",
+  "chapter": "VIII",
+  "number": "58",
+  "source": 7,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 7,
+  "group": "grade-7",
+  "title": "Домашние млекопитающие и животноводство|Sutemizuvchilar sinfiga mansub chorva mollari",
+  "chapter": "VIII",
+  "number": "59",
+  "source": 7,
+  "video": [],
+  "extra": 6
  }
 ]
 const data=catalog.map(item=>[item.title])
@@ -1149,6 +1653,8 @@ const chapters={
   '7/II':'Одноклеточные|Bir hujayralilar',
   '7/III':'Кишечнополостные|Bo‘shliqichlilar',
   '7/V':'Кольчатые черви|Halqali chuvalchanglar',
+  '7/VIII':'Хордовые|Xordalilar',
+  '7/VII':'Членистоногие|Bo‘g‘imoyoqlilar',
   '7/VI':'Моллюски|Mollyuskalar',
   '7/IV':'Плоские и круглые черви|Yassi va to‘garak chuvalchanglar',
   7:'Общая характеристика животных|Hayvonlarning umumiy tavsifi',
