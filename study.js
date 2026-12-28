@@ -343,7 +343,8 @@ const catalog=[
   "number": "14",
   "source": 11,
   "video": [
-   "uz"
+   "uz",
+   "ru"
   ],
   "extra": 6
  },
@@ -380,7 +381,8 @@ const catalog=[
   "number": "17",
   "source": 11,
   "video": [
-   "uz"
+   "uz",
+   "ru"
   ],
   "extra": 6
  },
@@ -643,7 +645,10 @@ const catalog=[
   "chapter": "V",
   "number": "39",
   "source": 11,
-  "video": [],
+  "video": [
+   "ru",
+   "uz"
+  ],
   "extra": 6
  },
  {
@@ -654,7 +659,8 @@ const catalog=[
   "number": "40",
   "source": 11,
   "video": [
-   "ru"
+   "ru",
+   "uz"
   ],
   "extra": 6
  },
@@ -693,6 +699,195 @@ const catalog=[
   "video": [
    "ru",
    "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Папоротники|Qirqquloqlar",
+  "chapter": "V",
+  "number": "44",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Голосеменные. Можжевельник|Ochiq urug‘lilar. Archa",
+  "chapter": "V",
+  "number": "45",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Покрытосеменные и их признаки|Yopiq urug‘lilar va ularning belgilari",
+  "chapter": "V",
+  "number": "46",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Семейство Розоцветные|Ra’nodoshlar oilasi",
+  "chapter": "V",
+  "number": "47",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Семейство Капустные|Karamdoshlar oilasi",
+  "chapter": "V",
+  "number": "48",
+  "source": 11,
+  "video": [
+   "uz",
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Маревые в классификации учебника|Sho‘radoshlar oilasi",
+  "chapter": "V",
+  "number": "49",
+  "source": 11,
+  "video": [
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Мальвовые|Gulxayridoshlar",
+  "chapter": "V",
+  "number": "50",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Бобовые|Burchoqdoshlar",
+  "chapter": "V",
+  "number": "51",
+  "source": 11,
+  "video": [
+   "uz",
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Паслёновые|Ituzumdoshlar",
+  "chapter": "V",
+  "number": "52",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Виноградовые|Tokdoshlar",
+  "chapter": "V",
+  "number": "53",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Тыквенные|Qovoqdoshlar",
+  "chapter": "V",
+  "number": "54",
+  "source": 11,
+  "video": [
+   "ru",
+   "uz"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Сложноцветные, или Астровые|Qoqio‘tdoshlar",
+  "chapter": "V",
+  "number": "55",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Лилейные|Loladoshlar",
+  "chapter": "V",
+  "number": "56",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Луковые|Piyozdoshlar",
+  "chapter": "V",
+  "number": "57",
+  "source": 11,
+  "video": [
+   "ru"
+  ],
+  "extra": 6
+ },
+ {
+  "grade": 6,
+  "group": "grade-6",
+  "title": "Злаки, или Мятликовые|Bug‘doydoshlar yoki boshoqdoshlar",
+  "chapter": "V",
+  "number": "58",
+  "source": 11,
+  "video": [
+   "uz",
+   "ru"
   ],
   "extra": 6
  }
